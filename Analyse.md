@@ -20,5 +20,6 @@ Ik ben van plan een portfolio te maken waarin ik, doormiddel van de GitHub REST 
 ### Onderzoek GitHub API
 Ik ga beginnen met een vooronderzoek naar de GitHub REST API aangezien ik hier nog nooit mee gewerkt heb.
 https://docs.github.com/en/rest?apiVersion=2022-11-28
+https://www.youtube.com/watch?v=OvfLavRD1Os&ab_channel=Andy%27sTechTutorials
 
 ### Onderzoek Svelte runes
