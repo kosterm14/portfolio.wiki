@@ -45,8 +45,9 @@ Na het senden kreeg ik dit terug.
 <img src= "https://github.com/kosterm14/Portfolio/assets/61830362/e37a6981-eb0f-4af2-b6bb-2461893cb11b" width= 100%>
 
 ### Postman
+In de tutorial die ik gekeken heb maakte hij gebruik van een programma genaamd Postman. Postman is een applicatie waarmee web-API's kunnen worden getest. Hiermee kan ik testen welke data ik ophaal met mijn GET's.
 
 ### Curl
-
+Op de GitHub REST API docs pagina kun je de keuze maken tussen CLI, curl en Javascript. Postman maakt gebruik van curl commands dus ik gebruik dit ook. curl[curl](https://curl.se/) is een command line tool en library om data te transferren met URL's (curl->cURL->client for URLs)
 
 ## Onderzoek Svelte runes
