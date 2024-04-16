@@ -40,7 +40,7 @@ Ik heb hier mijn eigen GitHub naar ingevuld
 
 Na het senden kreeg ik dit terug
 
-<img src= "https://github.com/kosterm14/Portfolio/assets/61830362/e37a6981-eb0f-4af2-b6bb-2461893cb11b" width= 80%>
+<img src= "https://github.com/kosterm14/Portfolio/assets/61830362/e37a6981-eb0f-4af2-b6bb-2461893cb11b" width= 100%>
 
 ### Postman
 
