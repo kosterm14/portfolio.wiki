@@ -1,1 +1,14 @@
-a
+Voor mijn individuele opdracht van de meesterproef kies ik ervoor om een portfolio te maken op basis van de GitHub API. Hierbij ga ik alles combineren wat ik geleerd heb. Dit zijn dingen als SvelteKit, GSAP en nog veel meer!
+
+### Randvoorwaarden:
+Een voorwaarde voor een eigen project is dat er een echte opdrachtgever / product owner is en dat de opdracht complex genoeg is om aan het leerresultaat van Semester 4 (en daarmee het eindleerresultaat van de opleiding ) te voldoen! Maar je kunt ook zelf de opdrachtgever zijn en een portfolio maken.
+
+Alle stof van de afgelopen drie semesters moet terugkomen in je project.
+
+Dit zijn site rendering methodes als:
+* SSG (Static Site Generation)
+* SSR (Server-Side Rendering)
+* ISR (Incremental Static Regeneration)
+* CSR (Client-Side Rendering)
+
+Maar ook frameworks, Content Management Systems (CMS) en API's moeten terugkomen in je project.
