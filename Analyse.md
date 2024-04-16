@@ -1,3 +1,4 @@
+### Disclaimer
 Voor mijn individuele opdracht van de meesterproef kies ik ervoor om een portfolio te maken op basis van de GitHub API. Hierbij ga ik alles combineren wat ik geleerd heb. Dit zijn dingen als SvelteKit, GSAP en nog veel meer!
 
 ### Randvoorwaarden:
