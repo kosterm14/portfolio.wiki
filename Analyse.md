@@ -17,11 +17,34 @@ Maar ook frameworks, Content Management Systems (CMS) en API's moeten terugkomen
 ## Het idee
 Ik ben van plan een portfolio te maken waarin ik, doormiddel van de GitHub REST API, mijn repo's laat zien. Deze wil ik (als dat mogelijk is) interactief op de website hebben zodat de gebruiker niet van de website af hoeft om ze te zien. Hierbij wil ik scrollanimaties gebruiken om de website een professionele feel te geven en te laten zien wat ik kan. Ik ben van plan dit te doen met SvelteKit als framework omdat dit een populaire framework is waar ik zelf ook graag in werk. Ik ga proberen gebruik te maken van de recent uitgebrachte Svelte "runes" die ik nooit eerder gebruikt heb.
 
-### Onderzoek GitHub API
+## Onderzoek GitHub API
 Ik ga beginnen met een vooronderzoek naar de GitHub REST API aangezien ik hier nog nooit mee gewerkt heb.
 
-https://docs.github.com/en/rest?apiVersion=2022-11-28
+Ik begon met het doorlezen van de officiele [GitHub REST API docs](https://docs.github.com/en/rest?apiVersion=2022-11-28). Dit is echt heel veel tekst om door te nemen dus ik vroeg ChatGPT om een kortere uitleg van wat de GitHub API is en hoe het werkt en nam deze door.
 
-https://www.youtube.com/watch?v=-kFyPaHNgXo&t=9&ab_channel=Andy%27sTechTutorials
+Hierna heb ik wat onderzoek gedaan op Google en Youtube en kwam zo op [deze tutorial video](https://www.youtube.com/watch?v=-kFyPaHNgXo&t=9&ab_channel=Andy%27sTechTutorials). Hier heb ik geleerd om met behulp van een combinatie van [Postman](https://www.postman.com/) en de '[List repositories for a user](https://docs.github.com/en/rest/repos/repos?apiVersion=2022-11-28#list-repositories-for-a-user)' pagina in de Github API docs mijn repo's op te halen.
 
-### Onderzoek Svelte runes
+Op deze pagina leggen ze uit hoe je onderstaand curl command kunt gebruiken om dus een lijst van alle public repositories op te halen van de aangegeven user.
+
+```curl
+curl -L \
+  -H "Accept: application/vnd.github+json" \
+  -H "Authorization: Bearer <YOUR-TOKEN>" \
+  -H "X-GitHub-Api-Version: 2022-11-28" \
+  https://api.github.com/users/USERNAME/repos
+```
+
+Ik heb hier mijn eigen GitHub naar ingevuld
+
+`https://api.github.com/users/kosterm14/repos`
+
+Na het senden kreeg ik dit terug
+
+<img src= "https://github.com/kosterm14/Portfolio/assets/61830362/e37a6981-eb0f-4af2-b6bb-2461893cb11b" width= 80%>
+
+### Postman
+
+### Curl
+
+
+## Onderzoek Svelte runes
