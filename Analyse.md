@@ -34,7 +34,7 @@ curl -L \
   https://api.github.com/users/USERNAME/repos
 ```
 
-Hier zijn de -H velden Headers, ik heb de autorization header uitgezet aangezien dit nodig is om private repo's te tonen maar alle repo's op mijn github zijn public. De link onder de headers is wat je in je GET zet in Postman.
+Hier zijn de -H velden Headers, ik heb de autorization header uitgezet aangezien dit nodig is om private repo's te tonen maar alle repo's op mijn github zijn public. De link onder de headers is een path wat je in je GET zet in Postman.
 
 Ik heb hier mijn eigen GitHub naam ingevuld om mijn repo's te krijgen.
 
