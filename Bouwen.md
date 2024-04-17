@@ -1,4 +1,27 @@
 ## Data ophalen in VS Code
+Met onderstaande code fetch ik alle public repos van mijn GitHub account kosterm14 doormiddel van de GitHub api url.
+
+```svelte
+<script>
+	import { onMount } from 'svelte';
+
+	onMount(() => {
+		const username = 'kosterm14';
+		const apiUrl = `https://api.github.com/users/${username}/repos`;
+
+		fetch(apiUrl)
+			.then((response) => response.json())
+			.then((repos) => {
+				console.log(repos);
+			});
+	});
+```
+
+Ik console.log de repos en krijg ze zo allemaal te zien.
+ 
+![image](https://github.com/kosterm14/portfolio/assets/61830362/f6053489-4389-4b0e-9eaf-000f7f169b64)
+
+Met onderstaande code haal ik daarna alle repo.url's, repo.names en repo.descriptions op uit de array en zet ik deze in een unordered list.
 
 ```svelte
 <script>
@@ -29,4 +52,8 @@
 </main>
 ```
 
+Dit is wat je nu te zien krijgt op de website:
+
 ![image](https://github.com/kosterm14/portfolio/assets/61830362/2c3512ba-ebd6-433e-8f18-95dff69944a7)
+
+Het probleem is dat dit gewoon een lijst is met links die naar de GitHub pagina van de repo's verwijzen. Ik wil de repo's embedded op de website hebben.
