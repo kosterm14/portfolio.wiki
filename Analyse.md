@@ -40,7 +40,7 @@ Ik heb hier mijn eigen GitHub naam ingevuld om mijn repo's te krijgen.
 
 `https://api.github.com/users/kosterm14/repos`
 
-Na het senden kreeg ik dit terug.
+Na het senden kreeg ik deze data van mijn GitHub account terug.
 
 <img src= "https://github.com/kosterm14/Portfolio/assets/61830362/e37a6981-eb0f-4af2-b6bb-2461893cb11b" width= 100%>
 
