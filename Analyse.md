@@ -51,3 +51,13 @@ In de tutorial die ik gekeken heb maakte hij gebruik van een programma genaamd P
 Op de GitHub REST API docs pagina kun je de keuze maken tussen CLI, curl en Javascript. Postman maakt gebruik van curl commands dus ik gebruik dit ook. [curl](https://curl.se/) is een command line tool en library om data te transferren met URL's (curl->cURL->client for URLs)
 
 ## Onderzoek Svelte runes
+Svelte 5, nu in de Release Candidate fase, is de nieuwste versie van het framework Svelte. Wat Svelte 5 uniek maakt, is de introductie van Runes - speciale syntactische constructies die ontwikkelaars meer controle geven over reactiviteit.
+
+Wat zijn runes?
+insert text
+
+Svelte 5 is jammer genoeg nog niet beschikbaar voor gebruik maar er is wel een [preview page](https://svelte-5-preview.vercel.app/) waar je de runes in kunt testen. Ik ga dit zeker proberen!
+
+https://www.youtube.com/watch?v=RVnxF3j3N8U&t=2s&ab_channel=SvelteSociety
+https://svelte.dev/blog/svelte-5-release-candidate
+https://svelte.dev/blog/runes
