@@ -143,9 +143,13 @@ gsap.to('.img-holder img', {
 });
 ```
 
-Alles samen gaat er zo uit zien!
+Alles samen gaat er zo uit zien! (img is gewoon een placeholder)
 
-![portfolio landingspage animation](https://github.com/kosterm14/portfolio/assets/61830362/729a959c-7f7e-4c1b-8274-70adbbdbb4d5)
+![portfolio landings page](https://github.com/kosterm14/portfolio/assets/61830362/16f3e3fb-f00d-4833-aa20-fd4c030130ad)
+
+## Letter animatie
+
+
 ## Horizontal carousel
 
 ## Footer
