@@ -2,7 +2,7 @@
 
 De laatste opdracht waarin ik alles heb laten zien wat ik in me had was mijn we love web website. Hier heb ik gebruik gemaakt van een parallax effect en verschillende scroll animaties doormiddel van GSAP Scrolltrigger en SVG paths.
 
-Voor mijn portfolio wil ik hierop uitbreiden door weer GSAP Scrolltrigger te gebruiken en dit te koppelen met verschillende animaties. Ik had bij mijn we love web website toen het af was het gevoel te veel animaties te gebruiken. Ik kon maar niet stoppen met alles animeren en dit zorgde er naar mijn gevoel voor dat het er een beetje onprofessioneel uit ging zien. Ik wil erop letten dat ik mijn portfolio minimalistisch houd om een professioneler gevoel over te brengen.
+Voor mijn portfolio wil ik hierop uitbreiden door weer GSAP Scrolltrigger te gebruiken en dit te koppelen met verschillende animaties. Ik had, toen het af was, bij mijn we love web website het gevoel te veel animaties gebruikt te hebben. Ik kon maar niet stoppen met alles animeren en dit zorgde er naar mijn gevoel voor dat het er een beetje onprofessioneel uit ging zien. Ik wil erop letten dat ik mijn portfolio minimalistisch houd om een professioneler gevoel over te brengen.
 
 Een klasgenoot (Trisjan) heeft me een youtube kanaal genaamd [Codegrid](https://www.youtube.com/@codegrid/videos) doorgestuurd waarin er heel veel prachtige animatie tutorials te vinden zijn. Ik ga hier gebruik van maken en meerdere van deze toepassen op mijn portfolio.
 
