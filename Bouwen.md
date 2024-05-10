@@ -32,7 +32,7 @@ Het probleem is dat dit gewoon een lijst is met links die naar de GitHub pagina 
 
 # De website
 ## GSAP Installatie
-Ik vond [hier](https://gsap.com/docs/v3/Installation/) in de GSAP docs welke stappen ik moest nemen om te installeren wat ik nodig had.
+Ik vond [hier](https://gsap.com/docs/v3/Installation/?tab=npm&module=esm&method=private+registry&tier=free&club=false&require=false&trial=true&plugins=ScrollTrigger) in de GSAP docs welke stappen ik moest nemen om te installeren wat ik nodig had.
 Ik begon door GSAP te installeren in de terminal. 
 
 `npm install gsap`
