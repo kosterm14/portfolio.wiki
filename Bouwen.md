@@ -21,36 +21,7 @@ Ik console.log de repos en krijg ze zo allemaal te zien.
  
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/f6053489-4389-4b0e-9eaf-000f7f169b64" width= 70%>
 
-Met onderstaande code haal ik daarna alle repo.url's, repo.names en repo.descriptions op uit de array en zet ik deze in een unordered list.
-
-```svelte
-<script>
-	import { onMount } from 'svelte';
-
-	onMount(() => {
-		const username = 'kosterm14';
-		const apiUrl = `https://api.github.com/users/${username}/repos`;
-
-		fetch(apiUrl)
-			.then((response) => response.json())
-			.then((repos) => {
-				console.log(repos);
-				const reposList = document.getElementById('repos-list');
-				repos.forEach((repo) => {
-					const listItem = document.createElement('li');
-					listItem.innerHTML = `<a href="${repo.html_url}" target="_blank">${repo.name}</a> - ${repo.description}`;
-					reposList.appendChild(listItem);
-				});
-			})
-			.catch((error) => console.error('Error fetching repos:', error));
-	});
-</script>
-
-<main>
-	<h1>My GitHub Repositories</h1>
-	<ul id="repos-list"></ul>
-</main>
-```
+Ik haal hierna alle repo.url's, repo.names en repo.descriptions op uit de array en zet ik deze in een unordered list.
 
 Dit is wat je nu te zien krijgt op de website:
 
