@@ -31,12 +31,64 @@ Dit is wat je nu te zien krijgt op de website:
 Het probleem is dat dit gewoon een lijst is met links die naar de GitHub pagina van de repo's verwijzen. Ik wil de repo's embedded op de website hebben. Ook heb ik 42 repo's op mijn GitHub maar dit laat er maar 30 zien. Ik ben er, [na wat googlen](https://github.com/orgs/community/discussions/24396), achter gekomen dat de GitHub API automatisch pagination voor je doet en er expres maar 30 laat zien tenzij anders aangegeven. Ik heb de apiUrl query aangepast om er 50 te tonen door ?per_page=50 toe te voegen.
 
 # De website
+## GSAP Installatie
+Ik vond [hier](https://gsap.com/docs/v3/Installation/) in de GSAP docs welke stappen ik moest nemen om te installeren wat ik nodig had.
+Ik begon door GSAP te installeren in de terminal. 
+
+`npm install gsap`
+
+Ik importeer daarna GSAP en de ScrollTrigger plugin in een <script> tag
+
+`import { gsap } from "gsap";`
+    
+`import { ScrollTrigger } from "gsap/dist/ScrollTrigger";`
+
+Ten slot register ik de plugin om ervoor te zorgen dat het goed samen werkt met de GSAP core.
+
+`gsap.registerPlugin(ScrollTrigger);`
+
+```svelte
+<script>
+    import { gsap } from "gsap";
+    import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
+
+    gsap.registerPlugin(ScrollTrigger);
+</script>
+```
+
+De tweens schrijf je uiteindelijk in de onMount (als je in svelte werkt)
+
 ## Landingspage
 Ik heb een [tutorial](https://www.youtube.com/watch?v=AaO-LmExmkM&ab_channel=Codegrid) gebruikt van het YouTube kanaal Codegrid. Deze tutorial was doorgestuurd door mijn klasgenoot Trisjan en zo vond ik ook dit kanaal. Ik heb doormiddel van deze tutorial en GSAP Scrolltrigger een animatie gemaakt waarmee je seamlessly kunt transitionen tussen tekst en een image.
 
-![porfolio landingspage animation](https://github.com/kosterm14/portfolio/assets/61830362/729a959c-7f7e-4c1b-8274-70adbbdbb4d5)
+![portfolio landingspage animation](https://github.com/kosterm14/portfolio/assets/61830362/729a959c-7f7e-4c1b-8274-70adbbdbb4d5)
 
-Je doet dit door
+Je doet dit doormiddel van een scrolltrigger op de website content onder de letters. Deze zelfde trigger zet je op 4 tweens waarin je aangeeft dat de animatie start als de top van het element de top van de viewport raakt en end na 200%. Ook geef je een scrub 1 aan de tween waarmee je aangeeft dat de animatie mee moet bewegen met de scrollbar in plaats van gewoon 1x afspelen wat het by default zou doen. Hieronder heb ik de scrolltrigger en 1 tween voor voorbeeld purposes maar er zijn er eigenlijk 4 tweens.
+
+``` js
+               ScrollTrigger.create({
+			trigger: '.website-content',
+			start: '-0.1% top',
+			end: 'bottom bottom',
+			onEnter: () => {
+				gsap.set('.website-content', { position: 'absolute', top: '195%' });
+			},
+			onLeaveBack: () => {
+				gsap.set('.website-content', { position: 'fixed', top: '0' });
+			}
+		});
+
+		gsap.to('.header .letters:first-child', {
+			x: () => -innerWidth * 3,
+			scale: 10,
+			ease: 'power2.inOut',
+			scrollTrigger: {
+				start: 'top top',
+				end: `+=200%`,
+				scrub: 1
+			}
+		});
+```
 
 ## Horizontal carousel
 
