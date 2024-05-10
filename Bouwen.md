@@ -151,6 +151,8 @@ Alles samen gaat er zo uit zien! (img is gewoon een placeholder)
 
 ![portfolio landings page](https://github.com/kosterm14/portfolio/assets/61830362/16f3e3fb-f00d-4833-aa20-fd4c030130ad)
 
+(Als je goed oplet zie je de letter F nog op het scherm rechts. Ik ga dit moeten fixen)
+
 ## Letter animatie
 
 Ik heb doormiddel van twee arrays een animatie gemaakt waarin de letters van de eerste startarray cyclen door het alfabet naar de letters in het tweede array. De code hieronder maakt twee lege arrays aan, starttext en endtext. Deze twee arrays kun je doordat ik dit in een component heb gezet startwaardes geven maar hier komen we later op terug. De currenttext is wat uiteindelijk geanimeerd wordt naar targettext en deze zijn gelijk aan starttext en endtext.
