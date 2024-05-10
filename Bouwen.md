@@ -197,6 +197,9 @@ De geanimeerde letters zorgen er om een of andere reden voor dat het niet scroll
 
 ![low ani](https://github.com/kosterm14/portfolio/assets/61830362/008044d9-d6bc-40ac-9626-8a3c383db739)
 
+Ik ben er uiteindelijk achter gekomen waar het probleem lag. de img container hoort standaard een waarde van top: 0px te hebben tot de scrolltrigger geactiveerd werdt. Als de scrolltrigger actief was moest de top waarde 195% worden. Het probleem was dat het nu altijd 195% was en dus de img standaard onder de text was in plaats van erachter. Ik heb de startwaarde veranderd om dit te fixen.
+
+![landingspage final](https://github.com/kosterm14/portfolio/assets/61830362/38414584-b5d4-43fb-bfc1-45782bc50552)
 
 ## Horizontal carousel
 
