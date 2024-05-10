@@ -63,7 +63,7 @@ Ik heb een [tutorial](https://www.youtube.com/watch?v=AaO-LmExmkM&ab_channel=Cod
 
 ![portfolio landingspage animation](https://github.com/kosterm14/portfolio/assets/61830362/729a959c-7f7e-4c1b-8274-70adbbdbb4d5)
 
-Je doet dit doormiddel van een scrolltrigger op de website content die zich onder de letters bevind. Deze zelfde trigger zet je op 4 tweens waarin je aangeeft dat de animatie start als de top van het element de top van de viewport raakt en end na 200%. Ook geef je een scrub 1 aan de tween waarmee je aangeeft dat de animatie mee moet bewegen met de scrollbar in plaats van gewoon 1x afspelen wat het by default zou doen. Hieronder heb ik de scrolltrigger en 1 tween voor voorbeeld purposes maar er zijn er eigenlijk 4 tweens.
+Je doet dit doormiddel van een scrolltrigger op de website content die zich onder de letters bevind. Deze zelfde trigger zet je op 4 tweens waarin je aangeeft dat de animatie start als de top van het element de top van de viewport raakt en end na 200%. Ook geef je een scrub 1 aan de tween waarmee je aangeeft dat de animatie mee moet bewegen met de scrollbar in plaats van gewoon 1x afspelen wat het by default zou doen.
 
 ``` js
 ScrollTrigger.create({
@@ -77,7 +77,27 @@ ScrollTrigger.create({
 	gsap.set('.website-content', { position: 'fixed', top: '0' });
     }
 });
+```
+Ik maak 2 sections aan waarin ik de letters apart zet. Ik spel zo het woord portfolio uit.
 
+```html
+<section class="letters">
+    <div>p</div>
+    <div>o</div>
+    <div>r</div>
+    <div>t</div>
+</section>
+<section class="letters">
+    <div>f</div>
+    <div>o</div>
+    <div>l</div>
+    <div>i</div>
+    <div>o</div>
+</section>
+```
+
+De tween hieronder is voor de letters zoals je ziet aan de classname. Letters:first-child zijn de eerste helft van de letters en letters:last-child de tweede helft. Deze tween zorgt ervoor dat de x positie en de scale aangepast worden als de trigger bereikt wordt. Dit wordt gedaan met een power2 easeinout effect. Hierdoor krijg je het effect in de bovenstaande gif. Het enige verschil is dat de x waarde van de eerste letters positief is en de x waarde van de laatste letter negatief waardoor ze een andere kant op zullen gaan.
+``` js
 gsap.to('.header .letters:first-child', {
     x: () => -innerWidth * 3,
     scale: 10,
@@ -88,8 +108,44 @@ gsap.to('.header .letters:first-child', {
 	scrub: 1
     }
 });
+
+gsap.to('.header .letters:last-child', {
+    x: () => innerWidth * 3,
+    scale: 10,
+    ease: 'power2.inOut',
+    scrollTrigger: {
+        start: 'top top',
+	end: `+=200%`,
+	scrub: 1
+    }
+});
 ```
-je ziet in de tween hierboven (deze tween is voor de letters zoals je ziet aan de classname) dat de x positie en de scale aangepast worden als de trigger bereikt wordt. Dit wordt gedaan met een power2 easeinout effect. Hierdoor krijg je het effect in de bovenstaande gif.
+
+Na het animeren van de letters schrijf je tweens om de img omhoog te animeren.
+```js
+gsap.to('.img-holder', {
+    rotation: 0,
+    clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)',
+    ease: 'power2.inOut',
+    scrollTrigger: {
+        start: 'top top',
+	end: '+=200%',
+	scrub: 1
+    }
+});
+
+gsap.to('.img-holder img', {
+    scale: 1,
+    ease: 'power2.inOut',
+    scrollTrigger: {
+        start: 'top top',
+	end: '+=200%',
+	scrub: 1
+    }
+});
+```
+
+Ik heb [clippy](https://bennettfeely.com/clippy/) gebruikt om een square clip-path te maken om de img te hervormen. Clippy is een clip-path visualizer die ik ken doordat Cyd me dit had laten zien vorig schooljaar en dat was me bijgebleven.
 
 ## Horizontal carousel
 
