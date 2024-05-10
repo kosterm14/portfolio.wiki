@@ -123,7 +123,7 @@ Dit ziet er dan zo uit
 
 ![letters](https://github.com/kosterm14/portfolio/assets/61830362/608f67ab-7956-4dbb-811f-856237cf5e13)
 
-Na het animeren van de letters schrijf je tweens om de img omhoog te animeren. Ik heb [clippy](https://bennettfeely.com/clippy/) gebruikt om een square clip-path te maken om de img te hervormen. Clippy is een clip-path visualizer die ik ken doordat Cyd me dit had laten zien vorig schooljaar en dat was me bijgebleven. Deze square rotate je met een ease in-out effect terwijl de img omhoog scrolt.
+Na het animeren van de letters schrijf je tweens om de img te animeren. Ik heb [clippy](https://bennettfeely.com/clippy/) gebruikt om een square clip-path te maken om de img te hervormen. Clippy is een clip-path visualizer die ik ken doordat Cyd me dit had laten zien vorig schooljaar en dat was me bijgebleven. Deze square bepaalt hoeveel van de afbeelding zichtbaar is voor de gebruiker. Je rotate deze met een ease in-out effect terwijl je hem groter maakt waardoor de img achter de tekst steeds zichtbaarder wordt.
 ```js
 gsap.to('.img-holder', {
     rotation: 0,
