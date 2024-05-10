@@ -2,20 +2,20 @@
 Met onderstaande code fetch ik alle public repos van mijn GitHub account kosterm14 doormiddel van de GitHub api url. Deze apiUrl is dezelfde url als degene die ik aan het testen was in Postman in mijn vooronderzoek in de analyse fase. Als iemand deze code zou willen gebruiken zouden ze alleen mijn GitHub naam moeten vervangen met hun eigen.
 
 ```svelte
-    <script>
-	import { onMount } from 'svelte';
+<script>
+    import { onMount } from 'svelte';
 
-	onMount(() => {
-		const username = 'kosterm14';
-		const apiUrl = `https://api.github.com/users/${username}/repos`;
+    onMount(() => {
+        const username = 'kosterm14';
+	const apiUrl = `https://api.github.com/users/${username}/repos`;
 
-		fetch(apiUrl)
-			.then((response) => response.json())
-			.then((repos) => {
-				console.log(repos);
-			});
-	});
-    </script>
+	fetch(apiUrl)
+		.then((response) => response.json())
+		.then((repos) => {
+			console.log(repos);
+		});
+});
+</script>
 ```
 
 Ik console.log de repos en krijg ze zo allemaal te zien.
@@ -63,32 +63,33 @@ Ik heb een [tutorial](https://www.youtube.com/watch?v=AaO-LmExmkM&ab_channel=Cod
 
 ![portfolio landingspage animation](https://github.com/kosterm14/portfolio/assets/61830362/729a959c-7f7e-4c1b-8274-70adbbdbb4d5)
 
-Je doet dit doormiddel van een scrolltrigger op de website content onder de letters. Deze zelfde trigger zet je op 4 tweens waarin je aangeeft dat de animatie start als de top van het element de top van de viewport raakt en end na 200%. Ook geef je een scrub 1 aan de tween waarmee je aangeeft dat de animatie mee moet bewegen met de scrollbar in plaats van gewoon 1x afspelen wat het by default zou doen. Hieronder heb ik de scrolltrigger en 1 tween voor voorbeeld purposes maar er zijn er eigenlijk 4 tweens.
+Je doet dit doormiddel van een scrolltrigger op de website content die zich onder de letters bevind. Deze zelfde trigger zet je op 4 tweens waarin je aangeeft dat de animatie start als de top van het element de top van de viewport raakt en end na 200%. Ook geef je een scrub 1 aan de tween waarmee je aangeeft dat de animatie mee moet bewegen met de scrollbar in plaats van gewoon 1x afspelen wat het by default zou doen. Hieronder heb ik de scrolltrigger en 1 tween voor voorbeeld purposes maar er zijn er eigenlijk 4 tweens.
 
 ``` js
-               ScrollTrigger.create({
-			trigger: '.website-content',
-			start: '-0.1% top',
-			end: 'bottom bottom',
-			onEnter: () => {
-				gsap.set('.website-content', { position: 'absolute', top: '195%' });
-			},
-			onLeaveBack: () => {
-				gsap.set('.website-content', { position: 'fixed', top: '0' });
-			}
-		});
+ScrollTrigger.create({
+    trigger: '.website-content',
+    start: '-0.1% top',
+    end: 'bottom bottom',
+    onEnter: () => {
+        gsap.set('.website-content', { position: 'absolute', top: '195%' });
+    },
+    onLeaveBack: () => {
+	gsap.set('.website-content', { position: 'fixed', top: '0' });
+    }
+});
 
-		gsap.to('.header .letters:first-child', {
-			x: () => -innerWidth * 3,
-			scale: 10,
-			ease: 'power2.inOut',
-			scrollTrigger: {
-				start: 'top top',
-				end: `+=200%`,
-				scrub: 1
-			}
-		});
+gsap.to('.header .letters:first-child', {
+    x: () => -innerWidth * 3,
+    scale: 10,
+    ease: 'power2.inOut',
+    scrollTrigger: {
+        start: 'top top',
+	end: `+=200%`,
+	scrub: 1
+    }
+});
 ```
+je ziet in de tween hierboven (deze tween is voor de letters zoals je ziet aan de classname) dat de x positie en de scale aangepast worden als de trigger bereikt wordt. Dit wordt gedaan met een power2 easeinout effect. Hierdoor krijg je het effect in de bovenstaande gif.
 
 ## Horizontal carousel
 
