@@ -152,7 +152,50 @@ Alles samen gaat er zo uit zien! (img is gewoon een placeholder)
 ![portfolio landings page](https://github.com/kosterm14/portfolio/assets/61830362/16f3e3fb-f00d-4833-aa20-fd4c030130ad)
 
 ## Letter animatie
+
+Ik heb doormiddel van twee arrays een animatie gemaakt waarin de letters van de eerste startarray cyclen door het alfabet naar de letters in het tweede array. De code hieronder maakt twee lege arrays aan, starttext en endtext. Deze twee arrays kun je doordat ik dit in een component heb gezet startwaardes geven maar hier komen we later op terug. De currenttext is wat uiteindelijk geanimeerd wordt naar targettext en deze zijn gelijk aan starttext en endtext.
+
+In de code hieronder wordt gekeken welk ASCII karakter er nu is en welke het moet worden. Er wordt gekeken naar deze waarde en als het te laag is (het verkeerde karakter) wordt het +1 gedaan tot het karakter juist is. Als het te hoog is wordt het juist omlaag gedaan tot het juist is.
+``` js
+export let startText = '';
+export let endText = '';
+let currentText = Array.from(startText);
+const targetText = Array.from(endText);
+let intervals = [];
+
+function startAnimation() {
+    currentText.forEach((_, index) => {
+        intervals[index] = setInterval(() => {
+            let currentCharCode = currentText[index].charCodeAt(0);
+            let targetCharCode = targetText[index].charCodeAt(0);
+            if (currentCharCode < targetCharCode) {
+                currentText[index] = String.fromCharCode(currentCharCode + 1);
+            } else if (currentCharCode > targetCharCode) {
+                currentText[index] = String.fromCharCode(currentCharCode - 1);
+            } else {
+                clearInterval(intervals[index]);
+            }
+            currentText = currentText.slice();
+        }, 50 * (index + 1));
+    });
+}
+```
+
+Ik heb hier een component van gemaakt waarmee ik makkelijk de starttext en eindtext kan veranderen. In onderstaand voorbeeld cyclen de letters door het alfabet van aaaa aaaaa naar port folio maar deze waarden kunnen alles zijn wat je maar wilt. Dit zorgt ervoor dat je makkelijk de tekst aan kunt passen.
+``` svelte
+<section class="letters">
+    <div><TextAnimation startText="aaaa" endText="port" /></div>
+</section>
+<section class="letters">
+    <div><TextAnimation startText="aaaaa" endText="folio" /></div>
+</section>
+```
+
 ![letters animation](https://github.com/kosterm14/portfolio/assets/61830362/8d13376f-5994-488c-8551-0ff2aacbb829)
+
+De geanimeerde letters zorgen er om een of andere reden voor dat het niet scrollbaar is. Ik heb dit uiteindelijk gefixt maar nu heb ik het probleem dat de img veel lager begint dan de bedoeling was. Het hoort achter de letters te zijn zoals hierboven maar zoals hieronder te zien is komt de img pas als je al gescrollt hebt.
+
+![low ani](https://github.com/kosterm14/portfolio/assets/61830362/008044d9-d6bc-40ac-9626-8a3c383db739)
 
 
 ## Horizontal carousel
