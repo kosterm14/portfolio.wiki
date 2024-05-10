@@ -152,6 +152,7 @@ Alles samen gaat er zo uit zien! (img is gewoon een placeholder)
 ![portfolio landings page](https://github.com/kosterm14/portfolio/assets/61830362/16f3e3fb-f00d-4833-aa20-fd4c030130ad)
 
 ## Letter animatie
+![letters animation](https://github.com/kosterm14/portfolio/assets/61830362/8d13376f-5994-488c-8551-0ff2aacbb829)
 
 
 ## Horizontal carousel
