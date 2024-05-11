@@ -218,14 +218,79 @@ ScrollTrigger.create({
 ![landingspage final](https://github.com/kosterm14/portfolio/assets/61830362/38414584-b5d4-43fb-bfc1-45782bc50552)
 
 ## Horizontal carousel
-insert idee
+Mijn idee was om een carousel te maken waarin je horizontaal langs alle repo's kunt gaan. Als de gebruiker scrolt zal dit carousel vastgepint blijven en horizontaal meescrollen. Ik animeer dit carousel hierna om het wat extra kick te geven.
 
-Ik heb [ScrollMagic](https://scrollmagic.io/) gebruikt om bla bla bla
+### ScrollMagic Installatie
+Ik heb [ScrollMagic](https://scrollmagic.io/) gebruikt om op een relatief simpele manier interactie met het carousel te animeren
 
-Ik heb hier voorheen al mee gewerkt in mijn we love bla bla bla
+Je installeert de ScrollMagic library door de volgende command in je terminal uit te voeren.
 
-insert oude website en code
+`npm install scrollmagic`
 
-insert nieuwe website en code en uitleg
+Naast de installatie van ScrollMagic moet je de library ook importeren. Dit doe je door de volgende regel in je script te zetten.
+
+`import ScrollMagic from 'scrollmagic';`
+
+Om dit te combineren met GSAP heb je hiernaast ook de ScrollMagic GSAP plugin nodig. Deze installeer je met dit command.
+
+`npm install scrollmagic-plugin-gsap`
+
+Deze importeer je hierna met dit command.
+
+`import { ScrollMagicPluginGsap } from 'scrollmagic-plugin-gsap';`
+
+Vergeet natuurlijk niet ook GSAP te installeren en importeren als je deze optie wil gebruiken. Ik heb [hier](https://github.com/kosterm14/portfolio/wiki/Bouwen#gsap-installatie) een uitleg hoe je dat doet.
+
+Ik heb hier voorheen al mee gewerkt in mijn we love web website. Ik had toen met ScrollMagic een simpel carousel gemaakt en deze gepint zodat het op het scherm bleef als de gebruiker verder scrolde. Ik heb ervoor gezorgd dat de x posities van de elementen 20% naar links verschoven elke scroll zodat het volgende element in de carousel in beeld kwam. Zo leek het voor de gebruiker alsof het carousel meescrolde.
+
+``` js
+var controller = new ScrollMagic.Controller();
+
+var horizontalSlide = new TimelineMax()
+    .to(".timeline", 1, { x: "-20%" })
+    .to(".timeline", 1, { x: "-40%" })
+    .to(".timeline", 1, { x: "-60%" })
+    .to(".timeline", 1, { x: "-80%" })
+
+new ScrollMagic.Scene({
+    triggerElement: ".timeline-container",
+    triggerHook: 0.2,
+    duration: "200%"
+})
+    .setPin(".timeline-container")
+    .setTween(horizontalSlide)
+    .addTo(controller);
+
+```
+
+Zo zag het er uiteindelijk uit
+
+![wlwscrollmagic](https://github.com/kosterm14/portfolio/assets/61830362/824d5b44-477d-4cf4-852e-800ee209d44d)
+
+In mijn portfolio wou ik dus ook zoiets doen. Dit heb ik geprobeerd met de volgende code. Hier was het de bedoeling dat je zoals hierboven horizontaal door het carousel kunt scrollen. Ik gaf de repo's een kleine animatie waar ze van scale 1.75 naar scale 0.5 gingen zodat ze kleiner werden als je langs ze ging. 
+
+``` js
+<script>
+    onMount(() => {
+        const controller = new ScrollMagic.Controller();
+
+        slides.forEach((slide, index) => {
+            const tween = gsap.timeline()
+                .to(repo, { scale: 1.75, x: 300 })
+                .to(repo, { scale: 0.5, x: 0 });
+
+            new ScrollMagic.Scene({
+                triggerElement: repo,
+                duration: '100%',
+                triggerHook: 0.5
+            })
+                .setPin(".repo-container")
+                .setTween(tween)
+                .addTo(controller);
+        });
+    });
+```
+
+Jammer genoeg werkte dit na veel trial en error niet dus moest ik iets anders gaan zoeken.
 
 ## Footer
