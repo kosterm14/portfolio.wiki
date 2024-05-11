@@ -204,5 +204,14 @@ Ik ben er uiteindelijk achter gekomen waar het probleem lag. De img container ho
 ![landingspage final](https://github.com/kosterm14/portfolio/assets/61830362/38414584-b5d4-43fb-bfc1-45782bc50552)
 
 ## Horizontal carousel
+insert idee
+
+Ik heb [ScrollMagic](https://scrollmagic.io/) gebruikt om bla bla bla
+
+Ik heb hier voorheen al mee gewerkt in mijn we love bla bla bla
+
+insert oude website en code
+
+insert nieuwe website en code en uitleg
 
 ## Footer
