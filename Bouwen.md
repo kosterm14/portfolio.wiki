@@ -273,7 +273,7 @@ new ScrollMagic.Scene({
 
 Zo zag het er uiteindelijk uit
 
-![wlwscrollmagic](https://github.com/kosterm14/portfolio/assets/61830362/824d5b44-477d-4cf4-852e-800ee209d44d)
+![wlwscrollmagic2](https://github.com/kosterm14/portfolio/assets/61830362/05ca9160-3e8e-4b30-9b77-d318f6d95367)
 
 In mijn portfolio wou ik dus ook zoiets doen. Dit heb ik geprobeerd met de volgende code. Hier was het de bedoeling dat je zoals hierboven horizontaal door het carousel kunt scrollen. Ik gaf de repo's een kleine animatie waar ze van scale 1.75 naar scale 0.5 gingen zodat ze kleiner werden als je langs ze ging. 
 
