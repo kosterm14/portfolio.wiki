@@ -270,11 +270,10 @@ Zo zag het er uiteindelijk uit
 In mijn portfolio wou ik dus ook zoiets doen. Dit heb ik geprobeerd met de volgende code. Hier was het de bedoeling dat je zoals hierboven horizontaal door het carousel kunt scrollen. Ik gaf de repo's een kleine animatie waar ze van scale 1.75 naar scale 0.5 gingen zodat ze kleiner werden als je langs ze ging. 
 
 ``` js
-<script>
     onMount(() => {
         const controller = new ScrollMagic.Controller();
 
-        slides.forEach((slide, index) => {
+        repos.forEach((slide, index) => {
             const tween = gsap.timeline()
                 .to(repo, { scale: 1.75, x: 300 })
                 .to(repo, { scale: 0.5, x: 0 });
