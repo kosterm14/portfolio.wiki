@@ -3,7 +3,7 @@
 - [Landingspage](https://github.com/kosterm14/portfolio/wiki/Bouwen#landingspage)
 - [Letter animatie](https://github.com/kosterm14/portfolio/wiki/Bouwen#letter-animatie)
 - [Horizontal carousel](https://github.com/kosterm14/portfolio/wiki/Bouwen#horizontal-carousel)
-- Repo cards
+- [Repo cards](https://github.com/kosterm14/portfolio/wiki/Bouwen#repo-cards)
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Bouwen#footer)
 
 ## Data ophalen in VS Code
