@@ -199,7 +199,21 @@ De geanimeerde letters zorgen er om een of andere reden voor dat het bovenstaand
 
 ![low ani](https://github.com/kosterm14/portfolio/assets/61830362/008044d9-d6bc-40ac-9626-8a3c383db739)
 
-Ik ben er uiteindelijk achter gekomen waar het probleem lag. De img container hoort standaard een waarde van top: 0px te hebben tot de scrolltrigger geactiveerd werdt. Als de scrolltrigger actief was moest de top waarde 195% worden. Het probleem was dat het nu altijd 195% was en dus de img standaard onder de text was in plaats van erachter. Ik heb de startwaarde veranderd om dit te fixen.
+Ik ben er uiteindelijk achter gekomen waar het probleem lag. De img container hoort standaard een waarde van top: 0px te hebben tot de scrolltrigger geactiveerd werdt. Als de scrolltrigger actief was moest de top waarde 195% worden. Dit is hieronder nogmaals te zien. Het probleem was dat het nu altijd 195% was en dus de img standaard onder de text was in plaats van erachter. Ik heb de startwaarde veranderd om dit te fixen.
+
+``` js
+ScrollTrigger.create({
+    trigger: '.website-content',
+    start: '-0.1% top',
+    end: 'bottom bottom',
+    onEnter: () => {
+        gsap.set('.website-content', { position: 'absolute', top: '195%' });
+    },
+    onLeaveBack: () => {
+	gsap.set('.website-content', { position: 'fixed', top: '0' });
+    }
+});
+```
 
 ![landingspage final](https://github.com/kosterm14/portfolio/assets/61830362/38414584-b5d4-43fb-bfc1-45782bc50552)
 
