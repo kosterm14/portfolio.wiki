@@ -1,3 +1,5 @@
+- [Brainstormen](https://github.com/kosterm14/portfolio/wiki/Ontwerpen#brainstormen)
+
 ## Brainstormen
 
 De laatste opdracht waarin ik alles heb laten zien wat ik in me had was mijn we love web website. Hier heb ik gebruik gemaakt van een parallax effect en verschillende scroll animaties doormiddel van GSAP Scrolltrigger en SVG paths.
