@@ -1,7 +1,15 @@
+- [Analyse in het kort](https://github.com/kosterm14/portfolio/wiki/Analyse#analyse-in-het-kort)
+- [Randvoorwaarden](https://github.com/kosterm14/portfolio/wiki/Analyse#randvoorwaarden)
+- [Het idee](https://github.com/kosterm14/portfolio/wiki/Analyse#het-idee)
+- [Onderzoek GitHub API](https://github.com/kosterm14/portfolio/wiki/Analyse#onderzoek-github-api)
+- [Postman](https://github.com/kosterm14/portfolio/wiki/Analyse#postman)
+- [Curl](https://github.com/kosterm14/portfolio/wiki/Analyse#curl)
+- [Onderzoek Svelte runes](https://github.com/kosterm14/portfolio/wiki/Analyse#onderzoek-svelte-runes)
+
 ## Analyse in het kort
 Voor mijn individuele opdracht van de meesterproef kies ik ervoor om een portfolio te maken op basis van de GitHub REST API. Hierbij ga ik alles combineren wat ik geleerd heb. Dit zijn dingen als SvelteKit, GSAP en nog veel meer! Eerst heb ik een vooronderzoek gedaan naar de dingen die ik niet ken zoals het GitHub API en Svelte runes.
 
-## Randvoorwaarden:
+## Randvoorwaarden
 Een voorwaarde voor een eigen project is dat er een echte opdrachtgever / product owner is en dat de opdracht complex genoeg is om aan het leerresultaat van Semester 4 (en daarmee het eindleerresultaat van de opleiding ) te voldoen! Maar je kunt ook zelf de opdrachtgever zijn en een portfolio maken.
 
 Alle stof van de afgelopen drie semesters moet terugkomen in je project.
