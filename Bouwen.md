@@ -3,6 +3,7 @@
 - [Landingspage](https://github.com/kosterm14/portfolio/wiki/Bouwen#landingspage)
 - [Letter animatie](https://github.com/kosterm14/portfolio/wiki/Bouwen#letter-animatie)
 - [Horizontal carousel](https://github.com/kosterm14/portfolio/wiki/Bouwen#horizontal-carousel)
+- Repo cards
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Bouwen#footer)
 
 ## Data ophalen in VS Code
@@ -298,5 +299,7 @@ In mijn portfolio wou ik dus ook zoiets doen. Dit heb ik geprobeerd met de volge
 ```
 
 Jammer genoeg werkte dit na veel trial en error niet dus moest ik iets anders gaan zoeken.
+
+## Repo cards
 
 ## Footer
