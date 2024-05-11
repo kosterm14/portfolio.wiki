@@ -94,7 +94,7 @@ Ik maak 2 sections aan waarin ik de letters apart zet. Ik spel zo het woord port
 </section>
 ```
 
-De tween hieronder is voor de letters zoals je ziet aan de classname. Letters:first-child zijn de eerste helft van de letters en letters:last-child de tweede helft. Deze tween zorgt ervoor dat de x positie en de scale aangepast worden als de trigger bereikt wordt. Dit wordt gedaan met een power2 ease in-out effect. Hierdoor krijg je het effect in de bovenstaande gif. Het enige verschil is dat de x waarde van de eerste letters positief is en de x waarde van de laatste letter negatief waardoor ze een andere kant op zullen gaan.
+De tween hieronder is voor de letters zoals je ziet aan de classname. Letters:first-child zijn de eerste helft van de letters en letters:last-child de tweede helft. Deze tween zorgt ervoor dat de x positie en de scale aangepast worden als de trigger bereikt wordt. Dit wordt gedaan met een power2 ease in-out effect. Hierdoor krijg je het effect in de gif hieronder. Het enige verschil is dat de x waarde van de eerste letters positief is en de x waarde van de laatste letter negatief waardoor ze een andere kant op zullen gaan.
 ``` js
 gsap.to('.header .letters:first-child', {
     x: () => -innerWidth * 3,
