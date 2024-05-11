@@ -195,7 +195,7 @@ Ik heb hier een component van gemaakt waarmee ik makkelijk de starttext en eindt
 
 ![letters animation](https://github.com/kosterm14/portfolio/assets/61830362/8d13376f-5994-488c-8551-0ff2aacbb829)
 
-De geanimeerde letters zorgen er om een of andere reden voor dat het niet scrollbaar is. Ik heb dit uiteindelijk gefixt maar nu heb ik het probleem dat de img veel lager begint dan de bedoeling was. Het hoort achter de letters te zijn zoals hierboven maar zoals hieronder te zien is komt de img pas als je al gescrollt hebt.
+De geanimeerde letters zorgen er om een of andere reden voor dat het bovenstaande voorbeeld niet scrollbaar is. Ik heb dit uiteindelijk gefixt maar nu heb ik het probleem dat de img veel lager begint dan de bedoeling was. Het hoort achter de letters te zijn zoals hierboven maar zoals hieronder te zien is komt de img pas als je al gescrollt hebt.
 
 ![low ani](https://github.com/kosterm14/portfolio/assets/61830362/008044d9-d6bc-40ac-9626-8a3c383db739)
 
