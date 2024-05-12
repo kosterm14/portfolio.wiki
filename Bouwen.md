@@ -318,7 +318,7 @@ Het probleem is dat dit gewoon een lijst is met links die naar de GitHub pagina 
 
 ### Data ophalen
 - https://www.youtube.com/watch?v=-kFyPaHNgXo&t=9s&ab_channel=Andy%27sTechTutorials
-- https://docs.github.com/en/rest?apiVersion=2022-11-28
+- https://docs.github.com/en/rest/repos/repos?apiVersion=2022-11-28#list-repositories-for-a-user
 
 ### Letter animatie
 - https://tobiasahlin.com/moving-letters/
