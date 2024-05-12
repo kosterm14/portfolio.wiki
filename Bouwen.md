@@ -301,5 +301,14 @@ In mijn portfolio wou ik dus ook zoiets doen. Dit heb ik geprobeerd met de volge
 Jammer genoeg werkte dit na veel trial en error niet dus moest ik iets anders gaan zoeken.
 
 ## Repo cards
+Ik was aan het experimenteren met kleine cards waar ik mijn repo's in zou zetten. Deze zou de gebruiker kunnen selecteren om meer info over de repo te krijgen.
+
+Dit zou er zo uitzien
+
+![repocards](https://github.com/kosterm14/portfolio/assets/61830362/eddf350f-9e9c-4398-a9be-a6ae6b04076b)
+
+Ik liep tegen heel veel issues aan zoals het heel moeilijk kunnen positioneren van de kaartjes. Ook na het sluiten van de kaartjes returnen ze niet naar hun oorspronkelijke positie. Ik heb het geprobeerd te verbergen voor de video maar je kunt in de video hierboven ook een beetje zien hoe de website shift door de kaartjes. Hiernaast zijn er zelfs nog meer issues.
+
+Deze issues zijn de reden dat ik ervoor kies dit idee ook te laten vallen en weer iets anders ga zoeken.
 
 ## Footer
