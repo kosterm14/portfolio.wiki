@@ -216,6 +216,8 @@ Deze importeer je hierna met dit command.
 
 `import { ScrollMagicPluginGsap } from 'scrollmagic-plugin-gsap';`
 
+Vergeet natuurlijk niet ook GSAP te installeren en importeren als je deze optie wil gebruiken. Ik heb [hier](https://github.com/kosterm14/portfolio/wiki/Bouwen#gsap-installatie) een uitleg hoe je dat doet.
+
 ``` svelte
 <script>
     import ScrollMagic from 'scrollmagic';
@@ -224,8 +226,6 @@ Deze importeer je hierna met dit command.
     import { gsap } from 'gsap';
 </script>
 ```
-
-Vergeet natuurlijk niet ook GSAP te installeren en importeren als je deze optie wil gebruiken. Ik heb [hier](https://github.com/kosterm14/portfolio/wiki/Bouwen#gsap-installatie) een uitleg hoe je dat doet.
 
 Ik heb hier voorheen al mee gewerkt in mijn we love web website. Ik had toen met ScrollMagic een simpel carousel gemaakt en deze gepint zodat het op het scherm bleef als de gebruiker verder scrolde. Ik heb ervoor gezorgd dat de x posities van de elementen 20% naar links verschoven elke scroll zodat het volgende element in de carousel in beeld kwam. Zo leek het voor de gebruiker alsof het carousel meescrolde.
 
