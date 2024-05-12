@@ -341,3 +341,4 @@ Ik ben er, [na wat googlen](https://github.com/orgs/community/discussions/24396)
 - https://www.youtube.com/watch?v=oz5aXZk4ugw&t=13s&ab_channel=Codegrid
 
 ### Footer
+- https://letude.group/
