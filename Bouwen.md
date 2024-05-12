@@ -315,10 +315,15 @@ Het probleem is dat dit gewoon een lijst is met links die naar de GitHub pagina 
 ## Footer
 
 ## Inspiratie - Bouwen
+
+### Data ophalen
 - https://www.youtube.com/watch?v=-kFyPaHNgXo&t=9s&ab_channel=Andy%27sTechTutorials
 - https://docs.github.com/en/rest?apiVersion=2022-11-28
-- https://gsap.com/docs/v3/Installation/?tab=npm&module=esm&method=private+registry&tier=free&club=false&require=false&trial=true&plugins=ScrollTrigger
+
+### Letter animatie
 - https://tobiasahlin.com/moving-letters/
+
+### Repo's weergeven
 - https://www.youtube.com/watch?v=AaO-LmExmkM&ab_channel=Codegrid
 - https://www.youtube.com/watch?v=cvvFbwVlVrM&t=19s&ab_channel=Codegrid
 - https://www.youtube.com/watch?v=2LtqP3OE12U&t=16s&ab_channel=Codegrid
