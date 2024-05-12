@@ -1,42 +1,11 @@
-- [Data ophalen in VS Code](https://github.com/kosterm14/portfolio/wiki/Bouwen#data-ophalen-in-vs-code)
 - [GSAP Installatie](https://github.com/kosterm14/portfolio/wiki/Bouwen#gsap-installatie)
 - [Landingspage](https://github.com/kosterm14/portfolio/wiki/Bouwen#landingspage)
 - [Letter animatie](https://github.com/kosterm14/portfolio/wiki/Bouwen#letter-animatie)
 - [Horizontal carousel](https://github.com/kosterm14/portfolio/wiki/Bouwen#horizontal-carousel)
 - [Repo cards](https://github.com/kosterm14/portfolio/wiki/Bouwen#repo-cards)
+- [Data ophalen in VS Code](https://github.com/kosterm14/portfolio/wiki/Bouwen#data-ophalen-in-vs-code)
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Bouwen#footer)
-
-## Data ophalen in VS Code
-Met onderstaande code fetch ik alle public repos van mijn GitHub account kosterm14 doormiddel van de GitHub api url. Deze apiUrl is dezelfde url als degene die ik aan het testen was in Postman in mijn vooronderzoek in de analyse fase. Als iemand deze code zou willen gebruiken zouden ze alleen mijn GitHub naam moeten vervangen met hun eigen.
-
-```svelte
-<script>
-    import { onMount } from 'svelte';
-
-    onMount(() => {
-        const username = 'kosterm14';
-	const apiUrl = `https://api.github.com/users/${username}/repos`;
-
-	fetch(apiUrl)
-		.then((response) => response.json())
-		.then((repos) => {
-			console.log(repos);
-		});
-});
-</script>
-```
-
-Ik console.log de repos en krijg ze zo allemaal te zien.
- 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/f6053489-4389-4b0e-9eaf-000f7f169b64" width= 70%>
-
-Ik haal hierna alle repo.url's, repo.names en repo.descriptions op uit de array en zet ik deze in een unordered list.
-
-Dit is wat je nu te zien krijgt op de website:
-
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/2c3512ba-ebd6-433e-8f18-95dff69944a7" width= 70%>
-
-Het probleem is dat dit gewoon een lijst is met links die naar de GitHub pagina van de repo's verwijzen. Ik wil de repo's embedded op de website hebben. Ook heb ik 42 repo's op mijn GitHub maar dit laat er maar 30 zien. Ik ben er, [na wat googlen](https://github.com/orgs/community/discussions/24396), achter gekomen dat de GitHub API automatisch pagination voor je doet en er expres maar 30 laat zien tenzij anders aangegeven. Ik heb de apiUrl query aangepast om er 50 te tonen door ?per_page=50 toe te voegen.
+- Inspiratie - Bouwen
 
 # De website
 ## GSAP Installatie
@@ -311,4 +280,46 @@ Ik liep tegen heel veel issues aan zoals het heel moeilijk kunnen positioneren v
 
 Deze issues zijn de reden dat ik ervoor kies dit idee ook te laten vallen en weer iets anders ga zoeken.
 
+## Data ophalen in VS Code
+Met onderstaande code fetch ik alle public repos van mijn GitHub account kosterm14 doormiddel van de GitHub api url. Deze apiUrl is dezelfde url als degene die ik aan het testen was in Postman in mijn vooronderzoek in de analyse fase. Als iemand deze code zou willen gebruiken zouden ze alleen mijn GitHub naam moeten vervangen met hun eigen.
+
+```svelte
+<script>
+    import { onMount } from 'svelte';
+
+    onMount(() => {
+        const username = 'kosterm14';
+	const apiUrl = `https://api.github.com/users/${username}/repos`;
+
+	fetch(apiUrl)
+		.then((response) => response.json())
+		.then((repos) => {
+			console.log(repos);
+		});
+});
+</script>
+```
+
+Ik console.log de repos en krijg ze zo allemaal te zien.
+ 
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/f6053489-4389-4b0e-9eaf-000f7f169b64" width= 70%>
+
+Ik haal hierna alle repo.url's, repo.names en repo.descriptions op uit de array en zet ik deze in een unordered list.
+
+Dit is wat je nu te zien krijgt op de website:
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/2c3512ba-ebd6-433e-8f18-95dff69944a7" width= 70%>
+
+Het probleem is dat dit gewoon een lijst is met links die naar de GitHub pagina van de repo's verwijzen. Ik wil de repo's embedded op de website hebben. Ook heb ik 42 repo's op mijn GitHub maar dit laat er maar 30 zien. Ik ben er, [na wat googlen](https://github.com/orgs/community/discussions/24396), achter gekomen dat de GitHub API automatisch pagination voor je doet en er expres maar 30 laat zien tenzij anders aangegeven. Ik heb de apiUrl query aangepast om er 50 te tonen door ?per_page=50 toe te voegen.
+
 ## Footer
+
+## Inspiratie - Bouwen
+https://www.youtube.com/watch?v=-kFyPaHNgXo&t=9s&ab_channel=Andy%27sTechTutorials
+https://docs.github.com/en/rest?apiVersion=2022-11-28
+https://gsap.com/docs/v3/Installation/?tab=npm&module=esm&method=private+registry&tier=free&club=false&require=false&trial=true&plugins=ScrollTrigger
+https://tobiasahlin.com/moving-letters/
+https://www.youtube.com/watch?v=AaO-LmExmkM&ab_channel=Codegrid
+https://www.youtube.com/watch?v=cvvFbwVlVrM&t=19s&ab_channel=Codegrid
+https://www.youtube.com/watch?v=2LtqP3OE12U&t=16s&ab_channel=Codegrid
+https://www.youtube.com/watch?v=oz5aXZk4ugw&t=13s&ab_channel=Codegrid
