@@ -26,8 +26,8 @@ Ten slot register ik de plugin om ervoor te zorgen dat het goed samen werkt met 
 
 ```svelte
 <script>
-    import { gsap } from "gsap";
-    import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
+    import { gsap } from 'gsap';
+    import { ScrollTrigger } from 'gsap/dist/ScrollTrigger';
 
     gsap.registerPlugin(ScrollTrigger);
 </script>
@@ -215,6 +215,15 @@ Om dit te combineren met GSAP heb je hiernaast ook de ScrollMagic GSAP plugin no
 Deze importeer je hierna met dit command.
 
 `import { ScrollMagicPluginGsap } from 'scrollmagic-plugin-gsap';`
+
+``` svelte
+<script>
+    import ScrollMagic from 'scrollmagic';
+    import { ScrollMagicPluginGsap } from 'scrollmagic-plugin-gsap';
+
+    import { gsap } from 'gsap';
+</script>
+```
 
 Vergeet natuurlijk niet ook GSAP te installeren en importeren als je deze optie wil gebruiken. Ik heb [hier](https://github.com/kosterm14/portfolio/wiki/Bouwen#gsap-installatie) een uitleg hoe je dat doet.
 
