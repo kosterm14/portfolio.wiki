@@ -3,6 +3,7 @@
 - [Letter animatie](https://github.com/kosterm14/portfolio/wiki/Bouwen#letter-animatie)
 - [Horizontal carousel](https://github.com/kosterm14/portfolio/wiki/Bouwen#horizontal-carousel)
 - [Repo cards](https://github.com/kosterm14/portfolio/wiki/Bouwen#repo-cards)
+- Cyd's grid
 - [Data ophalen in VS Code](https://github.com/kosterm14/portfolio/wiki/Bouwen#data-ophalen-in-vs-code)
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Bouwen#footer)
 - [Inspiratie - Bouwen](https://github.com/kosterm14/portfolio/wiki/Bouwen#inspiratie---bouwen)
@@ -289,6 +290,34 @@ Ik liep tegen heel veel issues aan zoals het heel moeilijk kunnen positioneren v
 
 Deze issues zijn de reden dat ik ervoor kies dit idee ook te laten vallen en weer iets anders ga zoeken.
 
+## Cyd's grid
+Ik zat te scrollen op [Cyd's portfolio website](https://cydstumpel.nl/) en kwam zo op haar twitter. Ik vond hier [een tweet](https://x.com/cydstumpel/status/1677680027431845889) over een CSS only grid wat ze gemaakt heeft waarin ze foto's animeert. Ik heb [de codepen](https://codepen.io/Sidstumple/pen/mdQBBrm) bekeken en heb de keuze gemaakt dit als inspiratie te gebruiken om ook mijn repo's op een soortgelijke manier te weergeven.
+
+Ik begin door een array te maken waarin ik een image 42 keer loop. Dit omdat ik 42 repo's heb op mijn github en een img wil voor elke repo.
+
+``` svelte
+<script>
+    let images = ['img1.webp'];
+    let repetitions = 42;
+</script>
+
+<section class="grid">
+    {#each Array(repetitions) as _, i (i)}
+        {#each images as image (image)}
+            <div class="img">
+                <button>
+                    <img src={image} alt={`Image ${image}`} />
+                </button>
+            </div>
+        {/each}
+    {/each}
+</section>
+```
+
+Ik zet hier Cyd's CSS op en het komt er dan zo uit te zien.
+
+![42 grid](https://github.com/kosterm14/portfolio/assets/61830362/d1387ccd-1785-4682-b476-f4facdaf9e6b)
+
 ## Data ophalen in VS Code
 Met onderstaande code fetch ik alle public repos van mijn GitHub account kosterm14 doormiddel van de GitHub api url. Deze apiUrl is dezelfde url als degene die ik aan het testen was in Postman in mijn vooronderzoek in de analyse fase. Als iemand deze code zou willen gebruiken zouden ze alleen mijn GitHub naam moeten vervangen met hun eigen.
 
@@ -339,6 +368,8 @@ Ik ben er, [na wat googlen](https://github.com/orgs/community/discussions/24396)
 - https://www.youtube.com/watch?v=cvvFbwVlVrM&t=19s&ab_channel=Codegrid
 - https://www.youtube.com/watch?v=2LtqP3OE12U&t=16s&ab_channel=Codegrid
 - https://www.youtube.com/watch?v=oz5aXZk4ugw&t=13s&ab_channel=Codegrid
+- https://codepen.io/Sidstumple/pen/mdQBBrm
 
 ### Footer
 - https://letude.group/
+- https://partners.fdnd.nl/design-challenge/sprint-12#aanmelden
