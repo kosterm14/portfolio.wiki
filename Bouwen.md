@@ -3,7 +3,7 @@
 - [Letter animatie](https://github.com/kosterm14/portfolio/wiki/Bouwen#letter-animatie)
 - [Horizontal carousel](https://github.com/kosterm14/portfolio/wiki/Bouwen#horizontal-carousel)
 - [Repo cards](https://github.com/kosterm14/portfolio/wiki/Bouwen#repo-cards)
-- Cyd's grid
+- [Cyd's grid](https://github.com/kosterm14/portfolio/wiki/Bouwen#cyds-grid)
 - [Data ophalen in VS Code](https://github.com/kosterm14/portfolio/wiki/Bouwen#data-ophalen-in-vs-code)
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Bouwen#footer)
 - [Inspiratie - Bouwen](https://github.com/kosterm14/portfolio/wiki/Bouwen#inspiratie---bouwen)
