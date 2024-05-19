@@ -318,7 +318,7 @@ Ik zet hier Cyd's CSS op en het komt er dan zo uit te zien.
 
 ![42 grid](https://github.com/kosterm14/portfolio/assets/61830362/d1387ccd-1785-4682-b476-f4facdaf9e6b)
 
-Ik ga hier in plaats van deze placeholder images mijn repo's laten zien!
+Ik ga hier in plaats van deze placeholder images mijn repo's laten zien door mijn data op te halen met behulp van de GitHub api.
 
 ## Data ophalen in VS Code
 Met onderstaande code fetch ik alle public repos van mijn GitHub account kosterm14 doormiddel van de GitHub api url. Deze apiUrl is dezelfde url als degene die ik aan het testen was in Postman in mijn vooronderzoek in de analyse fase. Als iemand deze code zou willen gebruiken zouden ze alleen mijn GitHub naam moeten vervangen met hun eigen.
