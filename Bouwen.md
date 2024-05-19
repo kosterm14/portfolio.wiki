@@ -318,6 +318,8 @@ Ik zet hier Cyd's CSS op en het komt er dan zo uit te zien.
 
 ![42 grid](https://github.com/kosterm14/portfolio/assets/61830362/d1387ccd-1785-4682-b476-f4facdaf9e6b)
 
+Ik ga hier in plaats van deze placeholder images mijn repo's laten zien!
+
 ## Data ophalen in VS Code
 Met onderstaande code fetch ik alle public repos van mijn GitHub account kosterm14 doormiddel van de GitHub api url. Deze apiUrl is dezelfde url als degene die ik aan het testen was in Postman in mijn vooronderzoek in de analyse fase. Als iemand deze code zou willen gebruiken zouden ze alleen mijn GitHub naam moeten vervangen met hun eigen.
 
@@ -353,6 +355,11 @@ Het probleem is dat dit gewoon een lijst is met links die naar de GitHub pagina 
 Ik ben er, [na wat googlen](https://github.com/orgs/community/discussions/24396), achter gekomen dat de GitHub API automatisch pagination voor je doet en er expres maar 30 laat zien tenzij anders aangegeven. Ik heb de apiUrl query aangepast om er 50 te tonen door ?per_page=50 toe te voegen.
 
 ## Footer
+Ik heb op google wat websites bekeken om inspiratie op te doen voor een coole unieke footer en vond zo [deze website](https://letude.group/). Ik wil dit effect ook maken voor mijn footer. Ik denk dat ik dit kan doen met een parallax.
+
+![footer parallax](https://github.com/kosterm14/portfolio/assets/61830362/88c40500-3dc1-4fd6-b510-b418b8f9afb9)
+
+Nieuw idee! Na een presentatie van Joost over forms heb ik besloten een form in mijn footer te zetten. Je kunt dan de footer in en uitklappen om deze form te verbergen of te laten zien.
 
 ## Inspiratie - Bouwen
 
