@@ -361,6 +361,32 @@ Ik heb op google wat websites bekeken om inspiratie op te doen voor een coole un
 
 Nieuw idee! Na een presentatie van Joost over forms heb ik besloten een form in mijn footer te zetten. Je kunt dan de footer in en uitklappen om deze form te verbergen of te laten zien.
 
+Ik begon door een simpele form te maken
+
+```svelte
+<form action="">
+	<fieldset>
+        <h1>Leave a message:)</h1>
+		<legend>Gegevens</legend>
+		<label for="name">Name</label>
+		<input type="text" required name="name" id="name" />
+
+		<label for="email">Email</label>
+		<input type="email" required name="email" id="email" />
+
+        <legend>Opdracht</legend>
+        <label for="text">Message</label>
+        <textarea name="text" required id="text"></textarea>
+
+        <button type="submit">Submit</button>
+	</fieldset>
+</form>
+```
+
+![image](https://github.com/kosterm14/portfolio/assets/61830362/03cc85da-2101-4328-bb28-18b45b48634b)
+
+
+
 ## Inspiratie - Bouwen
 
 ### Data ophalen
