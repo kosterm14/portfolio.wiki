@@ -383,9 +383,7 @@ Ik begon door een simpele form te maken
 </form>
 ```
 
-![image](https://github.com/kosterm14/portfolio/assets/61830362/03cc85da-2101-4328-bb28-18b45b48634b)
-
-
+![image](https://github.com/kosterm14/portfolio/assets/61830362/b7cddb1a-9ac2-46ca-8797-95b41ee5f052)
 
 ## Inspiratie - Bouwen
 
