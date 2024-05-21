@@ -404,3 +404,4 @@ Ik begon door een simpele form te maken
 ### Footer
 - https://letude.group/
 - https://partners.fdnd.nl/design-challenge/sprint-12#aanmelden
+- https://kit.svelte.dev/docs/form-actions#progressive-enhancement
