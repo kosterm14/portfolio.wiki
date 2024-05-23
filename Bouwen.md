@@ -421,7 +421,7 @@ Zo heb je een knop die zich altijd rechtsonder het scherm bevind waarmee de gebr
 
 ### Hygraph
 
-### Progressive enhancement
+## Progressive enhancement
 
 ## Inspiratie - Bouwen
 
