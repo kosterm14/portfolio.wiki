@@ -8,6 +8,7 @@
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Bouwen#footer)
 - [Hygraph](https://github.com/kosterm14/portfolio/wiki/Bouwen#hygraph)
 - [Progressive enhancement](https://github.com/kosterm14/portfolio/wiki/Bouwen#progressive-enhancement)
+- Knelpunten
 - [Inspiratie - Bouwen](https://github.com/kosterm14/portfolio/wiki/Bouwen#inspiratie---bouwen)
 
 # De website
@@ -424,6 +425,17 @@ Zo heb je een knop die zich altijd rechtsonder het scherm bevind waarmee de gebr
 ## Hygraph
 
 ## Progressive enhancement
+
+## Knelpunten
+### Bouwen
+Dingen waar ik tegenaan liep tijdens het bouwen van deze website
+
+### Mogelijke oplossingen
+
+### Toekomst
+Knelpunten voor als ik ooit nog verder zou gaan met deze website
+
+### Mogelijke oplossingen
 
 ## Inspiratie - Bouwen
 
