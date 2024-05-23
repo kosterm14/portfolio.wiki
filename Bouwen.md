@@ -6,6 +6,8 @@
 - [Cyd's grid](https://github.com/kosterm14/portfolio/wiki/Bouwen#cyds-grid)
 - [Data ophalen in VS Code](https://github.com/kosterm14/portfolio/wiki/Bouwen#data-ophalen-in-vs-code)
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Bouwen#footer)
+- [Hygraph](https://github.com/kosterm14/portfolio/wiki/Bouwen#hygraph)
+- [Progressive enhancement](https://github.com/kosterm14/portfolio/wiki/Bouwen#progressive-enhancement)
 - [Inspiratie - Bouwen](https://github.com/kosterm14/portfolio/wiki/Bouwen#inspiratie---bouwen)
 
 # De website
@@ -419,7 +421,7 @@ Zo heb je een knop die zich altijd rechtsonder het scherm bevind waarmee de gebr
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/4a3a0093-5b47-45a5-8d51-990b731bf470" width= 20%>
 
-### Hygraph
+## Hygraph
 
 ## Progressive enhancement
 
