@@ -1,7 +1,7 @@
-- Week 0
-- Week 1
-- Week 2
-- Week 3
+- [Week 0](https://github.com/kosterm14/portfolio/wiki/Javascript-Boekenclub#week-0)
+- [Week 1](https://github.com/kosterm14/portfolio/wiki/Javascript-Boekenclub#week-1)
+- [Week 2](https://github.com/kosterm14/portfolio/wiki/Javascript-Boekenclub#week-2)
+- [Week 3](https://github.com/kosterm14/portfolio/wiki/Javascript-Boekenclub#week-3)
 
 ## Week 0
 ### 13/05
