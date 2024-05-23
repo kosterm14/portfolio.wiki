@@ -385,6 +385,44 @@ Ik begon door een simpele form te maken
 
 ![image](https://github.com/kosterm14/portfolio/assets/61830362/b7cddb1a-9ac2-46ca-8797-95b41ee5f052)
 
+### Popover
+Ik heb de form wat styling gegeven en deze doormiddel van een [popover](https://www.w3schools.com/tags/att_popover.asp) verborgen.
+
+```svelte
+<div class="popover-container">
+    <button popovertarget="footer-popover">Leave a Message</button>
+    <div popover id="footer-popover">
+        <form method="POST">
+            <fieldset>
+                <h1>Leave a message:)</h1>
+                <legend>Gegevens</legend>
+                <label for="name">Name</label>
+                <input type="text" required name="name" id="name" />
+
+                <label for="email">Email</label>
+                <input type="email" required name="email" id="email" />
+
+                <legend>Opdracht</legend>
+                <label for="text">Message</label>
+                <textarea name="text" required id="text"></textarea>
+
+                <button type="submit">Submit</button>
+	    </fieldset>
+	</form>
+    </div>
+</div>
+```
+
+Zo heb je een knop die zich altijd rechtsonder het scherm bevind waarmee de gebruiker ten alle tijden een bericht achter kan laten.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/3f118d8b-c02d-4116-9d07-e5c224eda0de" width= 20%>
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/4a3a0093-5b47-45a5-8d51-990b731bf470" width= 20%>
+
+### Hygraph
+
+### Progressive enhancement
+
 ## Inspiratie - Bouwen
 
 ### Data ophalen
