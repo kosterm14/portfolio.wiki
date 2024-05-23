@@ -418,9 +418,7 @@ Ik heb de form wat styling gegeven en deze doormiddel van een [popover](https://
 
 Zo heb je een knop die zich altijd rechtsonder het scherm bevind waarmee de gebruiker ten alle tijden een bericht achter kan laten.
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/3f118d8b-c02d-4116-9d07-e5c224eda0de" width= 20%>
-
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/4a3a0093-5b47-45a5-8d51-990b731bf470" width= 20%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/c8ea8ec1-8238-4f92-9232-626b17ea4f16" width= 70%>
 
 ## Hygraph
 
