@@ -7,14 +7,14 @@
 ### 13/05
 David heeft een bericht gestuurd in de FDND Agency teams chat dat hij een Javascript boekenclub wil beginnen. Hij wil het boek "[You Don't Know JS Yet: Get Started](https://github.com/kosterm14/portfolio/files/15420247/you-dont-know-js-yet-get-started.pdf)" van Kyle Simpson gaan lezen en bespreken.
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/7ec46bb6-3c5f-4e91-94fd-5e1f309434b3" width= 50%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/7ec46bb6-3c5f-4e91-94fd-5e1f309434b3" width= 55%>
 
 Ik ben zelf totaal niet goed genoeg in Javascript en denk er aan om lid te worden van de club. Ik kan deze Javascript kennis goed gebruiken en als David me hier mee kan helpen door het samen met me te leren is dat een leuke bonus.
 
 ### 15/05
 Joost gaf vandaag een presentatie over het progressively enhancen van formulieren. Hier kwam ook Javascript bij kijken en ik merkte vandaag echt hoe weinig ik hier eigenlijk van weet. Hij had het over allemaal termen als hoisting en scopes waar ik nooit van gehoord heb.
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/241b0d9a-7ee3-482e-82fa-a7cd787edc31" width= 50%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/241b0d9a-7ee3-482e-82fa-a7cd787edc31" width= 55%>
 
 ### 21/05
 Ik heb David vandaag benaderd om deel te worden van de boekenclub. Ik ben blijkbaar de eerste die zich aangesloten heeft. Ik heb met David afgesproken om elke week een meeting te houden voor de boekenclub waarin we samen door het boek gaan en bespreken wat we de voorafgaande week geleerd hebben.
@@ -22,6 +22,8 @@ Ik heb David vandaag benaderd om deel te worden van de boekenclub. Ik ben blijkb
 ## Week 1
 ### 23/05
 Vandaag was de eerste club meeting! Ik ging met David en nieuwe leden Badr, Rayan en Danique het boek bespreken. In het boek informeert auteur Kyle Simpson de lezer over wat Javascript nou precies is en worden de basics uitgelegd. We gingen gezamelijk door de hoofdstukken lezen en hebben hier veel van opgestoken.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/4399c5ff-5b69-491d-88f3-39d083686e39" width= 40%>
 
 ### Waarom heet het Javascript
 De naam Javascript is eigenlijk gewoon een marketing truc! Toen de bedenker Brendan Eich de taal bedacht had het project de code-naam Mocha. Maar toen de tijd kwam om een echte naam te kiezen werd er gekozen voor Javascript, waarom is dat? De initiële doelgroep was eigenlijk grotendeels Java programmeurs en het woord script was in die tijd een populair woord om te verwijzen naar light weight programma's.
