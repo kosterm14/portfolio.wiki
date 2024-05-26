@@ -89,7 +89,7 @@ actors[2] = "Tom Cruise"; // OK :(
 actors = []; // Error!
 ```
 
-In simpele woorden: Je kunt dingen toevoegen, maar niet verwijderen.
+In simpele woorden: Je kunt dingen toevoegen, maar niet verwijderen of wijzigen.
 
 ### Hoisting
 Dit hebben we niet gezamelijk besproken maar ik vroeg me zelf gewoon af wat het betekende dus ik heb het na de club meeting nog even onderzocht. Hoisting is een Javascript mechanisme wat ervoor zorgt dat variabelen en functie declaraties naar de top van de scope verplaatst worden voordat de code execute.
