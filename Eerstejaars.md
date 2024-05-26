@@ -1,6 +1,10 @@
+## Pull Request Review (24/05)
+
 https://github.com/KaanKalmi/CrossMarx-S11/pull/26
 
 https://github.com/DamianR2004/pleasurable-ui/pull/4
+
+## Links om ze te helpen
 
 https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/
 
