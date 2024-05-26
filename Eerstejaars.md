@@ -2,6 +2,8 @@
 
 https://github.com/KaanKalmi/CrossMarx-S11/pull/26
 
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting
+
 https://github.com/DamianR2004/pleasurable-ui/pull/4
 
 ## Links om ze te helpen
