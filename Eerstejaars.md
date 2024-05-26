@@ -7,7 +7,9 @@ Ik heb vandaag de eerstejaars studenten geholpen door hun pull requests te revie
 Ik legde ze in mijn review uit hoe je het best PR's kunt maken en wat de inhoud moet zijn. Ook heb ik een voorbeeld laten zien van mijn eigen PR zodat ze wat inspiratie hadden.
 
 ## Links om ze te helpen
-Ik heb sommige studenten zelfs nog wat extra hulp gestuurd door ze te linken naar handige artikelen die ze goed kunnen gebruiken. Dit zijn artikelen die wij vorig jaar ook kregen dus ze zijn sowieso bruikbaar.
+Ik heb sommige studenten die wat minder wisten zelfs nog wat extra hulp gestuurd door ze te linken naar handige artikelen die ze goed kunnen gebruiken. Dit zijn artikelen die wij vorig jaar ook kregen dus ze zijn sowieso bruikbaar.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/38cbdfdb-af00-4dd1-89a9-6ac8979f42c9" width= 50%>
 
 [De eerste link](https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/) is een artikel over het verbeteren van de user interface van hun websites met behulp van de ui stack. Dit is een link die koop ons vorig jaar stuurde en dit leek me handig om met de eerstejaars te delen omdat ze net een nieuwe sprint gestart zijn over UI.
 
