@@ -104,3 +104,22 @@ function testFunctie() {
     console.log("text");
 }
 ```
+
+## Week 2
+### 30/05
+We gingen vandaag weer samenzitten voor de tweede Javascript club meeting. De nieuwe leden Ivar, Trisjan en Duneya deden vandaag ook mee. We gingen gezamelijk verder waar we vorige week gebleven waren. Deze week was wat technischer dan de vorige en dus wat moeilijker te begrijpen, maar doordat we elkaar constant hielpen en dingen aan elkaar uit aan het leggen waren tijdens het lezen zijn we er toch door gekomen.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/83b5b1ff-37d5-46c8-84d9-fee412cfd7f9" width= 35%>
+
+### Hoisting part 2
+Ik ben er achter gekomen dat hoisting dieper is dan ik eerste dacht. Hoisting werkt niet met let en const. Ze worden wel naar de top van de scope verplaatst maar kunnen pas na declaratie gebruikt worden. Hoisting is dus alleen voor var en functie declaraties. Maar deze twee soorten hoisting werken beide anders.
+
+### Function hoisting vs Variable hoisting
+
+
+
+### Functions
+
+### Functions vs Procedures
+
+###
