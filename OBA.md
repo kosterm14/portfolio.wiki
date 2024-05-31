@@ -1,5 +1,5 @@
 - [Opdrachtgever](https://github.com/kosterm14/portfolio/wiki/OBA#opdrachtgever)
-- Designs
+- [Designs](https://github.com/kosterm14/portfolio/wiki/OBA#designs)
 - View transitions API
 
 ## Opdrachtgever
