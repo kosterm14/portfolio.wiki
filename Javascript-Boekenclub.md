@@ -112,14 +112,190 @@ We gingen vandaag weer samenzitten voor de tweede Javascript club meeting. De ni
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/83b5b1ff-37d5-46c8-84d9-fee412cfd7f9" width= 35%>
 
 ### Hoisting part 2
-Ik ben er achter gekomen dat hoisting dieper is dan ik eerste dacht. Hoisting werkt niet met let en const. Ze worden wel naar de top van de scope verplaatst maar kunnen pas na declaratie gebruikt worden. Hoisting is dus alleen voor var en functie declaraties. Maar deze twee soorten hoisting werken beide anders.
+Ik ben er tijdens het schrijven van de week 2 notes achter gekomen dat hoisting wat dieper is dan ik eerst dacht. Hoisting werkt niet met let en const. Ze worden wel naar de top van de scope verplaatst maar komen terecht in een "temporal dead zone". Hoisting is dus alleen voor var en functie declaraties. Wel moet je erop letten dat deze twee soorten hoisting beide net iets anders werken.
 
 ### Function hoisting vs Variable hoisting
+In onderstaande code heb ik het voorbeeld van hoisting part 1 gekopieerd. Hoisting met functies werkt gewoon zoals we al kennen. De functie declaratie wordt naar de top van de scope verplaatst en deze kun je hierna dus gewoon oproepen.
+
+```js
+testFunctie();
+// text
+
+function testFunctie() {
+    console.log("text");
+}
+```
+
+Dit werkt echter net iets anders voor het hoisten van variabelen. In onderstaand voorbeeld probeer ik de var x te console loggen voordat deze gedeclareerd is net zoals ik deed in het function hoisting voorbeeld hierboven. Dit werkt echter niet in dit geval. Dit komt omdat alleen de declaratie van de variabel wordt gehoist, niet de initialisatie.
+
+```js
+console.log(x) // undefined
+
+var x = 1;
+```
+
+Wat betekent dit? Declaratie is het maken van de variabel, initialisatie is het geven van een waarde aan deze variabel. In onderstaand voorbeeld is de declaratie dus 'var x;' en is de initialisatie 'x = 1;'. Zoals eerder gezegd wordt alleen de declaratie gehoist en niet de initialisatie. Je moet er dus voor zorgen dat de initialisatie al bovenaan staat want deze zal niet voor je verplaatst worden.
+
+In het bovenstaande voorbeeld worden de declaratie en de initialisatie in dezelfde regel gedaan. Omdat alleen de declaratie gehoist wordt zorgt dit ervoor dat er geen initialisatie is op het moment dat de console.log aangeroepen wordt. De x waarde is dus niet geinitialiseerd en is dus undefined. In het onderstaande voorbeeld heeft de x wel een waarde omdat de initialisatie bovenaan de scope staat geschreven en de declaratie naar de top van de scope gehoist wordt.
+
+```js
+x = 1; (initialisatie)
+
+console.log(x) // 1
+
+var x; (declaratie)
+```
+
+### Andere vormen van declaratie
+Naast de bekende var, let en const zijn er ook andere syntax die variabelen declareren. Voorbeelden hiervan zijn function en catch.
+
+In onderstaand voorbeeld uit het boek is te zien dat function de identifier(voor een uitleg van wat een identifier is lees door) 'hello' declareerd met de parameter name. Deze parameter bestaat alleen in de functie waarin hij gemaakt is en zal dus alleen bruikbaar zijn in de functie hello. We hebben bij de let uitleg van week 1 al eerder gehoord van block scoping en hier gebeurd bijna hetzelfde, nu is het echter function scoping omdat het in een functie gebeurt. De identifier hello zal zich daarintegen voordoen alsof het gedeclareerd werd in een var en is wel overal bruikbaar.
+
+```js
+function hello(name) {
+     console.log(`Hello, ${ name }.`);
+}
+
+hello("Kyle");
+// Hello, Kyle.
+```
+
+In nog een voorbeeld uit het boek hieronder is te zien dat catch het variabel 'err' declareerd. Dit variabel is block scoped en bestaat alleen in de catch. Net alsof het door een let gedeclareerd was.
+
+```js
+try {
+    someError();
+}
+
+catch (err) {
+    console.log(err);
+}
+```
+
+### Identifiers vs Variables
+In het 'Andere vormen van declaratie' gedeelte gebruik ik opeens het woord identifier maar wat is dit nou eigenlijk? Het boek legt dit niet goed genoeg uit maar ik heb hier zelf wat onderzoek naar gedaan. het verschil tussen identifiers en variables is heel vaag en onbelangrijk en je kunt dit stuk eigenlijk gewoon negeren maar als je het toch wilt weten lees door I guess.
+
+Het verschil tussen identifiers en variables is ongeveer hetzelfde als het verschil tussen namen en mensen. In onderstaand voorbeeld is 'totaal' de identifier van de variable die de totale waarden van x + y bevat. Het is basically hetzelfde, maar het is dus ongeveer de naam van de variabel die de waarde bevat. De naam van de persoon. De persoon en zijn naam zijn hetzelfde maar eigenlijk anders als je begrijpt wat ik bedoel. Jij bent je naam niet, je naam is een identifier van jou als persoon. Ook al zijn ze beide hetzelfde.
+
+```js
+let x = 5;
+let y = 10;
+let totaal = x + y;
+```
+
+### Procedures
+
+
+In het boek worden procedures uitgelegd als een collectie van statements die voldoen aan minimaal een van de volgende drie criteria:
+- Die een of meerdere keren aangeroepen kunnen worden
+- Waar een waarde meegegeven aan kan worden (input)
+- Die een of meerdere waarden terug kan geven (output)
 
 
 
-### Functions
+### Comparisons
+### =
+Single-equals zijn er om waarden aan variabelen te geven.
 
-### Functions vs Procedures
+```js
+var x = 5;
+```
 
-###
+### ==
+Double-equals worden gebruikt voor een vergelijking met 'loose-equality'. Deze vergelijking is zoals de naam aanduidt niet heel strict. Er worden veel dingen achter de schermen gedaan zoals onder anderen het converten van strings naar numbers en true naar 1 (false naar 0). Hierdoor kunnen veel fouten voorkomen doordat soortgelijke waarden gezien worden als hetzelfde.
+
+```js
+42 == "42"; // true
+1 == true; // true
+```
+
+### ===
+Triple-equals worden gebruikt voor een vergelijking met 'strict-equality'. Deze vergelijking is juist wel strict. Er zal hier niks geconvert worden achter de schermen en de waarden moeten dus gelijk zijn aan elkaar.
+
+```js
+42 === "42"; // false
+1 === true; // false
+```
+
+Er zijn twee special cases met deze strict equality comparisons. NaN (Not a Number) word niet als equal gezien met NaN en 0 wordt gezien als een equal van -0.
+
+```js
+NaN === NaN; // false
+0 === -0; // true
+```
+
+#### ====
+Om deze special cases te voorkomen kan gebruik gemaakt worden van de meest stricte versie van vergelijking, Object.is(). Een vergelijking met Object.is zal niet kijken of twee waarden gelijk zijn aan elkaar zoals de vorige comparisons. Object.is() zal kijken of de twee waarden hetzelfde zijn. Door deze strictheid kun je Object.is() zien als een quadruple-equals.
+
+```js
+console.log(Object.is(NaN, NaN));
+// true
+
+console.log(Object.is(-0, 0));
+// false
+```
+
+### For loops
+Voor het loopen van functies kun je een for loop gebruiken. Hierin kun je zelf bepalen hoeveel iteraties er zullen zijn door condities te bepalen waar de loop aan moet voldoen. Dit is handig voor een situatie waarin je een functie wilt blijven loopen tot een conditie niet meer klopt. Hieronder is een voorbeeld van een for loop uit het boek te vinden waarin een for loop 3 keer zal runnen.
+
+- De let i is standaard 0
+- Zolang de waarde van i lager is dan de lengte van de array (in dit geval 4) zal de loop doorgaan.
+- Zolang de huidige waarde van arr lager is dan 500 zal de loop doorgaan. Dit is dus zolang i kleiner is dan 3 met de waarden in deze array.
+- Elke keer dat de condities kloppen zal de waarde van i + 1 gaan.
+
+Eerste iteratie: 
+- i = 0
+- De lengte van de array is 4, 0 < 4
+- De huidige waarde van arr is nu 1 (i = 0), 1 < 500
+- Eerste iteratie compleet, i++ (i is nu 1)
+
+Tweede iteratie:
+- i = 1
+- De lengte van de array is 4, 1 < 4
+- De huidige waarde van arr is nu 10 (i = 1), 10 < 500
+- Tweede iteratie compleet, i++ (i is nu 2)
+
+Derde iteratie:
+- i = 2
+- De lengte van de array is 4, 2 < 4
+- De huidige waarde van arr is nu 100 (i = 2), 100 < 500
+- Derde iteratie compleet, i++ (i is nu 3)
+
+Vierde iteratie:
+- i = 3
+- De lengte van de array is 4, 3 < 4
+- De huidige waarde van arr is nu 1000 (i = 3), 1000 > 500
+- Vierde iteratie niet gelukt, 1000 > 500
+
+Deze for loop runt 3 keer dus.
+
+```js
+var arr = [ "1", "10", "100", "1000" ];
+
+for (let i = 0; i < arr.length && arr[i] < 500; i++) {
+    // will run 3 times
+}
+```
+
+### Relational comparison
+Naast = kent iedereen < en >. Kleiner dan en groter dan natuurlijk. Je kunt deze combineren in een <= en >= (kleiner dan of gelijk aan/groter dan of gelijk aan)
+
+```js
+1 > 0
+1 < 2
+
+1 <= 1
+1 <= 2
+
+1 >= 1
+1 >= 0
+```
+
+Simpel toch? In het geval van vergelijking met relational operators tussen twee strings kunnen echter rare dingen gebeuren. In onderstaand voorbeeld uit het boek is te zien dat y(9) groter dan x(10) is. Hoe komt dit? In het geval van vergelijking tussen twee strings met relational operators zal er alleen gekeken worden naar het eerste karakter in de string. In dit geval zal er dus een vergelijking plaatsvinden tussen de unicode waarden van 1(49) en 9(57). 49 < 57 en hierdoor zal x < y dus true zijn.
+
+```js
+var x = "10";
+var y = "9";
+
+x < y; // true, watch out!
+```
