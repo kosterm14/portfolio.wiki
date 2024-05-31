@@ -15,7 +15,7 @@ Ik ging donderdag 16 mei naar [fronteers](https://www.meetup.com/fronteers-nl/ev
 
 Ik heb Krijn verteld dat ik de API wou gebruiken en hij stuurde me [deze](https://daverupert.com/2023/05/getting-started-view-transitions/) getting started with view transitions guide die ik heb doorgelezen. Ook stuurde hij me [deze](https://developer.chrome.com/blog/view-transitions-update-io24?hl=nl) view transition update logs en vertelde hij me het verschil tussen single page en multi page view transitions.
 
-Ik heb de [MDN docs](https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API) een beetje doorgelezen maar ik heb voornamelijk met behulp van de [svelte docs](https://svelte.dev/blog/view-transitions) view transitions werkend gekregen in svelte. Ik heb dit gedaan door de volgende code in mijn +layout.svelte te zetten. 
+Ik heb de [MDN docs](https://developer.mozilla.org/en-US/docs/Web/API/View_Transitions_API) een beetje doorgelezen maar ik heb voornamelijk met behulp van de [Svelte docs](https://svelte.dev/blog/view-transitions) view transitions werkend gekregen in svelte. Ik heb dit gedaan door de volgende code in mijn +layout.svelte te zetten. 
 
 Deze code zorgt ervoor dat als view transitions niet gesupport worden door de browser dat de functie niet uitgevoerd wordt. Als view transitions wel gesupport worden door de browser zal het bij elke navigatie de view transition starten.
 
