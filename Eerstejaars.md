@@ -1,3 +1,6 @@
+- Pull Request Review (24/05)
+- Links om ze te helpen
+
 ## Pull Request Review (24/05)
 Ik heb vandaag de eerstejaars studenten geholpen door hun pull requests te reviewen. Ze maakten vandaag voor het eerst PR's en ik legde ze uit hoe je dit doet en reviewde dit hierna. Ik heb twee groepjes geholpen met een PR:
 
