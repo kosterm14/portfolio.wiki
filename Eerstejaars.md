@@ -1,5 +1,5 @@
 - [Pull Request Review (24/05)](https://github.com/kosterm14/portfolio/wiki/Eerstejaars#pull-request-review-2405)
-- Links om ze te helpen
+- [Links om ze te helpen](https://github.com/kosterm14/portfolio/wiki/Eerstejaars#links-om-ze-te-helpen)
 
 ## Pull Request Review (24/05)
 Ik heb vandaag de eerstejaars studenten geholpen door hun pull requests te reviewen. Ze maakten vandaag voor het eerst PR's en ik legde ze uit hoe je dit doet en reviewde dit hierna. Ik heb twee groepjes geholpen met een PR:
