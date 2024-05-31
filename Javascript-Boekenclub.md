@@ -149,7 +149,7 @@ var x; (declaratie)
 ### Andere vormen van declaratie
 Naast de bekende var, let en const zijn er ook andere syntax die variabelen declareren. Voorbeelden hiervan zijn function en catch.
 
-In onderstaand voorbeeld uit het boek is te zien dat function de identifier(voor een uitleg van wat een identifier is lees door) 'hello' declareerd met de parameter name. Deze parameter bestaat alleen in de functie waarin hij gemaakt is en zal dus alleen bruikbaar zijn in de functie hello. We hebben bij de let uitleg van week 1 al eerder gehoord van block scoping en hier gebeurd bijna hetzelfde, nu is het echter function scoping omdat het in een functie gebeurt. De identifier hello zal zich daarintegen voordoen alsof het gedeclareerd werd in een var en is wel overal bruikbaar.
+In onderstaand voorbeeld uit het boek is te zien dat function de identifier(voor een uitleg van wat een identifier is lees door) 'hello' declareerd met de parameter name. Een parameter is eigenlijk een local variable in de functie. Deze parameter bestaat alleen in de functie waarin hij gemaakt is en zal dus alleen bruikbaar zijn in de functie hello. We hebben bij de let uitleg van week 1 al eerder gehoord van block scoping en hier gebeurd bijna hetzelfde, nu is het echter function scoping omdat het in een functie gebeurt. De identifier hello zal zich daarintegen voordoen alsof het gedeclareerd werd in een var en is wel overal bruikbaar.
 
 ```js
 function hello(name) {
@@ -183,15 +183,55 @@ let y = 10;
 let totaal = x + y;
 ```
 
-### Procedures
+### Functions
+We zijn al bekend met functions declarations zoals het voorbeeld hieronder.
 
+```js
+function add(a, b) {
+  return a + b;
+}
 
-In het boek worden procedures uitgelegd als een collectie van statements die voldoen aan minimaal een van de volgende drie criteria:
-- Die een of meerdere keren aangeroepen kunnen worden
-- Waar een waarde meegegeven aan kan worden (input)
-- Die een of meerdere waarden terug kan geven (output)
+console.log(add(2, 3)); // Outputs: 5
+```
 
+Hiernaast heb je ook dingen genaamd function expressions. In het voorbeeld hieronder is de function expression met de identifier function te zien die geassigned is aan de const add.
 
+```js
+const add = function(a, b) {
+  return a + b;
+};
+
+console.log(add(2, 3)); // Outputs: 5
+```
+
+Zoals je ziet werken ze beide gewoon hetzelfde. Waarom zou ik dan ooit een function expression gebruiken? 
+
+Hieronder zijn een paar verschillen:
+- Function expressions worden niet gehoist (function declarations wel). Dit kan handig zijn om code beperkt te houden in een specifiek gedeelte van je code.
+- Function expressions laten je functies toevoegen aan variabelen.
+- Function expressions zorgen ervoor dat je functies kunt maken voor eenmalig gebruik.
+
+Ik ga een voorbeeld laten zien van hoe eenmalige functies zouden werken met function expressions omdat dat me een erg handig voordeel lijkt. 
+
+Hieronder is hoe je een message zou maken met een normale function declaration. Je moet helemaal een showMessage functie aanmaken die je maar 1x gaat gebruiken.
+
+```js
+function showMessage() {
+  console.log("Dit bericht verschijnt na 2 seconden");
+}
+
+setTimeout(showMessage, 2000);
+```
+
+Hieronder is hoe je een message zou maken met een function expression. Je hoeft de functie niet eens een naam te geven en zal hem hierna nooit meer gebruiken.
+
+```js
+setTimeout(function() {
+  console.log("Dit bericht verschijnt na 2 seconden");
+}, 2000);
+```
+
+Ik moet eerlijk toegeven dat ik function expressions nog niet helemaal snap maar ik zie wel in hoe het handig zou kunnen zijn tegenover function declarations.
 
 ### Comparisons
 ### =
@@ -291,7 +331,9 @@ Naast = kent iedereen < en >. Kleiner dan en groter dan natuurlijk. Je kunt deze
 1 >= 0
 ```
 
-Simpel toch? In het geval van vergelijking met relational operators tussen twee strings kunnen echter rare dingen gebeuren. In onderstaand voorbeeld uit het boek is te zien dat y(9) groter dan x(10) is. Hoe komt dit? In het geval van vergelijking tussen twee strings met relational operators zal er alleen gekeken worden naar het eerste karakter in de string. In dit geval zal er dus een vergelijking plaatsvinden tussen de unicode waarden van 1(49) en 9(57). 49 < 57 en hierdoor zal x < y dus true zijn.
+Simpel toch? In het geval van vergelijking met relational operators tussen twee strings kunnen echter rare dingen gebeuren. In onderstaand voorbeeld uit het boek is te zien dat y(9) groter dan x(10) is. 
+
+Hoe komt dit? In het geval van vergelijking tussen twee strings met relational operators zal er alleen gekeken worden naar het eerste karakter in de string. In dit geval zal er dus een vergelijking plaatsvinden tussen de unicode waarden van 1(49) en 9(57). 49 < 57 en hierdoor zal x < y dus true zijn.
 
 ```js
 var x = "10";
