@@ -1,4 +1,4 @@
-- Pull Request Review (24/05)
+- [Pull Request Review (24/05)](https://github.com/kosterm14/portfolio/wiki/Eerstejaars#pull-request-review-2405)
 - Links om ze te helpen
 
 ## Pull Request Review (24/05)
