@@ -437,7 +437,7 @@ Zo heb je een knop die zich altijd rechtsonder het scherm bevind waarmee de gebr
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/c8ea8ec1-8238-4f92-9232-626b17ea4f16" width= 70%>
 
 ## Hygraph
-Ik heb met hulp van Ivar mijn form gelinked met Hygraph. Ik heb dit gedaan doormiddel van [mutations](https://hygraph.com/docs/api-reference/content-api/mutations)
+Ik heb met hulp van Ivar mijn form gelinked met Hygraph. Dit is gedaan doormiddel van [mutations](https://hygraph.com/docs/api-reference/content-api/mutations).
 
 Mutations zorgen ervoor dat je kunt interacten met content buiten Hygraph doormiddel van GraphQL. Bij het maken van een model in Hygraph wordt er automatisch een mutatie aangemaakt in je GraphQL schema. Mijn Hygraph model heet 'Message' dus mijn mutatie werd createMessage genoemd. Deze mutaties accepteren inputs die overeen komen met de inputs in je Hygraph. Dit zorgt ervoor dat ik de name, email en text waarden vanuit mijn form naar mijn Message model in Hygraph kan sturen.
 
