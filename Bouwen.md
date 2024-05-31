@@ -438,11 +438,15 @@ const mutation = `
     `;
 ```
 
-![image](https://github.com/kosterm14/portfolio/assets/61830362/13bc1aeb-81d3-45a6-8657-f9d66b68318d)
+Hieronder is mijn schema in Hygraph te zien. Zoals je ziet heb ik de velden name, email en text. Dit komt overeen met de input velden in mijn form.
 
-![image](https://github.com/kosterm14/portfolio/assets/61830362/d1f366e4-c577-4f93-beab-04c1a2992c23)
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/13bc1aeb-81d3-45a6-8657-f9d66b68318d" width= 50%>
 
-![image](https://github.com/kosterm14/portfolio/assets/61830362/13ae4f1e-9eef-42f3-a328-b3230c3187ed)
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/d1f366e4-c577-4f93-beab-04c1a2992c23" width= 50%>
+
+Na het verzenden van een message komen deze waarden in Hygraph te staan.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/13ae4f1e-9eef-42f3-a328-b3230c3187ed" width= 50%>
 
 ## Progressive enhancement
 
@@ -477,3 +481,4 @@ Knelpunten voor als ik ooit nog verder zou gaan met deze website
 - https://letude.group/
 - https://partners.fdnd.nl/design-challenge/sprint-12#aanmelden
 - https://kit.svelte.dev/docs/form-actions#progressive-enhancement
+- https://hygraph.com/docs/api-reference/content-api/mutations
