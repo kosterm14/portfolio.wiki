@@ -2,7 +2,7 @@
 - [Designs](https://github.com/kosterm14/portfolio/wiki/OBA#designs)
 - [View transitions API](https://github.com/kosterm14/portfolio/wiki/OBA#view-transitions-api)
 - [Performance](https://github.com/kosterm14/portfolio/wiki/OBA#performance)
-- Responsive
+- [Responsive](https://github.com/kosterm14/portfolio/wiki/OBA#responsive)
 
 ## Opdrachtgever
 
