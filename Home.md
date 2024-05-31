@@ -1,3 +1,1 @@
-- [Analyse](https://github.com/kosterm14/portfolio/wiki/Analyse)
-- [Ontwerpen](https://github.com/kosterm14/portfolio/wiki/Ontwerpen)
-- [Bouwen](https://github.com/kosterm14/portfolio/wiki/Bouwen)
+:)
