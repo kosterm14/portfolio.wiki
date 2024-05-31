@@ -37,18 +37,6 @@ Deze code zorgt ervoor dat als view transitions niet gesupport worden door de br
 </script>
 ```
 
-Ik kreeg van Ivar de tip dat ik het toegankelijker kon maken door animaties uit te schakelen in mijn css indien de gebruiker prefers reduced motion heeft ingeschakeld. Ik had hier voorheen al gebruik van gemaakt en heb het hierom ook hier toegevoegd.
-
-```css
-@media (prefers-reduced-motion) {
-  ::view-transition-group(*),
-  ::view-transition-old(*),
-  ::view-transition-new(*) {
-    animation: none !important;
-  }
-}
-```
-
 Ik heb de standaard view transition animatie vervangen door mijn eigen omdat ik het wat opvallender wou maken dan een standaard fade. De transition nu is een fade out van de oude pagina die naar links slide terwijl de nieuwe pagina in fade en vanaf rechts in slide.
 
 ![viewtrans](https://github.com/kosterm14/portfolio/assets/61830362/8ed5fe2a-c2c9-464c-ad8b-eeb0bde45318)
@@ -89,6 +77,19 @@ Ik heb de standaard view transition animatie vervangen door mijn eigen omdat ik 
 			420ms cubic-bezier(0, 0, 0.2, 1) 90ms both fade-in,
 			600ms cubic-bezier(0.4, 0, 0.2, 1) both slide-from-right;
 	}
+```
+
+### Toegankelijkheid
+Ik kreeg van Ivar de tip dat ik het toegankelijker kon maken door animaties uit te schakelen in mijn css indien de gebruiker prefers reduced motion heeft ingeschakeld. Ik had hier voorheen al gebruik van gemaakt en heb het hierom ook hier toegevoegd.
+
+```css
+@media (prefers-reduced-motion) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
 ```
 
 ## Performance
