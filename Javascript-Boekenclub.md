@@ -194,7 +194,7 @@ function add(a, b) {
 console.log(add(2, 3)); // Outputs: 5
 ```
 
-Hiernaast heb je ook dingen genaamd function expressions. In het voorbeeld hieronder is de function expression met de identifier function te zien die geassigned is aan de const add.
+Hiernaast heb je ook dingen genaamd function expressions. In het voorbeeld hieronder is de function expression met de identifier 'function' te zien die geassigned is aan de const add.
 
 ```js
 const add = function(a, b) {
