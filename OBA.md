@@ -79,7 +79,7 @@ Ik heb de standaard view transition animatie vervangen door mijn eigen omdat ik 
 	}
 ```
 
-### Toegankelijkheid
+### Progressive enhancements
 Ik kreeg van Ivar de tip dat ik het toegankelijker kon maken door animaties uit te schakelen in mijn css indien de gebruiker prefers reduced motion heeft ingeschakeld. Ik had hier voorheen al gebruik van gemaakt en heb het hierom ook hier toegevoegd.
 
 ```css
