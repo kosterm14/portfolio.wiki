@@ -12,8 +12,9 @@
 - [Lighthouse](https://github.com/kosterm14/portfolio/wiki/Portfolio#lighthouse)
 - [Responsive](https://github.com/kosterm14/portfolio/wiki/Portfolio#responsive)
 - [Server Side](https://github.com/kosterm14/portfolio/wiki/Portfolio#server-side)
-- [Knelpunten](https://github.com/kosterm14/portfolio/wiki/Portfolio#knelpunten)
 - [Map/Filter](https://github.com/kosterm14/portfolio/wiki/Portfolio#mapfilter)
+- [Knelpunten](https://github.com/kosterm14/portfolio/wiki/Portfolio#knelpunten)
+- [Mogelijke oplossingen](https://github.com/kosterm14/portfolio/wiki/Portfolio#mogelijke-oplossingen)
 - [Inspiratie](https://github.com/kosterm14/portfolio/wiki/Portfolio#inspiratie)
 
 ## Brainstormen
@@ -683,11 +684,14 @@ Dit ziet er dan zo uit
 - 2
 - 3
 
-### Mogelijke oplossingen
+## Mogelijke oplossingen
+> tijdens het maken van deze website
 - 1
 - 2
 - 3
 
+### Mogelijke oplossingen
+> voor als ik ooit nog verder zou gaan met deze website
 - 1
 - 2
 - 3
