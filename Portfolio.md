@@ -483,7 +483,7 @@ use:enhance zorgt voor veel verschillende dingen. Het zorgt er onder anderen voo
 
 Hiernaast heb ik de [use:enhance gecustomized](https://kit.svelte.dev/docs/form-actions#progressive-enhancement-customising-use-enhance) door een aparte functie aan te roepen als de use:enhance gebruikt wordt. Deze handleForm functie zorgt ervoor er een loading state komt terwijl de formdata naar hygraph gepost wordt. na de 1000ms delay wordt het form geupdate en is de loading state uitgezet.
 
-```
+```svelte
 function handleForm() {
     loading = true;
 
