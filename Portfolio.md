@@ -674,27 +674,25 @@ Dit ziet er dan zo uit
 
 ## Knelpunten
 > tijdens het maken van deze website
-- 1
-- 2
-- 3
+- Documentatie: Ik documenteer echt veelste veel heb ik gemerkt. Ja, natuurlijk is het handig om grondig te documenteren en ik heb er ook echt veel aan. Ik heb bijvoorbeeld de GSAP uitleg van mijn oude wiki (mijn we love web) kunnen gebruiken om deze website te maken. Het documenteren van alles kost wel heel erg veel tijd die ik ook zou kunnen gebruiken om de code te verbeteren.
+- Te simpel: Voor ik begon aan deze opdracht was ik van plan om iets geweldigs neer te zetten. Hoewel ik opzich wel tevreden ben met wat ik gemaakt heb had ik meer van mezelf verwacht.
+- Oneindig werk: Je maakt een taak aan voor jezelf maar die taak blijkt veel groter dan verwacht en je bent er veel meer tijd aan kwijt. Zo voel je je heel onproductief terwijl je eigenlijk gewoon hard aan het werk bent voor je website.
 
 ### Knelpunten
 > voor als ik ooit nog verder zou gaan met deze website
-- 1
-- 2
-- 3
+- Planning: Ik heb voor dit project geen project board gebruikt en ik heb hier spijt van. Ik loop tegen tijdsdruk aan omdat ik de taken helemaal niet goed ingeplanned heb de eerste 7 weken. De laatste 3 weken van de sprint heb ik strict ingeplanned en dit heeft me echt super veel geholpen met het visualiseren van wat ik moet doen en het afkrijgen van taken.
+- Schetsen: Voor mijn we love web website had ik heel veel schetsen gemaakt en dit had me super veel geholpen om te visualiseren wat ik moest maken en hoe ik dat ging doen. Ik heb voor dit project nauwelijks geschetst en ik merk echt het verschil.
 
 ## Mogelijke oplossingen
 > tijdens het maken van deze website
-- 1
-- 2
-- 3
+- Documentatie: Ik moet, of minder gaan documenteren, of de documentatie simpeler maken. Het simpeler maken zie ik niet echt zitten maar op het gebied van minder documenteren kan ik wel nadenken. Zo kan ik bijvoorbeeld alleen de belangrijkste aspecten van de website documenteren in plaats van alles.
+- Te simpel: Ik moet realistischer zijn. Mijn website is helemaal niet te simpel. Ik ben nog aan het leren, ik moet niet de beste website op aarde van mezelf verwachten.
+- Oneindig werk: Voor het OBA teamproject had ik precies hetzelfde probleem en hier heb ik, na een gesprek met joost, de taken samen met mijn teamlid gemaakt en verdeeld in kleine hapbare taken. Dit helpt om realistisch en tijdsgebonden taken te maken die je ook echt af krijgt.
 
 ### Mogelijke oplossingen
 > voor als ik ooit nog verder zou gaan met deze website
-- 1
-- 2
-- 3
+- Planning: Ik denk dat het probleem hier is dat ik gewoon op gevoel zat te werken. Ik heb voor de drie twee weken van deze sprint een stricte planning gemaakt en dit heeft me echt onmens veel geholpen met het af krijgen van taken. Voor het teamproject werk ik met taken in een projectboard waarin ik ook goed kan plannen. Ik ga dit voor toekomstige individuele projecten ook toepassen vanaf nu.
+- Schetsen: Voor een toekomstig project ga ik weer, net als mijn we love web project, een grote prioriteit leggen op het schetsen.
 
 ## Inspiratie
 
