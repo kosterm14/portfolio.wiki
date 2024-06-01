@@ -1,6 +1,8 @@
 - [Opdrachtgever](https://github.com/kosterm14/portfolio/wiki/OBA#opdrachtgever)
 - [Designs](https://github.com/kosterm14/portfolio/wiki/OBA#designs)
 - [View transitions API](https://github.com/kosterm14/portfolio/wiki/OBA#view-transitions-api)
+- [Progressive enhancements](https://github.com/kosterm14/portfolio/wiki/OBA#progressive-enhancements)
+- [Lighthouse](https://github.com/kosterm14/portfolio/wiki/OBA#lighthouse)
 - [Performance](https://github.com/kosterm14/portfolio/wiki/OBA#performance)
 - [Responsive](https://github.com/kosterm14/portfolio/wiki/OBA#responsive)
 - [Atomic design](https://github.com/kosterm14/portfolio/wiki/OBA#atomic-design)
@@ -93,6 +95,8 @@ Ik kreeg van Ivar de tip dat ik het toegankelijker kon maken door animaties uit 
   }
 }
 ```
+
+## Lighthouse
 
 ## Performance
 
