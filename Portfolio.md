@@ -11,6 +11,7 @@
 - [Progressive enhancement](https://github.com/kosterm14/portfolio/wiki/Portfolio#progressive-enhancement)
 - [Server Side](https://github.com/kosterm14/portfolio/wiki/Portfolio#server-side)
 - [Knelpunten](https://github.com/kosterm14/portfolio/wiki/Portfolio#knelpunten)
+- [Map](https://github.com/kosterm14/portfolio/wiki/Portfolio#map)
 - [Inspiratie - Bouwen](https://github.com/kosterm14/portfolio/wiki/Portfolio#inspiratie---bouwen)
 
 ## Brainstormen
@@ -520,19 +521,97 @@ Ook als het goedgaat krijgt de gebruiker daar feedback van
 ```
 
 ## Server side
+Het ophalen van de repo data doe ik nu nog client side in een onMount in mijn +page.svelte.
+
+```svelte
+<script>
+	import { onMount } from 'svelte';
+
+	onMount(() => {
+		const username = 'kosterm14';
+		const apiUrl = `https://api.github.com/users/${username}/repos?sort=updated&per_page=50`;
+
+		fetch(apiUrl)
+			.then((response) => response.json())
+			.then((repos) => {
+				repos.sort((a, b) => b.stargazers_count - a.stargazers_count);
+
+				const container = document.getElementById('repos-container');
+				repos.forEach((repo) => {
+					const repository = document.createElement('div');
+					repository.className = 'repository';
+					repository.innerHTML = `
+          	<h2>
+				<a href="${repo.html_url}" target="_blank">${repo.name}</a>
+			</h2>
+
+		  	<p>
+				<a href="${repo.homepage}" target="_blank">${repo.homepage || 'no link:('}</a>
+			</p>
+
+          	<p>${repo.description || 'No description available.'}</p>
+
+          <section>⭐ ${repo.stargazers_count} | 👁️ ${repo.watchers_count} | 🍴 ${repo.forks_count}</section>
+          `;
+					container.appendChild(repository);
+				});
+			})
+			.catch((error) => console.error('Error fetching repos:', error));
+	});
+</script>
+```
+
+Ik heb dit server side gedaan door de volgende code in mijn +page.server.js te zetten:
+
+```svelte
+export async function load() {
+  const username = 'kosterm14';
+  const apiUrl = `https://api.github.com/users/${username}/repos?sort=updated&per_page=50`;
+
+  try {
+    const response = await fetch(apiUrl);
+    const repos = await response.json();
+
+    repos.sort((a, b) => b.stargazers_count - a.stargazers_count);
+
+    return {
+      status: 200,
+      props: {
+        repos,
+      },
+    };
+  } catch (error) {
+    console.error('Error fetching repos:', error);
+    return {
+      status: 500,
+      error: 'Failed to load repos',
+    };
+  }
+}
+```
+
+## Map
 
 ## Knelpunten
-## Bouwen
-Dingen waar ik tegenaan liep tijdens het bouwen van deze website
+- 1
+- 2
+- 3
+
+### Knelpunten voor als ik ooit nog verder zou gaan met deze website
+- 1
+- 2
+- 3
 
 ### Mogelijke oplossingen
+- 1
+- 2
+- 3
 
-## Toekomst
-Knelpunten voor als ik ooit nog verder zou gaan met deze website
+- 1
+- 2
+- 3
 
-### Mogelijke oplossingen
-
-## Inspiratie - Bouwen
+## Inspiratie
 
 ### Data ophalen
 - https://www.youtube.com/watch?v=-kFyPaHNgXo&t=9s&ab_channel=Andy%27sTechTutorials
