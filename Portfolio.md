@@ -499,6 +499,7 @@ function handleForm() {
 <form method="POST" action="/animation" use:enhance={handleForm}>
 
 </form>
+```
 
 Als er een error is bij het verzenden van de formdata krijgt de gebruiker daar feedback van
 
