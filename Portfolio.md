@@ -572,7 +572,7 @@ export async function load() {
 }
 ```
 
-## Map
+## Map/Filter
 Maandag 22 april gaf Justus een minicursus over de [map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map), [filter()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) en [reduce()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce) functies in Javascript. Dit past perfect bij wat ik wil bereiken in mijn portfolio!
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/be34d391-7443-4ed1-a8cf-5bf65a0bc2e6" width= 50%>
@@ -581,7 +581,7 @@ Ik haal op dit moment alle repo's op uit mijn Github profiel. Ik wil map() en/of
 
 Met map() kun je een nieuwe, maar aangepaste, kopie van je array aanmaken om zo data aan te passen en met filter() kun je door weer een nieuwe, maar aangepaste, kopie van je array te maken data filteren. Hieronder is de code die ik nu heb om de repo's op te halen.
 
-```svelte
+```js
 const username = 'kosterm14';
 const apiUrl = `https://api.github.com/users/${username}/repos?sort=updated&per_page=50`;
 
@@ -592,7 +592,7 @@ fetch(apiUrl)
 
 Ik heb met filter() een kopie gemaakt van de huidige array om alleen de repo's te laten zien die minimaal 1 ster hebben. Ik heb dit gedaan door `repos = repos.filter((repo) => repo.stargazers_count > 0);` toe te voegen en hiermee te filteren op alle repo's met een stargazer_count groter dan 0.
 
-```svelte
+```js
 const username = 'kosterm14';
 const apiUrl = `https://api.github.com/users/${username}/repos?sort=updated&per_page=50`;
 
@@ -608,7 +608,7 @@ Omdat ik de repo namen uit de Github API haal bevatten ze allemaal streepjes in 
 
 Ik heb met map() een kopie gemaakt van de huidige array waarin alle dashes vervangen zijn met spaties. Ik heb deze nieuwe array gebruikt om de data te weergeven.
 
-```svelte
+```js
 const username = 'kosterm14';
 const apiUrl = `https://api.github.com/users/${username}/repos?sort=updated&per_page=50`;
 
