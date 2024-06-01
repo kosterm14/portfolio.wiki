@@ -11,8 +11,8 @@
 - [Progressive enhancement](https://github.com/kosterm14/portfolio/wiki/Portfolio#progressive-enhancement)
 - [Server Side](https://github.com/kosterm14/portfolio/wiki/Portfolio#server-side)
 - [Knelpunten](https://github.com/kosterm14/portfolio/wiki/Portfolio#knelpunten)
-- [Map](https://github.com/kosterm14/portfolio/wiki/Portfolio#map)
-- [Inspiratie - Bouwen](https://github.com/kosterm14/portfolio/wiki/Portfolio#inspiratie---bouwen)
+- [Map/Filter](https://github.com/kosterm14/portfolio/wiki/Portfolio#mapfilter)
+- [Inspiratie](https://github.com/kosterm14/portfolio/wiki/Portfolio#inspiratie)
 
 ## Brainstormen
 
@@ -604,7 +604,7 @@ fetch(apiUrl)
 
 Omdat ik de repo namen uit de Github API haal bevatten ze allemaal streepjes in plaats van spaties. Ik ga de map() functie gebruiken om dit te veranderen.
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/ce69e90c-662b-42fe-a4bc-9a5b9735fbd2" width= 50%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/ce69e90c-662b-42fe-a4bc-9a5b9735fbd2" width= 70%>
 
 Ik heb met map() een kopie gemaakt van de huidige array waarin alle dashes vervangen zijn met spaties. Ik heb deze nieuwe array gebruikt om de data te weergeven.
 
@@ -626,7 +626,7 @@ fetch(apiUrl)
  
 Dit ziet er dan zo uit
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/b46122d2-6c64-4273-82f0-51b11e2b255e" width= 50%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/b46122d2-6c64-4273-82f0-51b11e2b255e" width= 70%>
 
 ## Knelpunten
 - 1
