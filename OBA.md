@@ -7,6 +7,7 @@
 - [Responsive](https://github.com/kosterm14/portfolio/wiki/OBA#responsive)
 - [Atomic design](https://github.com/kosterm14/portfolio/wiki/OBA#atomic-design)
 - [Knelpunten](https://github.com/kosterm14/portfolio/wiki/OBA#knelpunten)
+- [Mogelijke oplossingen](https://github.com/kosterm14/portfolio/wiki/OBA#mogelijke-oplossingen)
 
 ## Opdrachtgever
 
@@ -105,3 +106,25 @@ Ik kreeg van Ivar de tip dat ik het toegankelijker kon maken door animaties uit 
 ## Atomic design
 
 ## Knelpunten
+> tijdens het maken van deze website
+- 1
+- 2
+- 3
+
+### Knelpunten
+> voor als ik ooit nog verder zou gaan met deze website
+- 1
+- 2
+- 3
+
+## Mogelijke oplossingen
+> tijdens het maken van deze website
+- 1
+- 2
+- 3
+
+### Mogelijke oplossingen
+> voor als ik ooit nog verder zou gaan met deze website
+- 1
+- 2
+- 3
