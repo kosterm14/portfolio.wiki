@@ -671,7 +671,7 @@ Dit ziet er dan zo uit
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/b46122d2-6c64-4273-82f0-51b11e2b255e" width= 70%>
 
-## Knelpunten
+## Knelpunten tijdens het maken van deze website
 - 1
 - 2
 - 3
