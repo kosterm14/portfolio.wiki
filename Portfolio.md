@@ -9,6 +9,7 @@
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Portfolio#footer)
 - [Hygraph](https://github.com/kosterm14/portfolio/wiki/Portfolio#hygraph)
 - [Progressive enhancement](https://github.com/kosterm14/portfolio/wiki/Portfolio#progressive-enhancement)
+- [Server Side](https://github.com/kosterm14/portfolio/wiki/Portfolio#server-side)
 - [Knelpunten](https://github.com/kosterm14/portfolio/wiki/Portfolio#knelpunten)
 - [Inspiratie - Bouwen](https://github.com/kosterm14/portfolio/wiki/Portfolio#inspiratie---bouwen)
 
@@ -465,6 +466,59 @@ Na het verzenden van een message komen deze waarden in Hygraph te staan.
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/13ae4f1e-9eef-42f3-a328-b3230c3187ed" width= 60%>
 
 ## Progressive enhancement
+Ik heb met behulp van de [svelte docs](https://kit.svelte.dev/docs/form-actions#progressive-enhancement) mijn form progressively enhanced gemaakt. Ik heb dit gedaan doormiddel van form actions en de 'https://kit.svelte.dev/docs/form-actions#progressive-enhancement-use-enhance' svelte functionaliteit.
+
+```svelte
+import { enhance } from '$app/forms';
+
+<form method="POST" action="/animation" use:enhance>
+
+</form>
+```
+
+use:enhance zorgt voor veel verschillende dingen. Het zorgt er onder anderen voor dat:
+- De pagina niet herlaad nadat het form gebruikt is
+- Het form, $page.form en $page.status geupdate worden als het formulier wel of juist niet successvol is
+- Het form element gereset wordt na gebruik
+
+Hiernaast heb ik de [use:enhance gecustomized](https://kit.svelte.dev/docs/form-actions#progressive-enhancement-customising-use-enhance) door een aparte functie aan te roepen als de use:enhance gebruikt wordt. Deze handleForm functie zorgt ervoor er een loading state komt terwijl de formdata naar hygraph gepost wordt. na de 1000ms delay wordt het form geupdate en is de loading state uitgezet.
+
+```
+function handleForm() {
+    loading = true;
+
+    return async ({ result, update }) => {
+        await setTimeout(() => {
+	    update();
+
+	    loading = false;
+	}, 1000);
+    };
+}
+
+<form method="POST" action="/animation" use:enhance={handleForm}>
+
+</form>
+
+Als er een error is bij het verzenden van de formdata krijgt de gebruiker daar feedback van
+
+```svelte
+{#if form?.error}
+    <p class="message fail">{form.message}</p>
+{/if}
+```
+
+Ook als het goedgaat krijgt de gebruiker daar feedback van
+
+```svelte
+{#if form?.success}
+    <p class="message succes" class:active={form?.success}>
+        Bedankt voor je bericht:)
+    </p>
+{/if}
+```
+
+## Server side
 
 ## Knelpunten
 ## Bouwen
