@@ -573,6 +573,60 @@ export async function load() {
 ```
 
 ## Map
+Maandag 22 april gaf Justus een minicursus over de [map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map), [filter()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) en [reduce()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce) functies in Javascript. Dit past perfect bij wat ik wil bereiken in mijn portfolio!
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/be34d391-7443-4ed1-a8cf-5bf65a0bc2e6" width= 50%>
+
+Ik haal op dit moment alle repo's op uit mijn Github profiel. Ik wil map() en/of filter() gebruiken om alleen de beste repo's te laten zien. 
+
+Met map() kun je een nieuwe, maar aangepaste, kopie van je array aanmaken om zo data aan te passen en met filter() kun je door weer een nieuwe, maar aangepaste, kopie van je array te maken data filteren. Hieronder is de code die ik nu heb om de repo's op te halen.
+
+```svelte
+const username = 'kosterm14';
+const apiUrl = `https://api.github.com/users/${username}/repos?sort=updated&per_page=50`;
+
+fetch(apiUrl)
+    .then((response) => response.json())
+    .then((repos) => {
+```
+
+Ik heb met filter() een kopie gemaakt van de huidige array om alleen de repo's te laten zien die minimaal 1 ster hebben. Ik heb dit gedaan door `repos = repos.filter((repo) => repo.stargazers_count > 0);` toe te voegen en hiermee te filteren op alle repo's met een stargazer_count groter dan 0.
+
+```svelte
+const username = 'kosterm14';
+const apiUrl = `https://api.github.com/users/${username}/repos?sort=updated&per_page=50`;
+
+fetch(apiUrl)
+    .then((response) => response.json())
+    .then((repos) => {
+        repos = repos.filter((repo) => repo.stargazers_count > 0);
+```
+
+Omdat ik de repo namen uit de Github API haal bevatten ze allemaal streepjes in plaats van spaties. Ik ga de map() functie gebruiken om dit te veranderen.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/ce69e90c-662b-42fe-a4bc-9a5b9735fbd2" width= 50%>
+
+Ik heb met map() een kopie gemaakt van de huidige array waarin alle dashes vervangen zijn met spaties. Ik heb deze nieuwe array gebruikt om de data te weergeven.
+
+```svelte
+const username = 'kosterm14';
+const apiUrl = `https://api.github.com/users/${username}/repos?sort=updated&per_page=50`;
+
+fetch(apiUrl)
+    .then((response) => response.json())
+    .then((repos) => {
+        repos = repos.map((repo) => {
+            return {
+                ...repo,
+		name: repo.name.replace(/-/g, ' ')
+	    };
+	});
+	repos = repos.filter((repo) => repo.stargazers_count > 0);
+```
+ 
+Dit ziet er dan zo uit
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/b46122d2-6c64-4273-82f0-51b11e2b255e" width= 50%>
 
 ## Knelpunten
 - 1
