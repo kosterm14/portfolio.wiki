@@ -551,5 +551,5 @@ Knelpunten voor als ik ooit nog verder zou gaan met deze website
 ### Footer
 - https://letude.group/
 - https://partners.fdnd.nl/design-challenge/sprint-12#aanmelden
-- https://kit.svelte.dev/docs/form-actions#progressive-enhancement
 - https://hygraph.com/docs/api-reference/content-api/mutations
+- https://kit.svelte.dev/docs/form-actions#progressive-enhancement
