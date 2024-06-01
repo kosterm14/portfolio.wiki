@@ -9,7 +9,7 @@
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Portfolio#footer)
 - [Hygraph](https://github.com/kosterm14/portfolio/wiki/Portfolio#hygraph)
 - [Progressive enhancement](https://github.com/kosterm14/portfolio/wiki/Portfolio#progressive-enhancement)
-- [Performance](https://github.com/kosterm14/portfolio/wiki/Portfolio#performance)
+- [Lighthouse](https://github.com/kosterm14/portfolio/wiki/Portfolio#lighthouse)
 - [Responsive](https://github.com/kosterm14/portfolio/wiki/Portfolio#responsive)
 - [Server Side](https://github.com/kosterm14/portfolio/wiki/Portfolio#server-side)
 - [Knelpunten](https://github.com/kosterm14/portfolio/wiki/Portfolio#knelpunten)
@@ -522,7 +522,22 @@ Ook als het goedgaat krijgt de gebruiker daar feedback van
 {/if}
 ```
 
-## Performance
+## Lighthouse
+Ik heb een lighthouse test gedaan en kwam zo achter de stats van mijn portfolio:
+- Performance 91
+- Accessibility 84
+- Best practices 100
+- SEO 80
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/3ff3b221-a993-418f-8292-3ac0371aa6d3" width= 50%>
+
+Ik heb actie genomen om dit te verbeteren en kwam zo op deze stats:
+- Performance 94
+- Accessibility 90
+- Best practices 100
+- SEO 91
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/9238df82-45c1-4dcf-90f0-d22f61e81dd9" width= 50%>
 
 ## Responsive
 
