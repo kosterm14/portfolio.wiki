@@ -539,7 +539,29 @@ Ik heb actie genomen om dit te verbeteren en kwam zo op deze stats:
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/9238df82-45c1-4dcf-90f0-d22f61e81dd9" width= 50%>
 
+Dit heb ik gedaan door bijvoorbeeld jpg's te vervangen door webp's, onnodige Javascript te verwijderen, contrast te verbeteren en labels te veranderen.
+
 ## Responsive
+Ik heb mijn portfolio responsive gemaakt doormiddel van mediaquery's. Hieronder zijn een paar te zien waar ik bijvoorbeeld de font size van een header verander of het aantal afbeeldingen per row aanpas zodat het beter past op mobiel formaat.
+
+```css
+@media screen and (max-width: 768px) {
+		h1 {
+			font-size: 2rem;
+		}
+	}
+
+@media screen and (max-width: 768px) {
+		:root {
+			--images-per-row: 1;
+		}
+	}
+```
+
+Zo ziet de website er dus uit op mobiel
+
+![mobiel port](https://github.com/kosterm14/portfolio/assets/61830362/71eee91e-93fc-4167-9002-221315d40828)
+
 
 ## Server side
 Het ophalen van de repo data doe ik nu nog client side in een onMount in mijn +page.svelte.
