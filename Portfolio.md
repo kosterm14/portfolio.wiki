@@ -577,7 +577,7 @@ Maandag 22 april gaf Justus een minicursus over de [map()](https://developer.moz
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/be34d391-7443-4ed1-a8cf-5bf65a0bc2e6" width= 50%>
 
-Ik haal op dit moment alle repo's op uit mijn Github profiel. Ik wil map() en/of filter() gebruiken om alleen de beste repo's te laten zien. 
+Ik haal op dit moment alle repo's op uit mijn Github profiel. Ik wil map() en filter() gebruiken om alleen de beste repo's te laten zien. 
 
 Met map() kun je een nieuwe, maar aangepaste, kopie van je array aanmaken om zo data aan te passen en met filter() kun je door weer een nieuwe, maar aangepaste, kopie van je array te maken data filteren. Hieronder is de code die ik nu heb om de repo's op te halen.
 
