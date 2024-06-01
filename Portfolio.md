@@ -9,6 +9,8 @@
 - [Footer](https://github.com/kosterm14/portfolio/wiki/Portfolio#footer)
 - [Hygraph](https://github.com/kosterm14/portfolio/wiki/Portfolio#hygraph)
 - [Progressive enhancement](https://github.com/kosterm14/portfolio/wiki/Portfolio#progressive-enhancement)
+- [Performance](https://github.com/kosterm14/portfolio/wiki/Portfolio#performance)
+- [Responsive](https://github.com/kosterm14/portfolio/wiki/Portfolio#responsive)
 - [Server Side](https://github.com/kosterm14/portfolio/wiki/Portfolio#server-side)
 - [Knelpunten](https://github.com/kosterm14/portfolio/wiki/Portfolio#knelpunten)
 - [Map/Filter](https://github.com/kosterm14/portfolio/wiki/Portfolio#mapfilter)
@@ -520,6 +522,10 @@ Ook als het goedgaat krijgt de gebruiker daar feedback van
 {/if}
 ```
 
+## Performance
+
+## Responsive
+
 ## Server side
 Het ophalen van de repo data doe ik nu nog client side in een onMount in mijn +page.svelte.
 
@@ -662,6 +668,8 @@ Dit ziet er dan zo uit
 - https://www.youtube.com/watch?v=2LtqP3OE12U&t=16s&ab_channel=Codegrid
 - https://www.youtube.com/watch?v=oz5aXZk4ugw&t=13s&ab_channel=Codegrid
 - https://codepen.io/Sidstumple/pen/mdQBBrm
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter
 
 ### Footer
 - https://letude.group/
