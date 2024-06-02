@@ -199,8 +199,64 @@ Het kunnen door- en deeplinken naar url's is een van de belangrijkste principes 
 </nav>
 ```
 
-### Image fallback
+### Lazy loading
+Op de boekenlijst pagina worden 53 boeken ingeladen. Al deze boeken hebben een eigen image en het inladen van al deze afbeeldingen kan ervoor zorgen dat de website langzaam wordt voor de gebruiker. Ik heb daarom lazy loading toegevoegd aan de afbeeldingen om de performance te verbeteren.
 
+In de huidige code haal ik de afbeeldingen op doormiddel van een inline css background-image met een linear gradient en de cover image van het boek.
+
+```svelte
+<a href={bookDetailLink}>
+    <article
+        class="background-image carrousel-picture"
+        style="background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.5)), url('{bookUrl}');"
+    >
+	<section class="info">
+	    <p class="p__title">{bookTitle}</p>
+	    <p>{bookAuthor}</p>
+	</section>
+    </article>
+</a>
+```
+
+Ik heb dit verbeterd door de background image te verplaatsen naar de css en loading="lazy" toe te voegen aan de cover images van de boeken. [Lazy loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading) zorgt ervoor dat de afbeeldingen pas ingeladen worden als ze ook echt nodig zijn en niet alle 53 meteen als de pagina inlaad.
+
+```svelte
+<a href={bookDetailLink}>
+    <div class="background-image carrousel-picture">
+        <img src={bookUrl} alt={bookTitle} loading="lazy" class="lazy-load-image" />
+        <article class="overlay">
+            <section class="info">
+                <p class="p__title">{bookTitle}</p>
+                <p>{bookAuthor}</p>
+            </section>
+        </article>
+    </div>
+</a>
+
+<style>
+    .background-image {
+        position: relative;
+    }
+
+    .lazy-load-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0;
+    }
+
+    .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: linear-gradient(transparent, rgba(0, 0, 0, 0.5));
+    }
+</style>
+```
+
+### Image fallback
 
 ## Lighthouse
 
