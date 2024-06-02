@@ -187,7 +187,7 @@ Ik had het probleem dat de css die op alle andere pagina's niet meegenomen werd 
 </nav>
 ```
 
-Het kunnen door- en deeplinken naar url's is een van de belangrijkste principes van het web en ik heb dit daarom ook veranderd. Ik heb gebruik gemaakt van de [svelte link options](https://kit.svelte.dev/docs/link-options) om ervoor te zorgen dat ik hetzelfde kon bereiken met een <a href> element. Ik kwam zo achter [data-sveltekit-reload](https://kit.svelte.dev/docs/link-options#data-sveltekit-reload). Dit zorgt ervoor dat Sveltekit niet de afhandeling van de link doet, maar de browser zelf. Dit zorgt voor een full refresh bij het klikken van de link. Dit bereikt hetzelfde als de Javascript buttons van voorheen, maar dan semantisch correct!
+Het kunnen door- en deeplinken naar url's is een van de belangrijkste principes van het web en ik heb dit daarom ook veranderd. Ik heb gebruik gemaakt van de [svelte link options](https://kit.svelte.dev/docs/link-options) om ervoor te zorgen dat ik hetzelfde kon bereiken met een `a href` element. Ik kwam zo achter [data-sveltekit-reload](https://kit.svelte.dev/docs/link-options#data-sveltekit-reload). Dit zorgt ervoor dat Sveltekit niet de afhandeling van de link doet, maar de browser zelf. Dit zorgt voor een full refresh bij het klikken van de link. Dit bereikt hetzelfde als de Javascript buttons van voorheen, maar dan semantisch correct!
 
 ```svelte
 <nav data-sveltekit-reload>
