@@ -74,18 +74,37 @@ Hij gaf vorige meeting aan dat hij me een script door zou sturen voor de chatbot
 De opdrachtgever vroeg me ook om een nieuwe feature toe te voegen aan de website. Hij wil dat de gebruiker boeken toe kan voegen aan de leeslijst en boeken kan verwijderen hieruit.
 
 ### 22/05
-Vandaag heb ik de derde meeting met de opdrachtgever. Ik liet zien waar ik mee bezig was en kreeg hier feedback op. Ook vroeg ik om wat duidelijkheid op het gebied van details.
+Vandaag heb ik de derde meeting met de opdrachtgever gehad. Ik liet zien waar ik mee bezig was en kreeg hier feedback op. Ook vroeg ik om wat duidelijkheid op het gebied van details.
 
+We hebben een zoekbalk op de homepage. Hij gaf aan dat hij het fijn zou vinden als de zoektermen van deze zoekbalk ook terug kwamen in mijn breadcrumbs. 
 
+Ik heb, na vraag van de opdrachtgever vorige meeting, ervoor gezorgd dat de breadcrumbs alleen de drie meest recente pagina's weergeven. Alles hierboven wordt aangegeven met '...'.
 
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/ae32b969-b3fb-4d00-8a64-5b1eace108d5" width= 50%>
 
+Ik gaf aan het idee te hebben om meer dan drie opties te weergeven in de breadcrumbs. Mijn idee was om de drie recentste opties standaard weer te geven, maar als de gebruiker op de ... drukt het uit te laten klappen om er zo vijf te laten zien. De opdrachtgever was het eens met mijn idee en gaf aan het een goed idee te vinden om, als de gebruiker op de ... drukt, de laatste 16 pagina's te laten zien (onder elkaar uitgeklapt).
+
+Ik stelde ook voor om op error pagina's alleen het pad na de / te weergeven in plaats van het hele pad zoals hieronder. In plaats van 'betalingen/bshjfbshejf' zou er dan 'bshjfbshejf' komen te staan. In de breadcrumbs kun je sowieso al zien dat je van de betalingen pagina kwam dus dit twee keer weergeven is onnodig. De opdrachtgever was het met me eens.
+
+![image](https://github.com/kosterm14/portfolio/assets/61830362/5b44982f-0022-4484-93e7-cc8228032ce9)
+
+Ik vroeg of hij wou dat ik hoofdletters toevoegde aan de breadcrumbs maar hij gaf aan dat hij mijn hoofdletter loze look er goed en gebruiksvriendelijk uit vond zien dus dit was niet nodig.
+
+Ik stelde voor om de homepagina toe te voegen aan de breadcrumbs. Op dit moment worden alleen de aparte pagina's toegevoegd aan de breadcrumbs en hij gaf aan dat de home pagina niet toegevoegd hoefde te worden omdat we een navigatie hadden met een homebutton. Ik stelde toch nogmaals voor om home wel toe te voegen aan de breadcrumbs omdat dit gebruikers zowel visuele feedback geeft dat ze van de homepagina kwamen en gebruikers een klik bespaard omdat ze dan niet helemaal het nav menu hoeven te openen om terug te keren naar de home pagina. Met deze twee redenen heb ik hem toch nog overgehaald.
+
+Dingen toevoegen en verwijderen aan de leeslijst was ik nog niet aan toegekomen vertelde ik hem en hij vroeg me om ook de functionaliteit van dingen toevoegen aan de reserveringen pagina rechtstreeks vanuit de leeslijst toe te voegen. Ook vertelde hij me dat ik het chatbot script nog van hem zal krijgen maar ik wacht hier nu al een maand op dus kleine kans denk ik.
 
 ### 29/05
+Ik heb een morphological chart gemaakt in Figma om aan de opdrachtgever te laten zien
+
 
 ### 05/06
 
 ## Designs
 morphological chart, chatbot opties schets?
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/95cd5e02-9356-4221-8cfc-6698f67c8d6a" width= 50%>
+
 
 ## View transitions API
 Ik ging donderdag 16 mei naar [fronteers](https://www.meetup.com/fronteers-nl/events/300155112/) op de FDND locatie. Hier kwam een gastspreker (Jad Joubran) praten over de view transition API en wat je hier mee kunt doen. Dit heeft me geinspireerd om de API zelf ook te gebruiken. 
@@ -398,26 +417,16 @@ Na het importeren kun je ze zo oproepen
 
 ## Knelpunten
 > tijdens het maken van deze website
-- Nieuwe opdracht:
-- Code conventies:
-- Projectboard:
-- CSS: 
-
-### Knelpunten
-> voor als ik ooit nog verder zou gaan met deze website
-- 1
-- 2
-- 3
+- Nieuwe opdracht: Ik heb afgelopen twee jaar voor de FDND agency projecten altijd alleen aan Visual thinking gewerkt. Ik werkte altijd door aan dezelfde website, aan mijn eigen code. Ik moest voor dit project voor het eerst voor de OBA website verder werken aan iemand anders zijn code. Dit was erg uitdagend voor me.
+- Code conventies: Onze code conventies zijn niet duidelijk en uitgebreid genoeg. Deze gaan we moeten verbeteren.
+- Projectboard: Na een klassikaal gesprek met Joost over pull request zijn we er achter gekomen dat de taken in ons projectboard te groot waren voor het dagelijks afmaken van taken.
+- CSS: Ik had het probleem dat de css die op alle andere pagina's niet meegenomen werd naar de error pagina. Ik heb hier heel lang last van gehad.
+- CMD: Ik kom net van een heel semester niet coderen bij CMD. Om nu opeens elke dag te moeten coderen is een grote verandering voor me.
 
 ## Mogelijke oplossingen
 > tijdens het maken van deze website
-- Nieuwe opdracht:
-- Code conventies:
-- Projectboard:
-- CSS: 
-
-### Mogelijke oplossingen
-> voor als ik ooit nog verder zou gaan met deze website
-- 1
-- 2
-- 3
+- Nieuwe opdracht: Ik had tijdens een stand-up aangegeven aan Joost dat ik het jammer vond dat ik verder moest werken aan iemand anders zijn code en dat ik liever van scratch wou beginnen aan een project. Een mogelijke oplossing was dat ik in plaats van de OBA kon werken aan de FDND agency website. Ik besloot uiteindelijk gewoon verder te gaan met de OBA website.
+- Code conventies: Na een uitleg van Joost over het belang van code conventies hebben we besloten opnieuw te kijken naar onze code conventies. We hebben deze hierdoor kunnen veranderen en verbeteren.
+- Projectboard: We hebben dit verbeterd door concrete afspraken te maken over onder anderen wat betreft de tijd die poker punten innemen en een heroverweging van onze MoScoW taakverdeling. Zo kunnen we beter op een lijn zijn bij het maken van nieuwe, en het sluiten van bestaande issues. Ook maken we nu na elke opdrachtgever meeting samen de taken aan.
+- CSS: Ik heb uiteindelijk hulp gevraagd aan Joost die me doorverwees naar Justus. Met zijn hulp kwam ik erachter hoe ik dit kon fixen.
+- CMD: Ik heb geluk gehad dat ik een teamlid had die erg begrijpend was en hij gaf me de vrijheid om de eerste paar weken weer te wennen aan code.
