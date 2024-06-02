@@ -299,20 +299,20 @@ Het grootste probleem met mijn performance is de h1 "Oeps, deze pagina bestaat n
 
 Ik heb mijn SEO verbeterd door het document een [meta description](https://developer.chrome.com/docs/lighthouse/seo/meta-description?utm_source=lighthouse&utm_medium=devtools&hl=nl) te geven in mijn `app.html`
 
+```html
+<meta charset="utf-8" name="description" content="OBA website." />
+```
+
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/e02bb976-44dd-4544-8a85-669e9cfe7aa5" width= 50%>
 
 Na deze verbeteringen zijn dit de nieuwe stats:
 
--Performance 100
--Accessibility 100
--Best practices 96
--SEO 82
+- Performance 100
+- Accessibility 100
+- Best practices 96
+- SEO 82
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/b4e3f847-aa29-43f8-ba74-9b40bfb8c4c9" width= 30%>
-
-```html
-<meta charset="utf-8" name="description" content="OBA website." />
-```
 
 ## Responsive
 De breadcrumbs zien er op desktop uit zoals de afbeelding hieronder. De lange paden kunnen horizontaal weergegeven worden omdat er op desktop genoeg ruimte is.
