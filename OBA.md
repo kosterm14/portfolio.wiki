@@ -10,6 +10,31 @@
 - [Mogelijke oplossingen](https://github.com/kosterm14/portfolio/wiki/OBA#mogelijke-oplossingen)
 
 ## Opdrachtgever
+Ik heb bijna wekelijks meetings gehad met mijn OBA opdrachtgever Mark Vos. Dit deden we zowel fysiek als online. In deze meetings bespraken we de voortgang, stelde ik vragen, liet ik mijn code en designs zien en meer.
+
+### 24/04
+Vandaag heb ik de eerste meeting met mijn nieuwe opdrachtgever. Ik kom net van CMD dus ik begin nu voor het eerst aan deze opdracht en ga vandaag mijn opdrachtgever voor het eerst spreken.
+
+Ik heb gewerkt aan een error pagina voor de OBA website, deze pagina is te zien als je een onbekend pad invult en laat de gebruiker zo weten dat er een fout is. 
+
+Mark snapte in eerste instantie niet precies hoe je op deze pagina kwam. Hij dacht in eerste instantie dat dit een algemene error pagina was die alle errors afhandelde. Hij was hierna verward tussen server errors en gebruiker errors. Ik heb het hem nogmaals uitgelegd en heb het voor hem verduidelijkt. Het is een pagina die alle errors afhandeld van verkeerd ingevulde paden. Dit handeld gebruikers fouten af in het invullen van een pad en niet server fouten. Na mijn verduidelijking snapte hij het wel.
+
+Ik vroeg Mark hoe hij precies wou dat deze pagina eruit ging zien en hij gaf aan wat hij de belangrijkste punten vond:
+- Een gebruiker moet terug kunnen naar de voorgaande pagina
+- De gebruiker moet feedback krijgen dat het niet aan hem ligt maar aan het systeem
+- Een duidelijke route terug naar de home pagina
+- Een chatomgeving om gebruikers te helpen
+- Het moet vriendelijk zijn
+
+Mark vond het erg fijn dat ik meedacht aan nieuwe functionaliteit voor de OBA website en gaf aan dat OBA een doelgroep heeft die niet super digivaardig is dus een manier om fouten af te handelen komt goed van pas.
+
+### 08/05
+
+### 22/05
+
+### 29/05
+
+### 05/06
 
 ## Designs
 
