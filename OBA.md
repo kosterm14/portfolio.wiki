@@ -258,13 +258,13 @@ Ik heb dit verbeterd door de background image te verplaatsen naar de css en load
 Ik heb een network test gedaan en de laadtijden zijn van 9s naar 6s gegaan. Dat is 1/3e sneller!
 
 ### Image fallback
-Ik heb met behulp van het <picture> element ervoor gezorgd dat de cover images van de boeken een fallback hebben (.png) voor het geval dat de browser van de gebruiker het standaard formaat van de afbeeldingen niet ondersteund (.jpeg).
+Ik heb met behulp van het `<picture>` element ervoor gezorgd dat de cover images van de boeken een fallback hebben (.png) voor het geval dat de browser van de gebruiker het standaard formaat van de afbeeldingen niet ondersteund (.jpeg).
 
-In de nieuwe code wordt in het geval dat .jpeg niet ondersteund wordt, de extensie webp vervangen door png. Vrijwel alle browsers supporten png dus zo kan de gebruiker toch nog de website gebruiken.
+In de nieuwe code wordt in het geval dat .jpeg niet ondersteund wordt, de extensie jpeg vervangen door png. Vrijwel alle browsers supporten png dus zo kan de gebruiker toch nog de website gebruiken.
 
-Standaard zal jpeg gebruikt worden omdat dat aangegeven is door de type="image/jpeg" in het <source> element. Browsers gebruiken het MIME type en niet de file extensie blijkbaar om te bepalen hoe ze de url van de image moeten processen. Het aangegeven MIME type is jpeg dus. ([Source: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types#structure_of_a_mime_type)).
+Standaard zal jpeg gebruikt worden omdat dat aangegeven is door de `type="image/jpeg"` in het `<source>` element. Browsers gebruiken het MIME type en niet de file extensie blijkbaar om te bepalen hoe ze de url van de image moeten processen. Het aangegeven MIME type is jpeg dus. ([Source: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types#structure_of_a_mime_type)).
 
-Het <picture> element zal de eerste source gebruiken die toepasselijk is en dat is in de meeste gevallen dus de jpeg. Maar in het unieke geval dat jpeg niet mogelijk is zal het dus hierdoor png gaan gebruiken. ([Source: W3 schools](https://www.w3schools.com/tags/tag_picture.asp))
+Het `<picture>` element zal de eerste source gebruiken die toepasselijk is en dat is in de meeste gevallen dus de jpeg. Maar in het unieke geval dat jpeg niet mogelijk is zal het dus hierdoor png gaan gebruiken. ([Source: W3 schools](https://www.w3schools.com/tags/tag_picture.asp))
 
 ```svelte
 <a href={bookDetailLink}>
