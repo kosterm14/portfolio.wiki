@@ -284,6 +284,35 @@ Het `<picture>` element zal de eerste source gebruiken die toepasselijk is en da
 ```
 
 ## Lighthouse
+Ik heb een lighthouse test gedaan en kwam zo achter de stats van mijn error pagina op de OBA website:
+
+- Performance 81
+- Accessibility 100
+- Best practices 96
+- SEO 73
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/99ef4566-f2ea-4dee-9776-d113827c59e7" width= 30%>
+
+Het grootste probleem met mijn performance is de h1 "Oeps, deze pagina bestaat niet". Ik ben erachter gekomen dat dit komt doordat ik hem perongeluk buiten de juiste section heb gezet. Ik heb hem verplaatst en hiermee de performance verbeterd.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/93082685-dda5-40ab-9cac-2cb231c15804" width= 50%>
+
+Ik heb mijn SEO verbeterd door het document een [meta description](https://developer.chrome.com/docs/lighthouse/seo/meta-description?utm_source=lighthouse&utm_medium=devtools&hl=nl) te geven in mijn `app.html`
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/e02bb976-44dd-4544-8a85-669e9cfe7aa5" width= 50%>
+
+Na deze verbeteringen zijn dit de nieuwe stats:
+
+-Performance 100
+-Accessibility 100
+-Best practices 96
+-SEO 82
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/b4e3f847-aa29-43f8-ba74-9b40bfb8c4c9" width= 30%>
+
+```html
+<meta charset="utf-8" name="description" content="OBA website." />
+```
 
 ## Responsive
 De breadcrumbs zien er op desktop uit zoals de afbeelding hieronder. De lange paden kunnen horizontaal weergegeven worden omdat er op desktop genoeg ruimte is.
