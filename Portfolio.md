@@ -470,7 +470,7 @@ Na het verzenden van een message komen deze waarden in Hygraph te staan.
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/13ae4f1e-9eef-42f3-a328-b3230c3187ed" width= 60%>
 
 ## Progressive enhancement
-Ik heb met behulp van de [svelte docs](https://kit.svelte.dev/docs/form-actions#progressive-enhancement) mijn form progressively enhanced gemaakt. Ik heb dit gedaan doormiddel van form actions en de 'https://kit.svelte.dev/docs/form-actions#progressive-enhancement-use-enhance' svelte functionaliteit.
+Ik heb met behulp van de [svelte docs](https://kit.svelte.dev/docs/form-actions#progressive-enhancement) mijn form progressively enhanced gemaakt. Ik heb dit gedaan doormiddel van form actions en de [use:enhance](https://kit.svelte.dev/docs/form-actions#progressive-enhancement-use-enhance) svelte functionaliteit.
 
 ```svelte
 import { enhance } from '$app/forms';
