@@ -109,7 +109,7 @@ Omdat David voor zijn pagina een soortgelijk ontwerp gebruikt als de derde steld
 
 Ik had ook verder gewerkt aan de chatbot maar hij gaf aan dat ik deze kon laten liggen voor nu.
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/3218595f-52d4-4f98-941f-9ed9449370fa" width= 50%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/3218595f-52d4-4f98-941f-9ed9449370fa" width= 30%>
 
 ### 05/06
 
