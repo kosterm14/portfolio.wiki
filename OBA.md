@@ -95,8 +95,21 @@ Ik stelde voor om de homepagina toe te voegen aan de breadcrumbs. Op dit moment 
 Dingen toevoegen en verwijderen aan de leeslijst was ik nog niet aan toegekomen vertelde ik hem en hij vroeg me om ook de functionaliteit van dingen toevoegen aan de reserveringen pagina rechtstreeks vanuit de leeslijst toe te voegen. Ook vertelde hij me dat ik het chatbot script nog van hem zal krijgen maar ik wacht hier nu al een maand op dus kleine kans denk ik.
 
 ### 29/05
-Ik heb een morphological chart gemaakt in Figma om aan de opdrachtgever te laten zien
+Ik heb een morphological chart gemaakt in Figma waarin ik nadenk over de vormgeving van de boeken in de leeslijst. Deze ga ik vandaag aan de opdrachtgever laten zien. Ik heb meerdere opties in low fidelity uitgewerkt op het gebied van card design, images, text en interaction.
 
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/95cd5e02-9356-4221-8cfc-6698f67c8d6a" width= 30%>
+
+We brainstormde samen welke opties het beste waren. Hij gaf aan dat het belangrijk is dat de cards verticaal zijn. Dit omdat het visueel moet zijn voor de gebruiker dat het een boek is. Ook moet ik veel ruimte geven aan de image en het zo visueel mogelijk maken. Gebruikers willen zien welk boek het is, niet lezen.
+
+Na wat overleggen kwamen we op het idee om de tekstvelden standaard een lagere opacity te geven en ze on hover pas echt te laten zien. Dit is een goede middle ground omdat je zo en de image veel ruimte geeft en een groot veld kan hebben voor tekst. We kwamen op een van de onderstaande drie als design.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/c885884d-44c1-4fca-a41d-8af286726274" width= 50%>
+
+Omdat David voor zijn pagina een soortgelijk ontwerp gebruikt als de derde stelde ik voor om David's ontwerp aan te houden voor consistentie. Hij was het daar mee eens en ik ga dus dat ontwerp gebruiken.
+
+Ik had ook verder gewerkt aan de chatbot maar hij gaf aan dat ik deze kon laten liggen voor nu.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/3218595f-52d4-4f98-941f-9ed9449370fa" width= 50%>
 
 ### 05/06
 
@@ -104,6 +117,8 @@ Ik heb een morphological chart gemaakt in Figma om aan de opdrachtgever te laten
 morphological chart, chatbot opties schets?
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/95cd5e02-9356-4221-8cfc-6698f67c8d6a" width= 50%>
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/c885884d-44c1-4fca-a41d-8af286726274" width= 50%>
 
 
 ## View transitions API
@@ -416,7 +431,6 @@ Na het importeren kun je ze zo oproepen
 ```
 
 ## Knelpunten
-> tijdens het maken van deze website
 - Nieuwe opdracht: Ik heb afgelopen twee jaar voor de FDND agency projecten altijd alleen aan Visual thinking gewerkt. Ik werkte altijd door aan dezelfde website, aan mijn eigen code. Ik moest voor dit project voor het eerst voor de OBA website verder werken aan iemand anders zijn code. Dit was erg uitdagend voor me.
 - Code conventies: Onze code conventies zijn niet duidelijk en uitgebreid genoeg. Deze gaan we moeten verbeteren.
 - Projectboard: Na een klassikaal gesprek met Joost over pull request zijn we er achter gekomen dat de taken in ons projectboard te groot waren voor het dagelijks afmaken van taken.
@@ -424,7 +438,6 @@ Na het importeren kun je ze zo oproepen
 - CMD: Ik kom net van een heel semester niet coderen bij CMD. Om nu opeens elke dag te moeten coderen is een grote verandering voor me.
 
 ## Mogelijke oplossingen
-> tijdens het maken van deze website
 - Nieuwe opdracht: Ik had tijdens een stand-up aangegeven aan Joost dat ik het jammer vond dat ik verder moest werken aan iemand anders zijn code en dat ik liever van scratch wou beginnen aan een project. Een mogelijke oplossing was dat ik in plaats van de OBA kon werken aan de FDND agency website. Ik besloot uiteindelijk gewoon verder te gaan met de OBA website.
 - Code conventies: Na een uitleg van Joost over het belang van code conventies hebben we besloten opnieuw te kijken naar onze code conventies. We hebben deze hierdoor kunnen veranderen en verbeteren.
 - Projectboard: We hebben dit verbeterd door concrete afspraken te maken over onder anderen wat betreft de tijd die poker punten innemen en een heroverweging van onze MoScoW taakverdeling. Zo kunnen we beter op een lijn zijn bij het maken van nieuwe, en het sluiten van bestaande issues. Ook maken we nu na elke opdrachtgever meeting samen de taken aan.
