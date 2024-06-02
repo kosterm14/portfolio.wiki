@@ -149,6 +149,15 @@ Als ik deze componenten dan op wil halen (zoals bijvoorbeeld in de home page hie
 </script>
 ```
 
+Na het importeren kun je ze zo oproepen
+
+```svelte
+<Card/>
+<Header/>
+<BreadCrumbs/>
+<Chatbot/>
+```
+
 ## Knelpunten
 > tijdens het maken van deze website
 - Nieuwe opdracht:
