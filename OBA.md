@@ -3,7 +3,6 @@
 - [View transitions API](https://github.com/kosterm14/portfolio/wiki/OBA#view-transitions-api)
 - [Progressive enhancements](https://github.com/kosterm14/portfolio/wiki/OBA#progressive-enhancements)
 - [Lighthouse](https://github.com/kosterm14/portfolio/wiki/OBA#lighthouse)
-- [Performance](https://github.com/kosterm14/portfolio/wiki/OBA#performance)
 - [Responsive](https://github.com/kosterm14/portfolio/wiki/OBA#responsive)
 - [Atomic design](https://github.com/kosterm14/portfolio/wiki/OBA#atomic-design)
 - [Knelpunten](https://github.com/kosterm14/portfolio/wiki/OBA#knelpunten)
@@ -17,26 +16,76 @@ Vandaag heb ik de eerste meeting met mijn nieuwe opdrachtgever. Ik kom net van C
 
 Ik heb gewerkt aan een error pagina voor de OBA website, deze pagina is te zien als je een onbekend pad invult en laat de gebruiker zo weten dat er een fout is. 
 
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/601e9892-6bf4-475e-bb60-5b0d4573caa4" width= 50%>
+
 Mark snapte in eerste instantie niet precies hoe je op deze pagina kwam. Hij dacht in eerste instantie dat dit een algemene error pagina was die alle errors afhandelde. Hij was hierna verward tussen server errors en gebruiker errors. Ik heb het hem nogmaals uitgelegd en heb het voor hem verduidelijkt. Het is een pagina die alle errors afhandeld van verkeerd ingevulde paden. Dit handeld gebruikers fouten af in het invullen van een pad en niet server fouten. Na mijn verduidelijking snapte hij het wel.
 
 Ik vroeg Mark hoe hij precies wou dat deze pagina eruit ging zien en hij gaf aan wat hij de belangrijkste punten vond:
 - Een gebruiker moet terug kunnen naar de voorgaande pagina
 - De gebruiker moet feedback krijgen dat het niet aan hem ligt maar aan het systeem
 - Een duidelijke route terug naar de home pagina
-- Een chatomgeving om gebruikers te helpen
-- Het moet vriendelijk zijn
+- Een chatomgeving om gebruikers te helpen (Hij gaf aan dat hij me een script zou sturen hiervoor)
+- Het moet gebruiksvriendelijk zijn
 
 Mark vond het erg fijn dat ik meedacht aan nieuwe functionaliteit voor de OBA website en gaf aan dat OBA een doelgroep heeft die niet super digivaardig is dus een manier om fouten af te handelen komt goed van pas.
 
 ### 08/05
+Vandaag heb ik weer een meeting met de opdrachtgever. Ik heb alles gedaan waar hij om vroeg en ik ga hem dit laten zien!
+
+Ik heb de error pagina verbeterd door me te focussen op de 5 punten die de opdrachtgever me verteld had vorige keer:
+
+**1. Een gebruiker moet terug kunnen naar de voorgaande pagina**
+- Ik heb breadcrumbs toegevoegd aan de error pagina om zo de gebruiker feedback te geven wat betreft de pagina waar ze vandaag kwamen. Zo kan de gebruiker ook weer terug navigeren naar de vorige pagina.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/cbfaa6f2-bba7-4ea4-9420-54cc72601fcd" width= 50%>
+
+**2. De gebruiker moet feedback krijgen dat het niet aan hem ligt maar aan het systeem**
+- Ik heb de tekst op de error pagina veranderd om het zo wat natuurlijker te maken. De oude tekst was
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/607cd117-8446-4f67-ad84-e8a4dcd7058c" width= 50%>
+
+maar ik heb dit veranderd naar 
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/ba4672b0-977e-49f1-b6bb-ba81bf8e5db7" width= 40%>
+
+**3. Een duidelijke route terug naar de home pagina**
+- Met de toevoeging van de breadcrumbs en de verbeterde tekst heeft de gebruiker twee duidelijke routes terug naar de home pagina.
+
+**4. Een chatomgeving om gebruikers te helpen (Hij gaf aan dat hij me een script zou sturen hiervoor)**
+- Omdat de opdrachtgever me nog geen script gestuurd heeft heb ik ervoor gekozen een eigen idee uit te werken en deze aan hem te presenteren. Met deze chatbot kan de gebruiker vragen stellen en antwoorden hierop ontvangen zonder dat een medewerker nodig is.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/6ce1576d-2d90-4c62-b1c7-73cca205edcc" width= 60%>
+
+**5. Het moet gebruiksvriendelijk zijn**
+- De vernieuwde tekst op de error pagina is veel gebruiksvriendelijker en natuurlijker dan voorheen.
+
+Ik liet hem zien dat ik alles gedaan heb waar hij om vroeg en hij was daar blij mee. 
+
+Hij gaf aan dat de natuurlijke error pagina tekst veel beter was dan de oude "Error - 404" tekst.
+
+Hij vond de breadcrumbs erg goed gelukt. Omdat op dit moment de hele pagina vol zou kunnen raken met breadcrumbs gaf ik het idee om alleen de drie recentste pagina's te laten zien in de breadcrumbs. Dit vond hij een goed idee.
+
+Ik liet naast de uitgewerkte chatbot ook een schets zien van een idee wat ik had. Ik dacht eraan om de chatbot simpeler te maken door de gebruiker een aantal opties te geven in plaats van de vrijheid om te typen wat ze willen. Dit zorgt ervoor dat de chatbot alleen een aantal antwoorden nodig heeft en niet hoeft te kunnen reageren op alle zinnen die de gebruiker kan typen. Hij gaf aan dat het een goed idee was om opties te geven in de chatbot en vond het erg fijn dat ik meedacht. 
+
+Hij gaf vorige meeting aan dat hij me een script door zou sturen voor de chatbot maar dit heeft hij nog steeds niet gedaan. Hier ging ik dus ook achteraan. Eerst op teams maar omdat hij daar niet reageerde vroeg ik het tijdens de meeting ook nog een keer.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/634a86ae-82e9-4821-8f27-9c3bbc4ead4a" width= 50%>
+
+De opdrachtgever vroeg me ook om een nieuwe feature toe te voegen aan de website. Hij wil dat de gebruiker boeken toe kan voegen aan de leeslijst en boeken kan verwijderen hieruit.
 
 ### 22/05
+Vandaag heb ik de derde meeting met de opdrachtgever. Ik liet zien waar ik mee bezig was en kreeg hier feedback op. Ook vroeg ik om wat duidelijkheid op het gebied van details.
+
+
+
+
 
 ### 29/05
 
 ### 05/06
 
 ## Designs
+morphological chart, chatbot opties schets?
 
 ## View transitions API
 Ik ging donderdag 16 mei naar [fronteers](https://www.meetup.com/fronteers-nl/events/300155112/) op de FDND locatie. Hier kwam een gastspreker (Jad Joubran) praten over de view transition API en wat je hier mee kunt doen. Dit heeft me geinspireerd om de API zelf ook te gebruiken. 
@@ -109,8 +158,11 @@ Ik heb de standaard view transition animatie vervangen door mijn eigen omdat ik 
 	}
 ```
 
-### Progressive enhancements
-Ik kreeg van Ivar de tip dat ik het toegankelijker kon maken door animaties uit te schakelen in mijn css indien de gebruiker prefers reduced motion heeft ingeschakeld. Ik had hier voorheen al gebruik van gemaakt en heb het hierom ook hier toegevoegd.
+## Progressive enhancements
+### Prefers reduced motion
+Ik kreeg van Ivar de tip dat ik mijn view transitions toegankelijker kon maken door animaties uit te schakelen in mijn css indien de gebruiker animaties heeft uitgeschakeld op zijn of haar apparaat. Ik had hier voorheen al gebruik van gemaakt en vond dit erg handig en heb het hierom ook hier toegevoegd.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/6a72e564-3f1e-445b-87ed-ea3020b60431" width= 60%>
 
 ```css
 @media (prefers-reduced-motion) {
@@ -122,9 +174,35 @@ Ik kreeg van Ivar de tip dat ik het toegankelijker kon maken door animaties uit 
 }
 ```
 
-## Lighthouse
+### Data-sveltekit-reload
+Ik had het probleem dat de css die op alle andere pagina's niet meegenomen werd naar de error pagina. Ik heb om dit te fixen gebruik gemaakt van buttons die on:click navigaten naar de pagina. Zo werd de css gerefreshed en werkte het wel weer. Dit is natuurlijk niet hoe het moet en deze links zullen ook niet werken als Javascript niet werkt.
 
-## Performance
+```svelte
+<nav>
+    <button on:click={() => navigateTo('/')}>Home</button>
+    <button on:click={() => navigateTo('/leeslijst')}>Leeslijst</button>
+    <button on:click={() => navigateTo('/uitleningen')}>Uitleningen</button>
+    <button on:click={() => navigateTo('/reserveringen')}>Reserveringen</button>
+    <button on:click={() => navigateTo('/betalingen')}>Betalingen</button>
+</nav>
+```
+
+Het kunnen door- en deeplinken naar url's is een van de belangrijkste principes van het web en ik heb dit daarom ook veranderd. Ik heb gebruik gemaakt van de [svelte link options](https://kit.svelte.dev/docs/link-options) om ervoor te zorgen dat ik hetzelfde kon bereiken met een <a href> element. Ik kwam zo achter [data-sveltekit-reload](https://kit.svelte.dev/docs/link-options#data-sveltekit-reload). Dit zorgt ervoor dat Sveltekit niet de afhandeling van de link doet, maar de browser zelf. Dit zorgt voor een full refresh bij het klikken van de link. Dit bereikt hetzelfde als de Javascript buttons van voorheen, maar dan semantisch correct!
+
+```svelte
+<nav data-sveltekit-reload>
+    <a href="/">Home</a>
+    <a href="/leeslijst">Leeslijst</a>
+    <a href="/uitleningen">Uitleningen</a>
+    <a href="/reserveringen">Reserveringen</a>
+    <a href="/betalingen">Betalingen</a>
+</nav>
+```
+
+### Image fallback
+
+
+## Lighthouse
 
 ## Responsive
 
@@ -188,6 +266,7 @@ Na het importeren kun je ze zo oproepen
 - Nieuwe opdracht:
 - Code conventies:
 - Projectboard:
+- CSS: 
 
 ### Knelpunten
 > voor als ik ooit nog verder zou gaan met deze website
@@ -197,9 +276,10 @@ Na het importeren kun je ze zo oproepen
 
 ## Mogelijke oplossingen
 > tijdens het maken van deze website
-- 1
-- 2
-- 3
+- Nieuwe opdracht:
+- Code conventies:
+- Projectboard:
+- CSS: 
 
 ### Mogelijke oplossingen
 > voor als ik ooit nog verder zou gaan met deze website
