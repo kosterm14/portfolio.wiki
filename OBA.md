@@ -286,6 +286,31 @@ Het `<picture>` element zal de eerste source gebruiken die toepasselijk is en da
 ## Lighthouse
 
 ## Responsive
+De breadcrumbs zien er op desktop uit zoals de afbeelding hieronder. De lange paden kunnen horizontaal weergegeven worden omdat er op desktop genoeg ruimte is.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/50cab262-3035-4b14-b6d4-001cb6983f61" width= 60%>
+
+Op mobiele apparaten heb ik de breadcrumbs verticaal opgedeeld zodat het beter past op de kleinere schermen.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/a1d843f3-7ef8-45bb-bb76-2b530ed8eac6" width= 20%>
+
+Ik heb dit bereikt met behulp van media queries zoals het voorbeeld hieronder.
+
+```css
+@media (max-width: 600px) {
+    nav {
+        margin-left: 1rem;
+    }
+
+    .breadcrumbs {
+	font-size: 1rem;
+    }
+
+    li:not(:first-child)::before {
+	font-size: 1rem;
+    }
+}
+```
 
 ## Atomic design
 Voor dit project maken we gebruik van [atomic design](https://medium.com/deliveryherotechhub/atomic-design-system-in-frontend-bdbb919290b4). Svelte heeft een goede manier ingebouwd om dit te doen.
