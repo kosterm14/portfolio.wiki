@@ -104,12 +104,56 @@ Ik kreeg van Ivar de tip dat ik het toegankelijker kon maken door animaties uit 
 ## Responsive
 
 ## Atomic design
+Voor dit project maken we gebruik van [atomic design](https://medium.com/deliveryherotechhub/atomic-design-system-in-frontend-bdbb919290b4). Svelte heeft een goede manier ingebouwd om dit te doen.
+
+> Any other files inside a route directory are ignored by SvelteKit. This means you can colocate components and utility modules with the routes that need them. If components and modules are needed by multiple routes, it's a good idea to put them in [$lib](https://kit.svelte.dev/docs/modules#$lib). ([Source](https://kit.svelte.dev/docs/routing#other-files))
+
+Ik heb alle componenten ingedeeld in atoms, molecules en organisms. Hier heb ik mapjes voor gemaakt in de $lib.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/5810b355-9fc4-41ec-97a9-32b5f3b0061c" width= 20%>
+
+In mijn `$lib/index.js` heb ik vervolgens alles geexporteerd.
+
+```js
+// Hier export je alle atoms ----------------------------------------------------------------------------------------------------------------
+// Hier export je alle atoms ----------------------------------------------------------------------------------------------------------------
+// Hier export je alle atoms ----------------------------------------------------------------------------------------------------------------
+export { default as LinkButton } from './atoms/linkButton.svelte';
+export { default as Button } from './atoms/button.svelte';
+export { default as Toggle } from './atoms/toggle.svelte';
+
+// Hier export je alle molecules ------------------------------------------------------------------------------------------------------------
+// Hier export je alle molecules ------------------------------------------------------------------------------------------------------------
+// Hier export je alle molecules ------------------------------------------------------------------------------------------------------------
+export { default as Header } from './molecules/header.svelte';
+export { default as Card } from './molecules/card.svelte';
+export { default as ReservationCard } from './molecules/reservationCard.svelte';
+export { default as Table } from './molecules/table.svelte';
+export { default as Nav } from './molecules/nav.svelte';
+export { default as Footer } from './molecules/footer.svelte';
+export { default as HeroLogo } from './molecules/heroLogo.svelte';
+export { default as BreadCrumbs } from './molecules/breadCrumbs.svelte';
+export { default as Chatbot } from './molecules/chatbot.svelte';
+
+// Hier export je alle organisms ------------------------------------------------------------------------------------------------------------
+// Hier export je alle organisms ------------------------------------------------------------------------------------------------------------
+// Hier export je alle organisms ------------------------------------------------------------------------------------------------------------
+export { default as SmallCarrousel } from './organisms/smallCarrousel.svelte';
+``` 
+
+Als ik deze componenten dan op wil halen (zoals bijvoorbeeld in de home page hieronder) dan importeer ik ze op die pagina op deze manier.
+
+```svelte
+<script>
+    import { Card, Header, BreadCrumbs, Chatbot } from '$lib/index.js';
+</script>
+```
 
 ## Knelpunten
 > tijdens het maken van deze website
-- 1
-- 2
-- 3
+- Nieuwe opdracht:
+- Code conventies:
+- Projectboard:
 
 ### Knelpunten
 > voor als ik ooit nog verder zou gaan met deze website
