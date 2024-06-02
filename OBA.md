@@ -1,4 +1,5 @@
 - [Opdrachtgever](https://github.com/kosterm14/portfolio/wiki/OBA#opdrachtgever)
+- [Chatbot](https://github.com/kosterm14/portfolio/wiki/OBA#chatbot)
 - [View transitions API](https://github.com/kosterm14/portfolio/wiki/OBA#view-transitions-api)
 - [Progressive enhancements](https://github.com/kosterm14/portfolio/wiki/OBA#progressive-enhancements)
 - [Lighthouse](https://github.com/kosterm14/portfolio/wiki/OBA#lighthouse)
@@ -111,6 +112,8 @@ Ik had ook verder gewerkt aan de chatbot maar hij gaf aan dat ik deze kon laten 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/3218595f-52d4-4f98-941f-9ed9449370fa" width= 30%>
 
 ### 05/06
+
+## Chatbot
 
 ## View transitions API
 Ik ging donderdag 16 mei naar [fronteers](https://www.meetup.com/fronteers-nl/events/300155112/) op de FDND locatie. Hier kwam een gastspreker (Jad Joubran) praten over de view transition API en wat je hier mee kunt doen. Dit heeft me geinspireerd om de API zelf ook te gebruiken. 
