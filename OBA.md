@@ -114,6 +114,71 @@ Ik had ook verder gewerkt aan de chatbot maar hij gaf aan dat ik deze kon laten 
 ### 05/06
 
 ## Chatbot
+Ik kreeg van mijn opdrachtgever de vraag om een een chatomgeving te maken om gebruikers te helpen als ze vragen hadden. Het grootste probleem waar ik meteen tegen aan liep is:
+
+- Hoe kan ik ervoor zorgen dat ik kan reageren op de miljoenen vragen die de gebruiker me kan stellen?
+
+Om dit probleem op te lossen besloot ik een chatbot te maken die reageert op basis van een vooraf geschreven script. De chatbot reageert met de volgende vijf reacties (in deze volgorde) ongeacht van wat de gebruiker vraagt. Ik heb voor deze opties gekozen omdat het me het meest likely lijkt dat de gebruiker de hulp van de chatbot inschakeld omdat hij of zij op zoek is naar een specifiek boek. Deze opties kunnen daar dan mee helpen.
+
+1. Hallo! Welkom bij de Openbare Bibliotheek Amsterdam. Waarmee kan ik u vandaag helpen?
+2. Dat klinkt goed! Kunt u mij de titel of het onderwerp geven waarin u geïnteresseerd bent?'
+3. Ik kan daar zeker bij helpen! Zoekt u naar een specifiek boek of wilt u een lijst van aanbevelingen?'
+4. Dat boek is te vinden op de tweede verdieping, bij de sectie Literatuur. Wilt u nog iets anders weten?'
+5. Graag gedaan! Als u nog andere vragen heeft, aarzel niet om contact op te nemen. Fijne dag verder en we hopen u snel weer te zien in de OBA!
+
+Ik heb gebruik gemaakt van de svelte [writable](https://svelte.dev/docs/svelte-store#writable) functie om een schrijfbare store te maken, wat een soort state management is. Een writable store is een type store dat zowel gelezen als geschreven kan worden. Dit betekent dat je de waarde van de store kunt bijwerken en dat elke component die zich op deze store abonneert, op de hoogte wordt gebracht van de veranderingen. Het variabel messages maak ik daarna een writable.
+
+Ik zorg ervoor dat message standaard een lege string bevat. Dit zorgt ervoor dat het bericht standaard leeg is. In de functie sendMessage update ik de messages writeable met de verzonden messages. Na het verzenden geef ik message weer de waarde van een lege string om het input veld te resetten na elk bericht.
+
+Na een 1000ms timeout zal de bot reageren op het bericht met een van de vooraf geschreven antwoorden.
+
+```svelte
+<script>
+	import { writable } from 'svelte/store';
+	let message = '';
+	let messages = writable([]);
+	let botResponses = [
+		'Hallo! Welkom bij de Openbare Bibliotheek Amsterdam. Waarmee kan ik u vandaag helpen?',
+		'Dat klinkt goed! Kunt u mij de titel of het onderwerp geven waarin u geïnteresseerd bent?',
+		'Ik kan daar zeker bij helpen! Zoekt u naar een specifiek boek of wilt u een lijst van aanbevelingen?',
+		'Dat boek is te vinden op de tweede verdieping, bij de sectie Literatuur. Wilt u nog iets anders weten?',
+		'Graag gedaan! Als u nog andere vragen heeft, aarzel niet om contact op te nemen. Fijne dag verder en we hopen u snel weer te zien in de 
+                 OBA!'
+	];
+	function sendMessage() {
+		messages.update((currentMessages) => {
+			let updatedMessages = [...currentMessages, { text: message, sender: 'user' }];
+			message = '';
+			setTimeout(() => {
+				let botResponseIndex = currentMessages.length / 2;
+				let botResponse = botResponses[botResponseIndex];
+				messages.update((currentMessages) => [
+					...currentMessages,
+					{ text: botResponse, sender: 'bot' }
+				]);
+			}, 1000);
+			return updatedMessages;
+		});
+	}
+</script>
+```
+
+Het komt er dan zo uit te zien
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/6ce1576d-2d90-4c62-b1c7-73cca205edcc" width= 70%>
+
+Ik ben niet helemaal tevreden met het feit dat de bot niet reageert op de gebruiker maar altijd hetzelfde script zal gebruiken ongeacht van wat de gebruiker zegt. Het is bijna onmogelijk om rekening te houden met de oneindige vragen die de gebruiker kan stellen, dus dit moet anders kunnen!
+
+Tijdens een stand-up met mijn opdrachtgever gaf ik dit probleem 
+aan. Ik heb een idee voorgelegd om de gebruiker een aantal knoppen te geven in plaats van een heel input veld. Zo kan je de chatbot antwoorden geven die ook echt iets te maken hebben met het huidige probleem van de gebruiker. Ik liet een aantal voorbeelden zien voor wat ik bedoel. Het ziet er ongeveer uit zoals de drie chatbots hieronder.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/32005e61-89c3-4eaf-a5f2-e4428a268807" width= 50%>
+
+Zo zou het er uit komen te zien in de OBA huisstijl
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/3218595f-52d4-4f98-941f-9ed9449370fa" width= 30%>
+
+De opdrachtgever was het met me eens! Hij gaf aan dat ik de chatbot voor nu achter wegen kon laten liggen en verder kon met een andere taak.
 
 ## View transitions API
 Ik ging donderdag 16 mei naar [fronteers](https://www.meetup.com/fronteers-nl/events/300155112/) op de FDND locatie. Hier kwam een gastspreker (Jad Joubran) praten over de view transition API en wat je hier mee kunt doen. Dit heeft me geinspireerd om de API zelf ook te gebruiken. 
