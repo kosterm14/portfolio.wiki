@@ -165,14 +165,14 @@ Na een 1000ms timeout zal de bot reageren op het bericht met een van de vooraf g
 
 Het komt er dan zo uit te zien
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/6ce1576d-2d90-4c62-b1c7-73cca205edcc" width= 70%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/6ce1576d-2d90-4c62-b1c7-73cca205edcc" width= 90%>
 
 Ik ben niet helemaal tevreden met het feit dat de bot niet reageert op de gebruiker maar altijd hetzelfde script zal gebruiken ongeacht van wat de gebruiker zegt. Het is bijna onmogelijk om rekening te houden met de oneindige vragen die de gebruiker kan stellen, dus dit moet anders kunnen!
 
 Tijdens een stand-up met mijn opdrachtgever gaf ik dit probleem 
 aan. Ik heb een idee voorgelegd om de gebruiker een aantal knoppen te geven in plaats van een heel input veld. Zo kan je de chatbot antwoorden geven die ook echt iets te maken hebben met het huidige probleem van de gebruiker. Ik liet een aantal voorbeelden zien voor wat ik bedoel. Het ziet er ongeveer uit zoals de drie chatbots hieronder.
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/32005e61-89c3-4eaf-a5f2-e4428a268807" width= 50%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/32005e61-89c3-4eaf-a5f2-e4428a268807" width= 90%>
 
 Zo zou het er uit komen te zien in de OBA huisstijl
 
