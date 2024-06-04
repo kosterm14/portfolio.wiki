@@ -226,7 +226,7 @@ Als er drie of meer pagina's in previousPages staan, wordt hasMorePages op true 
 </script>
 ```
 
-Als isCurrentPage true is wordt de class 'current' toegevoegd aan de link. Dit zorgt ervoor dat de current page een blauwe kleur krijgt en dikgedrukt wordt. Als hasMorePages true is heeft de array meer dan 3 pages en zal de '...' weergeven worden.
+Als isCurrentPage true is wordt de class 'current' toegevoegd aan de link. Dit zorgt ervoor dat de current page een zwarte kleur krijgt en dikgedrukt wordt. Als hasMorePages true is heeft de array meer dan 3 pages en zal de '...' weergeven worden.
 
 De href van het a-element wordt ingesteld op het pad van de huidige pagina. Als de huidige pagina "home" is, wordt de href ingesteld op "/". Anders wordt de href ingesteld op "/" gevolgd door de naam van de huidige pagina (bijvoorbeeld op de leeslijst zal er /leeslijst staan).
 
