@@ -386,7 +386,7 @@ Ik heb op google wat websites bekeken om inspiratie op te doen voor een coole un
 
 Nieuw idee! Na een presentatie van Joost over forms heb ik besloten een form in mijn footer te zetten. Je kunt dan de footer in en uitklappen om deze form te verbergen of te laten zien.
 
-Ik begon door een simpele form te maken
+Ik begon door een simpele, maar wel semantische, form te maken
 
 ```svelte
 <form action="">
