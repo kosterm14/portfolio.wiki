@@ -413,14 +413,17 @@ Ik begon door een simpele form te maken
 ### Popover
 Ik heb de form wat styling gegeven en deze doormiddel van een [popover](https://www.w3schools.com/tags/att_popover.asp) verborgen.
 
+Ik heb dit semantisch geprobeerd te doen zonder het gebruik van div's
+
 ```svelte
-<div class="popover-container">
+<article>
     <button popovertarget="footer-popover">Leave a Message</button>
-    <div popover id="footer-popover">
+    <aside popover id="footer-popover">
         <form method="POST">
             <fieldset>
-                <h1>Leave a message:)</h1>
                 <legend>Gegevens</legend>
+                <h1>Leave a message:)</h1>
+                
                 <label for="name">Name</label>
                 <input type="text" required name="name" id="name" />
 
@@ -432,10 +435,11 @@ Ik heb de form wat styling gegeven en deze doormiddel van een [popover](https://
                 <textarea name="text" required id="text"></textarea>
 
                 <button type="submit">Submit</button>
-	    </fieldset>
-	</form>
-    </div>
-</div>
+            </fieldset>
+        </form>
+    </aside>
+</article>
+
 ```
 
 Zo heb je een knop die zich altijd rechtsonder het scherm bevind waarmee de gebruiker ten alle tijden een bericht achter kan laten.
