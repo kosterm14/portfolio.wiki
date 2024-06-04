@@ -73,6 +73,7 @@ Svelte runes zijn voor mij nog best ingewikkeld maar het is wel interessant om t
 Stel je wilt een logica maken die kan tellen. Dit is hoe je het nu zou doen.
 
 ```svelte
+// counter.js
 import { writable } from 'svelte/store';
 
 export function createCounter() {
@@ -84,6 +85,7 @@ export function createCounter() {
 	};
 }
 
+// App.svelte
 <script>
 	import { createCounter } from './counter.js';
 
@@ -98,6 +100,7 @@ export function createCounter() {
 Maar met behulp van runes kan dit simpeler bereikt worden.
 
 ```svelte
+// counter.svelte.js
 export function createCounter() {
 	let count = $state(0);
 
@@ -107,6 +110,7 @@ export function createCounter() {
    };
 }
 
+// App.svelte
 <script>
 	import { createCounter } from './counter.svelte.js';
 
