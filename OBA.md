@@ -1,5 +1,6 @@
 - [Opdrachtgever](https://github.com/kosterm14/portfolio/wiki/OBA#opdrachtgever)
 - [Chatbot](https://github.com/kosterm14/portfolio/wiki/OBA#chatbot)
+- [Breadcrumbs](https://github.com/kosterm14/portfolio/wiki/OBA#breadcrumbs)
 - [View transitions API](https://github.com/kosterm14/portfolio/wiki/OBA#view-transitions-api)
 - [Progressive enhancements](https://github.com/kosterm14/portfolio/wiki/OBA#progressive-enhancements)
 - [Lighthouse](https://github.com/kosterm14/portfolio/wiki/OBA#lighthouse)
@@ -79,7 +80,7 @@ Vandaag heb ik de derde meeting met de opdrachtgever gehad. Ik liet zien waar ik
 
 We hebben een zoekbalk op de homepage. Hij gaf aan dat hij het fijn zou vinden als de zoektermen van deze zoekbalk ook terug kwamen in mijn breadcrumbs. 
 
-Ik heb, na vraag van de opdrachtgever vorige meeting, ervoor gezorgd dat de breadcrumbs alleen de drie meest recente pagina's weergeven. Alles hierboven wordt aangegeven met '...'.
+Ik heb, na vraag van de opdrachtgever vorige meeting, ervoor gezorgd dat de breadcrumbs alleen de drie meest recente pagina's weergeven. Alles ouder dan dit wordt aangegeven met '...'.
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/ae32b969-b3fb-4d00-8a64-5b1eace108d5" width= 50%>
 
@@ -182,6 +183,52 @@ Zo zou het er uit komen te zien in de OBA huisstijl
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/3218595f-52d4-4f98-941f-9ed9449370fa" width= 30%>
 
 De opdrachtgever was het met me eens! Hij gaf aan dat ik de chatbot voor nu achter wegen kon laten liggen en verder kon met een andere taak.
+
+## Breadcrumbs
+Ik heb breadcrumbs gemaakt voor de OBA website om zo de gebruiker feedback te geven wat betreft de pagina waar ze vandaag kwamen. Zo kan de gebruiker ook weer terug navigeren naar de vorige pagina. Ik heb ervoor gezorgd dat de breadcrumbs alleen de drie meest recente pagina's weergeven. Alles ouder dan dit wordt aangegeven met '...'.
+
+De variabelen pathParts, previousPages en hasMorePages worden geïnitialiseerd. pathParts en previousPages zijn arrays die de padnamen van de bezochte pagina's zullen bevatten. hasMorePages is een boolean die aangeeft of er meer dan drie pagina's zijn bezocht.
+
+In de onMount haal ik de eerder bezochte pagina's op uit de sessieopslag met behulp van de [Web Storage API (https://www.w3schools.com/html/html5_webstorage.asp) en voegt de huidige pagina toe aan de lijst als deze nog niet in de lijst staat.
+
+Als er drie of meer pagina's in previousPages staan, wordt hasMorePages op true gezet. Als er meer dan drie pagina's zijn, wordt de oudste pagina uit de lijst verwijderd. Zo weergeef ik alleen de recentste drie pagina's
+
+```svelte
+<script>
+	import { onMount } from 'svelte';
+	import { page } from '$app/stores';
+
+	let pathParts = [];
+	let previousPages = [];
+	let hasMorePages = false;
+
+	onMount(() => {
+		previousPages = JSON.parse(sessionStorage.getItem('previousPages')) || [];
+		let currentPage = $page.url.pathname.slice(1);
+		if (previousPages[previousPages.length - 1] !== currentPage) {
+			previousPages.push(currentPage);
+		}
+		if (previousPages.length >= 3) {
+			hasMorePages = true;
+			if (previousPages.length > 3) {
+				previousPages.shift();
+			}
+		} else {
+			hasMorePages = false;
+		}
+		sessionStorage.setItem('previousPages', JSON.stringify(previousPages));
+		pathParts = previousPages;
+	});
+
+	function isCurrentPage(index) {
+		return index === pathParts.length - 1;
+	}
+</script>
+```
+
+Zo zien de breadcrumbs er uiteindelijk uit
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/c52ea095-a461-47e9-b87a-eed22a73c1a7" width= 50%>
 
 ## View transitions API
 Ik ging donderdag 16 mei naar [fronteers](https://www.meetup.com/fronteers-nl/events/300155112/) op de FDND locatie. Hier kwam een gastspreker (Jad Joubran) praten over de view transition API en wat je hier mee kunt doen. Dit heeft me geinspireerd om de API zelf ook te gebruiken. 
