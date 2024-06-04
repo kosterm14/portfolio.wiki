@@ -226,6 +226,40 @@ Als er drie of meer pagina's in previousPages staan, wordt hasMorePages op true 
 </script>
 ```
 
+Als isCurrentPage true is wordt de class 'current' toegevoegd aan de link. Dit zorgt ervoor dat de current page een blauwe kleur krijgt en dikgedrukt wordt. Als hasMorePages true is heeft de array meer dan 3 pages en zal de '...' weergeven worden.
+
+De href van het a-element wordt ingesteld op het pad van de huidige pagina. Als de huidige pagina "home" is, wordt de href ingesteld op "/". Anders wordt de href ingesteld op "/" gevolgd door de naam van de huidige pagina (bijvoorbeeld op de leeslijst zal er /leeslijst staan).
+
+```svelte
+<nav data-sveltekit-reload>
+	<ul>
+		{#each pathParts as part, index (index)}
+			<li>
+				{#if hasMorePages && index === 0}
+					<span>...</span>
+				{/if}
+				<a
+					class="breadcrumbs {isCurrentPage(index) ? 'current' : ''}"
+					href={part === 'home' ? '/' : '/' + part}>{part}</a
+				>
+			</li>
+		{/each}
+	</ul>
+</nav>
+```
+
+Ik heb het hierna in een component gezet zodat ik de breadcrumbs op elke pagina kan zetten. (Na een tip van Joost)
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/46aa4f23-27fa-48a5-87e6-28b862c0697c" width= 50%>
+
+```svelte
+import { BreadCrumbs } from '$lib/index.js';
+
+<nav>
+	<BreadCrumbs />
+</nav>
+```
+
 Zo zien de breadcrumbs er uiteindelijk uit
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/c52ea095-a461-47e9-b87a-eed22a73c1a7" width= 50%>
