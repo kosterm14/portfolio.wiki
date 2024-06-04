@@ -1,5 +1,5 @@
 - [Fronteers](https://github.com/kosterm14/portfolio/wiki/Extra-Bewijslast#fronteers-1605)
-- CMD Presentatie
+- [CMD Presentatie](https://github.com/kosterm14/portfolio/wiki/Extra-Bewijslast#cmd-presentatie-2405)
 - CSS DAY
 
 ## Fronteers (16/05)
