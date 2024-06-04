@@ -189,7 +189,7 @@ Ik heb breadcrumbs gemaakt voor de OBA website om zo de gebruiker feedback te ge
 
 De variabelen pathParts, previousPages en hasMorePages worden geïnitialiseerd. pathParts en previousPages zijn arrays die de padnamen van de bezochte pagina's zullen bevatten. hasMorePages is een boolean die aangeeft of er meer dan drie pagina's zijn bezocht.
 
-In de onMount haal ik de eerder bezochte pagina's op uit de sessieopslag met behulp van de [Web Storage API (https://www.w3schools.com/html/html5_webstorage.asp) en voegt de huidige pagina toe aan de lijst als deze nog niet in de lijst staat.
+In de onMount haal ik de eerder bezochte pagina's op uit de sessieopslag met behulp van de [Web Storage API] (https://www.w3schools.com/html/html5_webstorage.asp) en voegt de huidige pagina toe aan de lijst als deze nog niet in de lijst staat.
 
 Als er drie of meer pagina's in previousPages staan, wordt hasMorePages op true gezet. Als er meer dan drie pagina's zijn, wordt de oudste pagina uit de lijst verwijderd. Zo weergeef ik alleen de recentste drie pagina's
 
