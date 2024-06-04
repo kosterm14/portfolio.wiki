@@ -3,6 +3,7 @@
 - [View transitions API](https://github.com/kosterm14/portfolio/wiki/OBA#view-transitions-api)
 - [Progressive enhancements](https://github.com/kosterm14/portfolio/wiki/OBA#progressive-enhancements)
 - [Lighthouse](https://github.com/kosterm14/portfolio/wiki/OBA#lighthouse)
+- [Validatie](https://github.com/kosterm14/portfolio/wiki/OBA#validatie)
 - [Responsive](https://github.com/kosterm14/portfolio/wiki/OBA#responsive)
 - [Atomic design](https://github.com/kosterm14/portfolio/wiki/OBA#atomic-design)
 - [Knelpunten](https://github.com/kosterm14/portfolio/wiki/OBA#knelpunten)
@@ -406,6 +407,13 @@ Na deze verbeteringen zijn dit de nieuwe stats:
 - SEO 82
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/b4e3f847-aa29-43f8-ba74-9b40bfb8c4c9" width= 30%>
+
+## Validatie
+Ik heb mijn HTML gevalideerd met de hulp van de [W3C Markup Validation Service](https://validator.w3.org/#validate_by_input).
+
+Ook heb ik mijn CSS gevalideerd met de [W3C CSS Validation Service](https://jigsaw.w3.org/css-validator/#validate_by_input).
+
+Ik heb de feedback die ik hieruit kreeg verwerkt in mijn code.
 
 ## Responsive
 De breadcrumbs zien er op desktop uit zoals de afbeelding hieronder. De lange paden kunnen horizontaal weergegeven worden omdat er op desktop genoeg ruimte is.
