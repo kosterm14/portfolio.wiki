@@ -61,7 +61,61 @@ Op de GitHub REST API docs pagina kun je de keuze maken tussen CLI, curl en Java
 ## Onderzoek Svelte runes
 Svelte 5, nu in de [Release Candidate](https://svelte.dev/blog/svelte-5-release-candidate) fase, is de nieuwste versie van het framework Svelte. Wat Svelte 5 uniek maakt, is de introductie van Runes - speciale syntactische constructies die ontwikkelaars meer controle geven over reactiviteit.
 
-Wat zijn runes?
-"[Runes](https://svelte.dev/blog/runes)" zijn speciale codes die je gebruikt om specifieke reactieve functies in je applicatie te besturen. Denk aan runes als een soort gereedschap dat helpt bij het beheren van de staat van data, het afleiden van nieuwe data uit bestaande data, en het uitvoeren van acties wanneer data verandert. Ze maken het makkelijker om te bepalen hoe en wanneer je applicatie reageert op veranderingen in data, waardoor je meer controle en flexibiliteit hebt bij het bouwen van interactieve webapplicaties.
+### Wat zijn runes?
+
+> rune /ro͞on/ noun <br>
+A letter or mark used as a mystical or magic symbol.
+
+"[Runes](https://svelte.dev/blog/runes)" zijn speciale symbolen die je kunt gebruiken in de Svelte compiler. Wat je in de huidige Svelte versies kunt bereiken met `let`, `=`, [export](https://learn.svelte.dev/tutorial/declaring-props) en [reactive declarations ($:)](https://learn.svelte.dev/tutorial/reactive-declarations) kunnen allemaal ook bereikt worden met runes in Svelte 5.
+
+Svelte runes zijn voor mij nog best ingewikkeld maar het is wel interessant om te zien hoe ze nieuwe dingen bedenken om het zo efficient mogelijk te maken voor de gebruiker. [Hier](https://svelte.dev/blog/runes#beyond-components) is een goed voorbeeld te vinden van een situatie waarin je runes zou gebruiken.
+
+Stel je wilt een logica maken die kan tellen. Dit is hoe je het nu zou doen.
+
+```svelte
+import { writable } from 'svelte/store';
+
+export function createCounter() {
+	const { subscribe, update } = writable(0);
+
+	return {
+		subscribe,
+		increment: () => update((n) => n + 1)
+	};
+}
+
+<script>
+	import { createCounter } from './counter.js';
+
+	const counter = createCounter();
+</script>
+
+<button on:click={counter.increment}>
+	clicks: {$counter}
+</button>
+```
+
+Maar met behulp van runes kan dit simpeler bereikt worden.
+
+```svelte
+export function createCounter() {
+	let count = $state(0);
+
+	return {
+		get count() { return count },
+		increment: () => count += 1
+   };
+}
+
+<script>
+	import { createCounter } from './counter.svelte.js';
+
+	const counter = createCounter();
+</script>
+
+<button on:click={counter.increment}>
+	clicks: {counter.count}
+</button>
+```
 
 Svelte 5 is jammer genoeg nog niet beschikbaar voor gebruik maar er is wel een [preview page](https://svelte-5-preview.vercel.app/) waar je de runes in kunt testen. Ik ga dit zeker proberen!
