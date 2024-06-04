@@ -1,6 +1,6 @@
 - [Fronteers](https://github.com/kosterm14/portfolio/wiki/Extra-Bewijslast#fronteers-1605)
 - [CMD Presentatie](https://github.com/kosterm14/portfolio/wiki/Extra-Bewijslast#cmd-presentatie-2405)
-- CSS DAY
+- [CSS DAY](https://github.com/kosterm14/portfolio/wiki/Extra-Bewijslast#css-day-0706)
 
 ## Fronteers (16/05)
 Ik ging vandaag naar fronteers! 
