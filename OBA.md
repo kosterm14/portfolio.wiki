@@ -108,6 +108,8 @@ Na wat overleggen kwamen we op het idee om de tekstvelden standaard een lagere o
 
 Omdat David voor zijn pagina een soortgelijk ontwerp gebruikt als de derde stelde ik voor om David's ontwerp aan te houden voor consistentie. Hij was het daar mee eens en ik ga dus dat ontwerp gebruiken.
 
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/ce1718d6-97a9-4392-8835-1962a3ae6780" width= 30%>
+
 Ik had ook verder gewerkt aan de chatbot maar hij gaf aan dat ik deze kon laten liggen voor nu.
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/3218595f-52d4-4f98-941f-9ed9449370fa" width= 30%>
