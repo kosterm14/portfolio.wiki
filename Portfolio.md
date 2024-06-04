@@ -10,6 +10,7 @@
 - [Hygraph](https://github.com/kosterm14/portfolio/wiki/Portfolio#hygraph)
 - [Progressive enhancement](https://github.com/kosterm14/portfolio/wiki/Portfolio#progressive-enhancement)
 - [Lighthouse](https://github.com/kosterm14/portfolio/wiki/Portfolio#lighthouse)
+- [Validatie](https://github.com/kosterm14/portfolio/wiki/Portfolio#validatie)
 - [Responsive](https://github.com/kosterm14/portfolio/wiki/Portfolio#responsive)
 - [Server Side](https://github.com/kosterm14/portfolio/wiki/Portfolio#server-side)
 - [Map/Filter](https://github.com/kosterm14/portfolio/wiki/Portfolio#mapfilter)
@@ -541,6 +542,13 @@ Ik heb actie genomen om dit te verbeteren en kwam zo op deze stats:
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/9238df82-45c1-4dcf-90f0-d22f61e81dd9" width= 50%>
 
 Dit heb ik gedaan door bijvoorbeeld jpg's te vervangen door webp's, onnodige Javascript te verwijderen, contrast te verbeteren en labels te veranderen.
+
+## Validatie
+Ik heb mijn HTML gevalideerd met de hulp van de [W3C Markup Validation Service](https://validator.w3.org/#validate_by_input).
+
+Ook heb ik mijn CSS gevalideerd met de [W3C CSS Validation Service](https://jigsaw.w3.org/css-validator/#validate_by_input).
+
+Ik heb de feedback die ik hieruit kreeg verwerkt in mijn code.
 
 ## Responsive
 Ik heb mijn portfolio responsive gemaakt doormiddel van mediaquery's. Hieronder zijn een paar te zien waar ik bijvoorbeeld de font size van een header verander of het aantal afbeeldingen per row aanpas zodat het beter past op mobiel formaat.
