@@ -451,7 +451,7 @@ Ik heb alle componenten ingedeeld in atoms, molecules en organisms. Hier heb ik 
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/5810b355-9fc4-41ec-97a9-32b5f3b0061c" width= 20%>
 
-In mijn `$lib/index.js` heb ik vervolgens alles geexporteerd.
+In mijn `$lib/index.js` heb ik vervolgens alles geexporteerd. Hier zijn comments achtergelaten om het zo duidelijk mogelijk te maken voor anderen.
 
 ```js
 // Hier export je alle atoms ----------------------------------------------------------------------------------------------------------------
