@@ -52,9 +52,9 @@ Ik kwam vandaag op school de CSS day livestream kijken!
 
 ![image](https://github.com/kosterm14/portfolio/assets/61830362/27f33627-9f3e-4fae-aca6-3c90acec55a4)
 
-![337874047-3141fb59-3b2c-4890-8b1b-6a6c7fcd8998](https://github.com/kosterm14/portfolio/assets/61830362/d1a10bc2-c04e-4918-943e-181d33879160)
-
 Ik heb de tweede dag van het CSS day evenement op school bijgewoond. We hebben samen de livestream gekeken en nog een stuk van dag 1 teruggekeken. Het geluid was jammergenoeg een beetje moeilijk te horen doordat de speakers aan de achterkant van het scherm zaten 😅.
+
+![337874047-3141fb59-3b2c-4890-8b1b-6a6c7fcd8998](https://github.com/kosterm14/portfolio/assets/61830362/d1a10bc2-c04e-4918-943e-181d33879160)
 
 ### Sara Soueidan
 Ik begon met kijken tijdens de talk van Sara Soueidan. Ze ging heel diep in op accessibility en gaf hele sterke voorbeelden. Wat ik zo goed vind aan haar voorbeelden is dat ze veel voorbeelden versterkte door een screenreader te gebruiken. Op deze manier bewees ze aan het publiek dat bepaalde accessible oplossingen beter zijn dan andere.
