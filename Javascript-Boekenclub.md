@@ -341,3 +341,8 @@ var y = "9";
 
 x < y; // true, watch out!
 ```
+
+### Week 3
+Deze week was ik er met David, Ivar, Trisjan en Youssra. We besloten omdat dit de laatste meeting is, in plaats van het boek weer door te nemen, onze kennis te testen met een online Javascript test. We deden dit op een website genaamd [leetcode](https://leetcode.com/) en op [w3schools](https://www.w3schools.com/js/exercise_js.asp?filename=exercise_js_variables1).
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/2b5d6057-940b-4e62-9a50-a7ef1d68cfd5" width= 40%>
