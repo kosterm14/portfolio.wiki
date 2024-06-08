@@ -1,4 +1,5 @@
 - [Opdrachtgever](https://github.com/kosterm14/portfolio/wiki/OBA#opdrachtgever)
+- [Ideeen](https://github.com/kosterm14/portfolio/wiki/OBA#ideeen)
 - [Chatbot](https://github.com/kosterm14/portfolio/wiki/OBA#chatbot)
 - [Breadcrumbs](https://github.com/kosterm14/portfolio/wiki/OBA#breadcrumbs)
 - [View transitions API](https://github.com/kosterm14/portfolio/wiki/OBA#view-transitions-api)
@@ -116,6 +117,63 @@ Ik had ook verder gewerkt aan de chatbot maar hij gaf aan dat ik deze kon laten 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/3218595f-52d4-4f98-941f-9ed9449370fa" width= 30%>
 
 ### 05/06
+De vijfde meeting met de opdrachtgever al weer. Ik liet vandaag zien hoe ver ik was met het bouwen van de leeslijst.
+
+Hieronder is het oude ontwerp van de leeslijst te zien.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/dec0fcd3-a27c-482d-b7a5-49b03bba1a6b" width= 100%>
+
+In de vorige meeting heb ik samen met de opdrachtgever overlegd en we kwamen samen uit op een beter ontwerp. Ik heb de oude kaartjes veranderd naar dit nieuwe ontwerp. Deze zijn hieronder te zien.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/18642a0a-dfef-4c9d-b37d-2ff30440a9f6" width= 100%>
+
+Ik heb progressive disclosure toegepast door de super lange titels standaard een overflow:hidden te geven en alleen volledig te tonen indien de gebruiker op het kaartje hovert.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/a0622d28-e78f-48fd-8a1a-64dd371ae3ce" width= 20%>
+
+Ik heb ook een rode versie ervan voor de andere OBA kleur.
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/0ba4e47a-ae47-4a7f-b85e-50592ebbea95" width= 100%>
+
+Ik zou graag meer gedaan hebben maar gecombineerd met mijn individuele opdracht en het feit dat dit de laatste week van de opleiding is en ik heel veel te doen heb ben ik daar niet aan toegekomen. Ik heb de opdrachtgever dit laten weten om zijn verwachtingen van me een beetje bij te sturen. Omdat de deadline voor deze leeslijst pas de 24e is vind hij het niet erg.
+
+De opdrachtgever was erg blij met mijn leeslijst en vond het goed gelukt. Hij zei "Ziet er heel vet uit" en gaf me een paar pointers.
+
+- Voeg een 'reserveer nu' knop toe aan de boeken
+- Omdat de titels zo lang zijn kun je de titels zelfs on hover afsnijden na 2 regels
+- Haal de breadcrumbs weg op de login pagina
+- Boeken vanuit de zoekopdracht kunnen toevoegen aan de leeslijst en/of kunnen reserveren
+- Als een boek niet beschikbaar is om te reserveren geef aan "over x dagen beschikbaar" anders "nu af te halen
+- Wensenlijst ipv leeslijst
+- Vanuit de wensenlijst boeken kunnen reserveren en de beschikbaarheid kunnen zien
+
+- Als het me lukt om alles in het kaartje te stoppen (Boek afbeelding, boek titel, boek auteur, wensenlijst, beschikbaarheid, reserveren knop) en het toch duidelijk te maken voor de gebruiker zou dat geweldig zijn
+
+Ik vroeg hierna om wat duidelijkheid. We praten al weken over een leeslijst maar er komen elke keer nieuwe dingen of wijzigingen. Ik ben helemaal kwijt wat nou de bedoeling is.
+
+Mijn idee was dat er een boekenlijst was waar alle boeken te vinden waren. Hier kon je een boek kiezen en deze toevoegen aan je leeslijst, dit is een lijst met boeken die je wilt lezen. Ook hadden we een reserveringen pagina maar voor mij was dit hetzelfde als de boekenlijst en dus een onnodige pagina.
+
+INSERT SITEMAP!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Ik gaf deze onduidelijkheid aan en ik heb samen met mijn opdrachtgever een schets gemaakt van wat er nou precies op de OBA website komt. Hieronder zijn schetsen van de reserveringen en wensenlijst (leeslijst) te zien
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/a0ef0ba4-f2c8-411b-a121-adf1ba4fb8f5" width= 50%>
+
+Na dit proces werd me eindelijk duidelijk wat de bedoeling was. Er komt helemaal geen boekenlijst. Als de gebruiker een boek zoekt doormiddel van de zoekfunctie, krijgt hij de optie dat boek toe te voegen aan een wensenlijst of om het boek te reserveren. 
+
+Het grote verschil tussen deze twee is dat het toevoegen aan de wensenlijst iets is van "ik wil dit boek wel lezen, ik voeg het toe aan de leeslijst voor later" maar het toevoegen aan de reserveringen pagina is iets van "Ik ga dit boek sowiezo lezen, ik ga het reserveren". Het verschil is de intentie.
+
+Ook moeten alle pagina's met elkaar verbonden zijn, vanuit de zoekopdrachten moet je boeken toe kunnen voegen aan zowel de wensenlijst als de reserveringen. Ditzelfde geldt voor de wensenlijst, hieruit moet je ook boeken toe kunnen voegen aan de reserveringen. Tot slot moet je ook op de reserveringen pagina boeken toe kunnen voegen aan de wensenlijst.
+
+INSERT SITEMAP 2!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+## Ideeen
+Gedurende de 5 meetings met mijn opdrachtgever heb ik talloze van mijn eigen ideeën en verbeteringen gedeeld met mijn opdrachtgever. Ik heb deze hieronder op een rijtje gezet:
+
+
+INSERT IDEEEN !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+datum
+- q
 
 ## Chatbot
 Ik kreeg van mijn opdrachtgever de vraag om een een chatomgeving te maken om gebruikers te helpen als ze vragen hadden. Het grootste probleem waar ik meteen tegen aan liep is:
