@@ -151,7 +151,7 @@ De opdrachtgever was erg blij met mijn leeslijst en vond het goed gelukt. Hij ze
 
 Ik vroeg hierna om wat duidelijkheid. We praten al weken over een leeslijst maar er komen elke keer nieuwe dingen of wijzigingen. Ik ben helemaal kwijt wat nou de bedoeling is.
 
-Mijn idee was dat er een boekenlijst was waar alle boeken te vinden waren. Hier kon je een boek kiezen en deze toevoegen aan je leeslijst, dit is een lijst met boeken die je wilt lezen. Ook hadden we een reserveringen pagina maar voor mij was dit hetzelfde als de boekenlijst en dus een onnodige pagina.
+Mijn idee was dat er een boekenlijst was waar alle boeken te vinden waren. Hier kon je een boek kiezen en deze toevoegen aan je leeslijst, dit is een lijst met boeken die je wilt lezen. De leeslijst is geen aparte pagina maar een uitklapbaar component dat zich bevind op elke pagina als een soort wishlist. Ook hadden we een reserveringen pagina maar voor mij was dit hetzelfde als de boekenlijst en dus een onnodige pagina.
 
 INSERT SITEMAP!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
@@ -159,9 +159,9 @@ Ik gaf deze onduidelijkheid aan en ik heb samen met mijn opdrachtgever een schet
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/a0ef0ba4-f2c8-411b-a121-adf1ba4fb8f5" width= 50%>
 
-Na dit proces werd me eindelijk duidelijk wat de bedoeling was. Er komt helemaal geen boekenlijst. Als de gebruiker een boek zoekt doormiddel van de zoekfunctie, krijgt hij de optie dat boek toe te voegen aan een wensenlijst of om het boek te reserveren. 
+Na dit proces werd me eindelijk duidelijk wat de bedoeling was. Er komt helemaal geen boekenlijst. Ook moet de wensenlijst wel een aparte pagina zijn en geen component. Als de gebruiker een boek zoekt doormiddel van de zoekfunctie, krijgt hij de optie dat boek toe te voegen aan een wensenlijst of om het boek te reserveren. 
 
-Het grote verschil tussen deze twee is dat het toevoegen aan de wensenlijst iets is van "ik wil dit boek wel lezen, ik voeg het toe aan de leeslijst voor later" maar het toevoegen aan de reserveringen pagina is iets van "Ik ga dit boek sowiezo lezen, ik ga het reserveren". Het verschil is de intentie.
+Het grote verschil tussen deze twee is dat het toevoegen aan de wensenlijst iets is van "ik wil dit boek wel lezen, ik voeg het toe aan de leeslijst voor later" maar het toevoegen aan de reserveringen pagina is iets van "Ik ga dit boek sowiezo lezen, ik ga het reserveren". Het verschil is de intentie van de gebruiker.
 
 Ook moeten alle pagina's met elkaar verbonden zijn, vanuit de zoekopdrachten moet je boeken toe kunnen voegen aan zowel de wensenlijst als de reserveringen. Ditzelfde geldt voor de wensenlijst, hieruit moet je ook boeken toe kunnen voegen aan de reserveringen. Tot slot moet je ook op de reserveringen pagina boeken toe kunnen voegen aan de wensenlijst.
 
