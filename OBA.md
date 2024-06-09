@@ -127,7 +127,11 @@ In de vorige meeting heb ik samen met de opdrachtgever overlegd en we kwamen sam
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/18642a0a-dfef-4c9d-b37d-2ff30440a9f6" width= 100%>
 
-Ik heb progressive disclosure toegepast door de super lange titels standaard een overflow:hidden te geven en alleen volledig te tonen indien de gebruiker op het kaartje hovert.
+### Onderbouwing ontwerpkeuzes
+- De kaartjes zijn verticaal gemaakt om zo voor de gebruiker duidelijk te maken dat ze boeken voor moeten stellen.
+- Ik geef de afbeelding zo veel mogelijk ruimte om het zo visueel mogelijk te maken. Zo kunnen gebruikers zien welk boek het is en hoeven ze dit niet te lezen.
+- Ik heb de andere kaartjes op de website gebruikt als inspiratie om mijn ontwerp zo consistent mogelijk te houden.
+- Ik heb progressive disclosure toegepast door de super lange titels standaard een overflow:hidden te geven en alleen volledig te tonen indien de gebruiker op het kaartje hovert.
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/a0622d28-e78f-48fd-8a1a-64dd371ae3ce" width= 20%>
 
