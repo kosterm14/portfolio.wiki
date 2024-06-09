@@ -172,7 +172,7 @@ Ook moeten alle pagina's met elkaar verbonden zijn, vanuit de zoekopdrachten moe
 INSERT SITEMAP 2!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 ### Verificatie aantekeningen
-Omdat David ook bij elke meeting met de opdrachtgever was, heb ik hem gevraagd mijn aantekeningen door te lezen om zeker te zijn niks gemist te hebbem
+Omdat David ook bij elke meeting met de opdrachtgever was, heb ik hem gevraagd mijn aantekeningen door te lezen om zeker te zijn niks gemist te hebben.
 
 
 
