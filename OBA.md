@@ -161,12 +161,11 @@ We zouden de 19e ons werk presenteren aan de OBA frontenders die ook echt verder
 
 - Ik geef de afbeelding zo veel mogelijk ruimte om het zo visueel mogelijk te maken. Zo kunnen gebruikers zien welk boek het is en hoeven ze dit niet te lezen.
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/fcc5255f-2c98-466b-95c9-238cf58c7452" width= 90%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/fcc5255f-2c98-466b-95c9-238cf58c7452" width= 50%>
 
 - Ik heb de andere kaartjes op de website gebruikt als inspiratie om mijn ontwerp zo consistent mogelijk te houden.
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/10fa68f2-70fe-448e-891c-9bfc0fc9c627" width= 50%>
-
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/10fa68f2-70fe-448e-891c-9bfc0fc9c627" width= 40%>
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/8bdef312-4775-4c55-a606-cac27c84a80d" width= 40%>
 
 - Ik heb progressive disclosure toegepast door de super lange titels standaard een overflow:hidden te geven en alleen volledig te tonen indien de gebruiker op het kaartje hovert.
