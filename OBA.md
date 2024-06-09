@@ -57,6 +57,14 @@ maar ik heb dit veranderd naar
 **4. Een chatomgeving om gebruikers te helpen (Hij gaf aan dat hij me een script zou sturen hiervoor)**
 - Omdat de opdrachtgever me nog geen script gestuurd heeft heb ik ervoor gekozen een eigen idee uit te werken en deze aan hem te presenteren. Met deze chatbot kan de gebruiker vragen stellen en antwoorden hierop ontvangen zonder dat een medewerker nodig is.
 
+De chatbot reageert met de volgende vijf reacties (in deze volgorde) ongeacht van wat de gebruiker vraagt. Ik heb voor deze opties gekozen omdat het me het meest likely lijkt dat de gebruiker de hulp van de chatbot inschakeld omdat hij of zij op zoek is naar een specifiek boek. Deze opties kunnen daar dan mee helpen.
+
+1. Hallo! Welkom bij de Openbare Bibliotheek Amsterdam. Waarmee kan ik u vandaag helpen?
+2. Dat klinkt goed! Kunt u mij de titel of het onderwerp geven waarin u geïnteresseerd bent?'
+3. Ik kan daar zeker bij helpen! Zoekt u naar een specifiek boek of wilt u een lijst van aanbevelingen?'
+4. Dat boek is te vinden op de tweede verdieping, bij de sectie Literatuur. Wilt u nog iets anders weten?'
+5. Graag gedaan! Als u nog andere vragen heeft, aarzel niet om contact op te nemen. Fijne dag verder en we hopen u snel weer te zien in de OBA!
+
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/6ce1576d-2d90-4c62-b1c7-73cca205edcc" width= 60%>
 
 **5. Het moet gebruiksvriendelijk zijn**
