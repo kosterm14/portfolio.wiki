@@ -156,9 +156,24 @@ We zouden de 19e ons werk presenteren aan de OBA frontenders die ook echt verder
 
 ### Onderbouwing ontwerpkeuzes
 - De kaartjes zijn verticaal gemaakt om zo voor de gebruiker duidelijk te maken dat ze boeken voor moeten stellen.
+
+![image](https://github.com/kosterm14/portfolio/assets/61830362/c6d66122-6c9d-42db-93ac-bbf38b1986ee)
+
 - Ik geef de afbeelding zo veel mogelijk ruimte om het zo visueel mogelijk te maken. Zo kunnen gebruikers zien welk boek het is en hoeven ze dit niet te lezen.
+
+![image](https://github.com/kosterm14/portfolio/assets/61830362/fcc5255f-2c98-466b-95c9-238cf58c7452)
+
 - Ik heb de andere kaartjes op de website gebruikt als inspiratie om mijn ontwerp zo consistent mogelijk te houden.
+
+![image](https://github.com/kosterm14/portfolio/assets/61830362/10fa68f2-70fe-448e-891c-9bfc0fc9c627)
+
+![336482619-ce1718d6-97a9-4392-8835-1962a3ae6780](https://github.com/kosterm14/portfolio/assets/61830362/8bdef312-4775-4c55-a606-cac27c84a80d)
+
 - Ik heb progressive disclosure toegepast door de super lange titels standaard een overflow:hidden te geven en alleen volledig te tonen indien de gebruiker op het kaartje hovert.
+
+![image](https://github.com/kosterm14/portfolio/assets/61830362/5b7ab715-26a5-4b66-8d89-d01ca93c41c9)
+
+![337928838-a0622d28-e78f-48fd-8a1a-64dd371ae3ce](https://github.com/kosterm14/portfolio/assets/61830362/d63692e1-cdb1-4667-8c5a-2b2a7b8f16c5)
 
 ### Onduidelijkheid
 
