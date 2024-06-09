@@ -411,7 +411,7 @@ Ik begon door een simpele, maar wel semantische, form te maken
 ![image](https://github.com/kosterm14/portfolio/assets/61830362/b7cddb1a-9ac2-46ca-8797-95b41ee5f052)
 
 ### Popover
-Ik heb de form wat styling gegeven en deze doormiddel van de [popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API) verborgen.
+Ik heb de form wat styling gegeven en deze doormiddel van de [popover API](https://developer.mozilla.org/en-US/docs/Web/API/Popover_API) verborgen. Tijdens css day leerde ik wat de popover api was. Dit is [hier](https://github.com/kosterm14/portfolio/wiki/Extra-Bewijslast#sara-soueidan) een beetje gedocumenteerd.
 
 Ik heb dit semantisch geprobeerd te doen zonder het gebruik van div's
 
