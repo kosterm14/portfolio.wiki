@@ -172,10 +172,31 @@ Vandaag gaf ik echt heel veel eigen ideeën naar mijn mening. Ik ben blij met mi
 ## Ideeen
 Gedurende de 5 meetings met mijn opdrachtgever heb ik talloze van mijn eigen ideeën en verbeteringen gedeeld met mijn opdrachtgever. Ik heb deze hieronder op een rijtje gezet:
 
+### 24/04
+- Ik heb een gloednieuwe error pagina toegevoegd. Ik vond dit een goed idee omdat er op de huidige pagina niet nagedacht werd over gebruikersfouten. Dit terwijl de gemiddelde OBA gebruiker niet heel digitaal is.
 
-INSERT IDEEEN !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-datum
-- q
+### 08/05
+- Als de gebruiker veel pagina's bezocht heeft, nemen de breadcrumbs erg veel ruimte in. Ik stelde daarom voor om de breadcrumbs een max te geven van de recenste drie pagina's.
+- Omdat de chatbot erg ingewikkeld was gaf ik het idee om de gebruiker een aantal vooraf geschreven keuzes te geven in plaats van een inputveld. Zo hoef je niet een oneindige mogelijk van antwoorden voor te bereiden.
+
+### 22/05
+- Ik stelde voor om de breadcrumbs uitklapbaar te maken om meer dan de recentste drie pagina's te weergeven in de breadcrumbs als de gebruiker op de '...' drukt. Zo voeg je progressive disclosure toe.
+- Op de error pagina is het pad van de pagina erg lang. Omdat dit misschien niet heel gebruiksvriendelijk is stelde ik voor om een deel van dit pad weg te laten.
+- Ik stelde voor om de homepagina toe te voegen aan de breadcrumbs. Op dit moment werden alleen de aparte pagina's toegevoegd aan de breadcrumbs en hij gaf aan dat de home pagina niet toegevoegd hoefde te worden omdat we al een navigatie hadden met een homebutton. Ik stelde toch nogmaals voor om home wel toe te voegen aan de breadcrumbs omdat dit gebruikers zowel visuele feedback geeft dat ze van de homepagina kwamen en gebruikers een klik bespaard omdat ze dan niet helemaal het nav menu hoeven te openen om terug te keren naar de home pagina. Met deze twee redenen heb ik hem toch nog overgehaald.
+
+### 29/05
+- Ik heb een morphological chart gemaakt in Figma om mijn idee van een verbeterd ontwerp te laten zien. Ik heb hierin heel veel opties mogelijk gemaakt zodat de opdrachtgever veel keuze had. Zowel op het gebied van card design, images, text en interaction.
+- Tijdens het kiezen uit de morphological chart wou de opdrachtgever in eerste instantie blijven bij een veilige vormgeving. Hij dacht er ook aan om een meer speels ontwerp te kiezen maar hij vond het belangrijk dat de gebruiker voornamelijk afbeeling zag en deze optie had minder ruimte daarvoor. Ik stelde daarom voor om de speelse optie te kiezen en het tekstveld standaard transparant te maken tot de gebruiker erop hovert.
+
+### 05/06
+- We kwamen vorige keer op de conclusie om het tekstveld transparant te maken om de afbeelding meer te kunnen zien. In plaats daarvan stelde ik voor om het tekstveld zowel transparant als kleiner te maken en de tekst af te snijden. Indien de gebruiker erop hovert blijft het transparant maar wordt het veel groter en wordt de volledige tekst weergeven.
+- Ik stelde voor om iconen te gebruiken om aan te geven wat stilteruimtes zijn op de OBA map ipv een legenda
+- Ik stelde voor om het lege input veld waar je de datum in moet vullen een standaard waarde te geven van de huidige dag.
+- Ook gaf ik aan om het lege input veld waar je je OBA id in moet vullen, standaard te vullen met de OBA id van de huidige gebruiker. Dit omdat je al ingelogd moet zijn om überhaupt op deze pagina te komen.
+- Ik gaf ook aan dat ik altijd aan zou geven welke gebruiker ingelogd is. Dit is nu verborgen in een menu maar op elke andere site is het altijd rechtsboven zichtbaar met een profielfoto op iets dergelijks.
+- Ik stelde de optie voor om het mogelijk te maken om ook voor een vriend te kunnen reserveren.
+- Ik stelde voor om de leeslijst en de reserveringen pagina te combineren aangezien ze een soortgelijke functionaliteit hebben.
+- Ook stelde ik voor om in plaats van woorden zoveel mogelijk iconen te gebruiken. Zo wil ik bijvoorbeeld een hartje toevoegen aan de boeken om het toe te voegen aan de wensenlijst. Dit in plaats van wat de opdrachtgever aangaf waar je het toevoegd aan de wensenlijst met een "Voeg toe aan wensenlijst" knop.
 
 ## Chatbot
 Ik kreeg van mijn opdrachtgever de vraag om een een chatomgeving te maken om gebruikers te helpen als ze vragen hadden. Het grootste probleem waar ik meteen tegen aan liep is:
