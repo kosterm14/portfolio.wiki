@@ -149,6 +149,10 @@ De opdrachtgever was erg blij met mijn leeslijst en vond het goed gelukt. Hij ze
 
 - Als het me lukt om alles in het kaartje te stoppen (Boek afbeelding, boek titel, boek auteur, wensenlijst, beschikbaarheid, reserveren knop) en het toch duidelijk te maken voor de gebruiker zou dat geweldig zijn
 
+Vandaag gaf ik echt heel veel eigen ideeën naar mijn mening. Ik ben blij met mijn input vandaag en ik denk echt dat de opdrachtgever dit ook waardeert.
+
+### Onduidelijkheid
+
 Ik vroeg hierna om wat duidelijkheid. We praten al weken over een leeslijst maar er komen elke keer nieuwe dingen of wijzigingen. Ik ben helemaal kwijt wat nou de bedoeling is.
 
 Mijn idee was dat er een boekenlijst was waar alle boeken te vinden waren. Hier kon je een boek kiezen en deze toevoegen aan je leeslijst, dit is een lijst met boeken die je wilt lezen. De leeslijst is geen aparte pagina maar een uitklapbaar component dat zich bevind op elke pagina als een soort wishlist. Ook hadden we een reserveringen pagina maar voor mij was dit hetzelfde als de boekenlijst en dus een onnodige pagina.
@@ -166,8 +170,6 @@ Het grote verschil tussen deze twee is dat het toevoegen aan de wensenlijst iets
 Ook moeten alle pagina's met elkaar verbonden zijn, vanuit de zoekopdrachten moet je boeken toe kunnen voegen aan zowel de wensenlijst als de reserveringen. Ditzelfde geldt voor de wensenlijst, hieruit moet je ook boeken toe kunnen voegen aan de reserveringen. Tot slot moet je ook op de reserveringen pagina boeken toe kunnen voegen aan de wensenlijst.
 
 INSERT SITEMAP 2!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-Vandaag gaf ik echt heel veel eigen ideeën naar mijn mening. Ik ben blij met mijn input vandaag en ik denk echt dat de opdrachtgever dit ook waardeert.
 
 ## Ideeen
 Gedurende de 5 meetings met mijn opdrachtgever heb ik talloze van mijn eigen ideeën en verbeteringen gedeeld met mijn opdrachtgever. Ik heb deze hieronder op een rijtje gezet:
