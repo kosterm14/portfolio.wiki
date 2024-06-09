@@ -204,7 +204,7 @@ INSERT SITEMAP 2!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ### Verificatie aantekeningen
 Omdat David ook bij elke meeting met de opdrachtgever was, heb ik hem gevraagd mijn aantekeningen door te lezen om zeker te zijn niks gemist te hebben.
 
-INSERT TEAMS SCREENSHOT!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/cbf3c02e-310e-468c-8fbd-34db0e99f7c7" width= 60%>
 
 ## Ideeen
 Gedurende de 5 meetings met mijn opdrachtgever heb ik talloze van mijn eigen ideeën en verbeteringen gedeeld met mijn opdrachtgever. Ik heb deze hieronder op een rijtje gezet:
