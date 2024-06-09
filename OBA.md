@@ -108,7 +108,7 @@ Dingen toevoegen en verwijderen aan de leeslijst was ik nog niet aan toegekomen 
 ### 29/05
 Ik heb een morphological chart gemaakt in Figma waarin ik nadenk over de vormgeving van de boeken in de leeslijst. Deze ga ik vandaag aan de opdrachtgever laten zien. Ik heb meerdere opties in low fidelity uitgewerkt op het gebied van card design, images, text en interaction.
 
-<img src= "https://github.com/kosterm14/portfolio/assets/61830362/95cd5e02-9356-4221-8cfc-6698f67c8d6a" width= 30%>
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/95cd5e02-9356-4221-8cfc-6698f67c8d6a" width= 60%>
 
 We brainstormde samen welke opties het beste waren. Hij gaf aan dat het belangrijk is dat de cards verticaal zijn. Dit omdat het visueel moet zijn voor de gebruiker dat het een boek is. Ook moet ik veel ruimte geven aan de image en het zo visueel mogelijk maken. Gebruikers willen zien welk boek het is, niet lezen.
 
