@@ -127,19 +127,13 @@ In de vorige meeting heb ik samen met de opdrachtgever overlegd en we kwamen sam
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/18642a0a-dfef-4c9d-b37d-2ff30440a9f6" width= 100%>
 
-### Onderbouwing ontwerpkeuzes
-- De kaartjes zijn verticaal gemaakt om zo voor de gebruiker duidelijk te maken dat ze boeken voor moeten stellen.
-- Ik geef de afbeelding zo veel mogelijk ruimte om het zo visueel mogelijk te maken. Zo kunnen gebruikers zien welk boek het is en hoeven ze dit niet te lezen.
-- Ik heb de andere kaartjes op de website gebruikt als inspiratie om mijn ontwerp zo consistent mogelijk te houden.
-- Ik heb progressive disclosure toegepast door de super lange titels standaard een overflow:hidden te geven en alleen volledig te tonen indien de gebruiker op het kaartje hovert.
+Ik heb progressive disclosure toegepast door de super lange titels standaard een overflow:hidden te geven en alleen volledig te tonen indien de gebruiker op het kaartje hovert.
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/a0622d28-e78f-48fd-8a1a-64dd371ae3ce" width= 20%>
 
 Ik heb ook een rode versie ervan voor de andere OBA kleur.
 
 <img src= "https://github.com/kosterm14/portfolio/assets/61830362/0ba4e47a-ae47-4a7f-b85e-50592ebbea95" width= 100%>
-
-Ik zou graag meer gedaan hebben maar gecombineerd met mijn individuele opdracht en het feit dat dit de laatste week van de opleiding is en ik heel veel te doen heb ben ik daar niet aan toegekomen. Ik heb de opdrachtgever dit laten weten om zijn verwachtingen van me een beetje bij te sturen. Omdat de deadline voor deze leeslijst pas de 24e is vind hij het niet erg.
 
 De opdrachtgever was erg blij met mijn leeslijst en vond het goed gelukt. Hij zei "Ziet er heel vet uit" en gaf me een paar pointers.
 
@@ -154,6 +148,17 @@ De opdrachtgever was erg blij met mijn leeslijst en vond het goed gelukt. Hij ze
 - Als het me lukt om alles in het kaartje te stoppen (Boek afbeelding, boek titel, boek auteur, wensenlijst, beschikbaarheid, reserveren knop) en het toch duidelijk te maken voor de gebruiker zou dat geweldig zijn
 
 Vandaag gaf ik echt heel veel eigen ideeën naar mijn mening. Ik ben blij met mijn input vandaag en ik denk echt dat de opdrachtgever dit ook waardeert.
+
+### Verwachtingen sturen
+Ik zou graag meer gedaan hebben maar gecombineerd met mijn individuele opdracht en het feit dat dit de laatste week van de opleiding is en ik heel veel te doen heb ben ik daar niet aan toegekomen. Ik heb de opdrachtgever dit laten weten om zijn verwachtingen van me een beetje bij te sturen.
+
+We zouden de 19e ons werk presenteren aan de OBA frontenders die ook echt verder gaan werken aan deze website. Na dit gesprek hebben we besloten de deadline te verschuiven naar de 24e.
+
+### Onderbouwing ontwerpkeuzes
+- De kaartjes zijn verticaal gemaakt om zo voor de gebruiker duidelijk te maken dat ze boeken voor moeten stellen.
+- Ik geef de afbeelding zo veel mogelijk ruimte om het zo visueel mogelijk te maken. Zo kunnen gebruikers zien welk boek het is en hoeven ze dit niet te lezen.
+- Ik heb de andere kaartjes op de website gebruikt als inspiratie om mijn ontwerp zo consistent mogelijk te houden.
+- Ik heb progressive disclosure toegepast door de super lange titels standaard een overflow:hidden te geven en alleen volledig te tonen indien de gebruiker op het kaartje hovert.
 
 ### Onduidelijkheid
 
