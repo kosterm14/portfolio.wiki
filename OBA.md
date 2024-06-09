@@ -187,7 +187,9 @@ Ik vroeg hierna om wat duidelijkheid. We praten al weken over een leeslijst maar
 
 Mijn idee was dat er een boekenlijst was waar alle boeken te vinden waren. Hier kon je een boek kiezen en deze toevoegen aan je leeslijst, dit is een lijst met boeken die je wilt lezen. De leeslijst is geen aparte pagina maar een uitklapbaar component dat zich bevind op elke pagina als een soort wishlist. Ook hadden we een reserveringen pagina maar voor mij was dit hetzelfde als de boekenlijst en dus een onnodige pagina.
 
-INSERT SITEMAP!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+In mijn gedachte zag de website er dus zo uit: 
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/f8a1dee7-ce71-4068-95fe-6fee8786377f" width= 50%>
 
 Ik gaf deze onduidelijkheid aan en ik heb samen met mijn opdrachtgever een schets gemaakt van wat er nou precies op de OBA website komt. Hieronder zijn schetsen van de reserveringen en wensenlijst (leeslijst) te zien
 
@@ -199,7 +201,9 @@ Het grote verschil tussen deze twee is dat het toevoegen aan de wensenlijst iets
 
 Ook moeten alle pagina's met elkaar verbonden zijn, vanuit de zoekopdrachten moet je boeken toe kunnen voegen aan zowel de wensenlijst als de reserveringen. Ditzelfde geldt voor de wensenlijst, hieruit moet je ook boeken toe kunnen voegen aan de reserveringen. Tot slot moet je ook op de reserveringen pagina boeken toe kunnen voegen aan de wensenlijst.
 
-INSERT SITEMAP 2!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Zo ziet het er dus uit:
+
+<img src= "https://github.com/kosterm14/portfolio/assets/61830362/4792481b-9486-468b-b293-f3b440ed3236" width= 50%>
 
 ### Verificatie aantekeningen
 Omdat David ook bij elke meeting met de opdrachtgever was, heb ik hem gevraagd mijn aantekeningen door te lezen om zeker te zijn niks gemist te hebben.
